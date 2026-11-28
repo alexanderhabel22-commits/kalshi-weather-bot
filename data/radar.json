@@ -53,6 +53,25 @@
     "KXRT"
    ]
   },
+  "favorites_mid": {
+   "contracts": 0,
+   "cpc": null,
+   "cpc_last20": null,
+   "fill_rate": null,
+   "fills": 0,
+   "flags": [],
+   "missed": 0,
+   "missed_cpc": null,
+   "pnl": 0,
+   "rule": {
+    "max_cpc": -5.0,
+    "max_loss_usd": 5.0,
+    "min_fills": 20
+   },
+   "series": [
+    "KXALBUMEQUIV"
+   ]
+  },
   "macro_fade": {
    "contracts": 3,
    "cpc": -21.0,
@@ -72,15 +91,15 @@
    ]
   },
   "macro_wide": {
-   "contracts": 8,
-   "cpc": -4.6,
-   "cpc_last20": -4.6,
+   "contracts": 10,
+   "cpc": -2.0833333333333335,
+   "cpc_last20": -2.0833333333333335,
    "fill_rate": 0.46153846153846156,
-   "fills": 5,
+   "fills": 6,
    "flags": [],
    "missed": 4,
    "missed_cpc": 13.5,
-   "pnl": 0.24,
+   "pnl": 0.45,
    "rule": {
     "max_cpc": -5.0,
     "min_fills": 20
@@ -236,16 +255,27 @@
     "min_fills": 50
    },
    "series": [
-    "KXHIGHAUS",
     "KXHIGHDEN",
     "KXHIGHNY",
     "KXHIGHPHIL",
-    "KXHIGHTATL"
+    "KXHIGHTATL",
+    "KXHIGHTDC"
    ]
   }
  },
- "last_new": [],
- "last_run": "2026-11-28T14:34:24+00:00",
+ "last_new": [
+  "KXFT",
+  "KXNEXTOUTBENELUX",
+  "KXNEXTOUTCARBUR",
+  "KXNEXTOUTEASIA",
+  "KXNEXTOUTEU",
+  "KXNEXTOUTIBSA",
+  "KXNEXTOUTNORDIC",
+  "KXNEXTOUTSAM",
+  "KXNEXTOUTTAKLAI",
+  "KXNEXTOUTWM"
+ ],
+ "last_run": "2026-11-28T20:55:55+00:00",
  "listings": {
   "KX10YRRATE15M": {
    "category": "Financials",
@@ -2122,6 +2152,18 @@
    "series": "KXFRANCEBUDGETRULE",
    "title": "Will France enact a constitutional budget rule?"
   },
+  "KXFT": {
+   "category": "Entertainment",
+   "events": 1,
+   "example": "KXFT-26-XIJ",
+   "example_event": "KXFT-26",
+   "exchange_index": 0,
+   "first_markets": "2026-11-28T20:55:55+00:00",
+   "first_seen": "2026-11-28T20:55:55+00:00",
+   "n_markets": 16,
+   "series": "KXFT",
+   "title": "Financial Times Person of the Year for 2026?"
+  },
   "KXFUTU": {
    "category": "Financials",
    "events": 1,
@@ -3339,6 +3381,114 @@
    "n_markets": 3,
    "series": "KXNETANYAHULIKUDOUT",
    "title": "Benjamin Netanyahu out as Likud leader?"
+  },
+  "KXNEXTOUTBENELUX": {
+   "category": "Politics",
+   "events": 1,
+   "example": "KXNEXTOUTBENELUX-26NOV28-RJET",
+   "example_event": "KXNEXTOUTBENELUX-26NOV28",
+   "exchange_index": 0,
+   "first_markets": "2026-11-28T20:55:55+00:00",
+   "first_seen": "2026-11-28T20:55:55+00:00",
+   "n_markets": 3,
+   "series": "KXNEXTOUTBENELUX",
+   "title": "Who will leave office first: Jetten, De Wever or Frieden?"
+  },
+  "KXNEXTOUTCARBUR": {
+   "category": "Politics",
+   "events": 1,
+   "example": "KXNEXTOUTCARBUR-26NOV28-MCAR",
+   "example_event": "KXNEXTOUTCARBUR-26NOV28",
+   "exchange_index": 0,
+   "first_markets": "2026-11-28T20:55:55+00:00",
+   "first_seen": "2026-11-28T20:55:55+00:00",
+   "n_markets": 2,
+   "series": "KXNEXTOUTCARBUR",
+   "title": "Who will leave office first: Carney or Burnham?"
+  },
+  "KXNEXTOUTEASIA": {
+   "category": "Politics",
+   "events": 1,
+   "example": "KXNEXTOUTEASIA-26NOV28-STAK",
+   "example_event": "KXNEXTOUTEASIA-26NOV28",
+   "exchange_index": 0,
+   "first_markets": "2026-11-28T20:55:55+00:00",
+   "first_seen": "2026-11-28T20:55:55+00:00",
+   "n_markets": 3,
+   "series": "KXNEXTOUTEASIA",
+   "title": "Who will leave office first: Takaichi, Lee Jae Myung or Lai Ching-te?"
+  },
+  "KXNEXTOUTEU": {
+   "category": "Politics",
+   "events": 1,
+   "example": "KXNEXTOUTEU-26NOV28-RJET",
+   "example_event": "KXNEXTOUTEU-26NOV28",
+   "exchange_index": 0,
+   "first_markets": "2026-11-28T20:55:55+00:00",
+   "first_seen": "2026-11-28T20:55:55+00:00",
+   "n_markets": 4,
+   "series": "KXNEXTOUTEU",
+   "title": "Who will leave office first: Meloni, Tusk, Jetten or Merz?"
+  },
+  "KXNEXTOUTIBSA": {
+   "category": "Politics",
+   "events": 1,
+   "example": "KXNEXTOUTIBSA-26NOV28-NMOD",
+   "example_event": "KXNEXTOUTIBSA-26NOV28",
+   "exchange_index": 0,
+   "first_markets": "2026-11-28T20:55:55+00:00",
+   "first_seen": "2026-11-28T20:55:55+00:00",
+   "n_markets": 3,
+   "series": "KXNEXTOUTIBSA",
+   "title": "Who will leave office first: Modi, Lula or Ramaphosa?"
+  },
+  "KXNEXTOUTNORDIC": {
+   "category": "Politics",
+   "events": 1,
+   "example": "KXNEXTOUTNORDIC-26NOV28-UKRI",
+   "example_event": "KXNEXTOUTNORDIC-26NOV28",
+   "exchange_index": 0,
+   "first_markets": "2026-11-28T20:55:55+00:00",
+   "first_seen": "2026-11-28T20:55:55+00:00",
+   "n_markets": 5,
+   "series": "KXNEXTOUTNORDIC",
+   "title": "Which Nordic prime minister will leave office first?"
+  },
+  "KXNEXTOUTSAM": {
+   "category": "Politics",
+   "events": 1,
+   "example": "KXNEXTOUTSAM-26NOV28-LLUL",
+   "example_event": "KXNEXTOUTSAM-26NOV28",
+   "exchange_index": 0,
+   "first_markets": "2026-11-28T20:55:55+00:00",
+   "first_seen": "2026-11-28T20:55:55+00:00",
+   "n_markets": 4,
+   "series": "KXNEXTOUTSAM",
+   "title": "Who will leave office first: Milei, Lula, Kast or Fujimori?"
+  },
+  "KXNEXTOUTTAKLAI": {
+   "category": "Politics",
+   "events": 1,
+   "example": "KXNEXTOUTTAKLAI-26NOV28-STAK",
+   "example_event": "KXNEXTOUTTAKLAI-26NOV28",
+   "exchange_index": 0,
+   "first_markets": "2026-11-28T20:55:55+00:00",
+   "first_seen": "2026-11-28T20:55:55+00:00",
+   "n_markets": 2,
+   "series": "KXNEXTOUTTAKLAI",
+   "title": "Who will leave office first: Takaichi or Lai?"
+  },
+  "KXNEXTOUTWM": {
+   "category": "Politics",
+   "events": 1,
+   "example": "KXNEXTOUTWM-26NOV28-MCAR",
+   "example_event": "KXNEXTOUTWM-26NOV28",
+   "exchange_index": 0,
+   "first_markets": "2026-11-28T20:55:55+00:00",
+   "first_seen": "2026-11-28T20:55:55+00:00",
+   "n_markets": 4,
+   "series": "KXNEXTOUTWM",
+   "title": "Who will leave office first: Burnham, Carney, Albanese or Luxon?"
   },
   "KXNFLDIVISIONQUAL": {
    "category": "Sports",
@@ -5777,10 +5927,16 @@
    "new": 0,
    "placed": 1,
    "t": "2026-11-28T14:34:24+00:00"
+  },
+  {
+   "events": 20583,
+   "new": 10,
+   "placed": 1,
+   "t": "2026-11-28T20:55:55+00:00"
   }
  ],
- "open_events": 21484,
- "open_series": 5209,
+ "open_events": 20583,
+ "open_series": 5167,
  "paper": [
   {
    "cents": 3.0,
@@ -8147,7 +8303,7 @@
    "title": "Will the 30Y U.S. Treasury yield be above 5.23% on Nov 24, 2026? 5.24% or above"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-01T04:59:00Z",
    "event": "KXBELGIUMBUDGET-27JAN01",
    "placed_at": "2026-11-24T16:29:51+00:00",
@@ -8161,7 +8317,7 @@
    "title": "Will Belgium reach a 2027 federal budget deal before Dec 1, 2026? Before Dec 1, 2026"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-01T04:59:00Z",
    "event": "KXHARTIGANNOUNCEOUT-26NOV",
    "placed_at": "2026-11-24T16:29:51+00:00",
@@ -8175,7 +8331,7 @@
    "title": "Will Anthea Hartig be out as Director of the National Museum of American History before Dec 1, 2026?"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-01T04:59:00Z",
    "event": "KXVANCEELSAYEDMEET-27JAN01",
    "placed_at": "2026-11-24T16:29:51+00:00",
@@ -8317,7 +8473,7 @@
    "title": "Will USDCHF be Above 0.831 at 5pm ET on Nov 24? Above 0.831"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-01T04:59:00Z",
    "event": "KXHOUSECONTEMPTANY-26NOV",
    "placed_at": "2026-11-24T23:01:58+00:00",
@@ -8378,7 +8534,7 @@
    "title": "Will U.S. egg prices exceed $3.03 per dozen on Thanksgiving 2026? Above $3.03"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-11-30T15:00:00Z",
    "event": "KXMACYSBALLOONS-26NOV26-ALL",
    "placed_at": "2026-11-26T09:32:20+00:00",
@@ -8426,7 +8582,7 @@
    "title": "Will U.S. egg prices exceed $3.01 per dozen on Thanksgiving 2026? Above $3.01"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-01T15:00:00Z",
    "event": "KXBOSPORUSWEEKLY-26NOV29",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -8440,7 +8596,7 @@
    "title": "Will there be more than 400 transit calls through the Bosporus Strait from Nov 23, 2026 to Nov 29, 2"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-01T15:00:00Z",
    "event": "KXBOSPORUSWEEKLY-26NOV29",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -8454,7 +8610,7 @@
    "title": "Will there be more than 380 transit calls through the Bosporus Strait from Nov 23, 2026 to Nov 29, 2"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-08T15:00:00Z",
    "event": "KXBOSPORUSWEEKLY-26DEC06",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -8468,7 +8624,7 @@
    "title": "Will there be more than 400 transit calls through the Bosporus Strait from Nov 30, 2026 to Dec 6, 20"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-08T15:00:00Z",
    "event": "KXBOSPORUSWEEKLY-26DEC06",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -8482,7 +8638,7 @@
    "title": "Will there be more than 380 transit calls through the Bosporus Strait from Nov 30, 2026 to Dec 6, 20"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-01T15:00:00Z",
    "event": "KXGOODHOPEWEEKLY-26NOV29",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -8496,7 +8652,7 @@
    "title": "Will there be more than 580 transit calls through the Cape of Good Hope from Nov 23, 2026 to Nov 29,"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-01T15:00:00Z",
    "event": "KXGOODHOPEWEEKLY-26NOV29",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -8510,7 +8666,7 @@
    "title": "Will there be more than 560 transit calls through the Cape of Good Hope from Nov 23, 2026 to Nov 29,"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-01T15:00:00Z",
    "event": "KXGOODHOPEWEEKLY-26NOV29",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -8524,7 +8680,7 @@
    "title": "Will there be more than 540 transit calls through the Cape of Good Hope from Nov 23, 2026 to Nov 29,"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-08T15:00:00Z",
    "event": "KXGOODHOPEWEEKLY-26DEC06",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -8538,7 +8694,7 @@
    "title": "Will there be more than 600 transit calls through the Cape of Good Hope from Nov 30, 2026 to Dec 6, "
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-08T15:00:00Z",
    "event": "KXGOODHOPEWEEKLY-26DEC06",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -8552,7 +8708,7 @@
    "title": "Will there be more than 580 transit calls through the Cape of Good Hope from Nov 30, 2026 to Dec 6, "
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-08T15:00:00Z",
    "event": "KXGOODHOPEWEEKLY-26DEC06",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -8566,7 +8722,7 @@
    "title": "Will there be more than 560 transit calls through the Cape of Good Hope from Nov 30, 2026 to Dec 6, "
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-01T15:00:00Z",
    "event": "KXMALACCAWEEKLY-26NOV29",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -8580,7 +8736,7 @@
    "title": "Will there be more than 1700 transit calls through the Malacca Strait from Nov 23, 2026 to Nov 29, 2"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-08T15:00:00Z",
    "event": "KXMALACCAWEEKLY-26DEC06",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -8594,7 +8750,7 @@
    "title": "Will there be more than 1700 transit calls through the Malacca Strait from Nov 30, 2026 to Dec 6, 20"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-01T15:00:00Z",
    "event": "KXTAIWANSTRAITWEEKLY-26NOV29",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -8608,7 +8764,7 @@
    "title": "Will there be more than 1700 transit calls through the Taiwan Strait from Nov 23, 2026 to Nov 29, 20"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-01T15:00:00Z",
    "event": "KXTAIWANSTRAITWEEKLY-26NOV29",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -8622,7 +8778,7 @@
    "title": "Will there be more than 1650 transit calls through the Taiwan Strait from Nov 23, 2026 to Nov 29, 20"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-08T15:00:00Z",
    "event": "KXTAIWANSTRAITWEEKLY-26DEC06",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -8636,7 +8792,7 @@
    "title": "Will there be more than 1750 transit calls through the Taiwan Strait from Nov 30, 2026 to Dec 6, 202"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-08T15:00:00Z",
    "event": "KXTAIWANSTRAITWEEKLY-26DEC06",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -8650,7 +8806,7 @@
    "title": "Will there be more than 1700 transit calls through the Taiwan Strait from Nov 30, 2026 to Dec 6, 202"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-01T09:59:00Z",
    "event": "KXEAHICPYOY-26DEC01",
    "placed_at": "2026-11-27T21:58:55+00:00",
@@ -8664,7 +8820,7 @@
    "title": "Will Eurostat\u2019s flash estimate of the euro area\u2019s annual inflation rate for November 2026 be above 4"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-01T09:59:00Z",
    "event": "KXEAHICPYOY-26DEC01",
    "placed_at": "2026-11-27T21:58:55+00:00",
@@ -8678,7 +8834,7 @@
    "title": "Will Eurostat\u2019s flash estimate of the euro area\u2019s annual inflation rate for November 2026 be above 4"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-01T15:00:00Z",
    "event": "KXTRUMPNEXTPARDON-27APR15",
    "placed_at": "2026-11-27T21:58:55+00:00",
@@ -8692,7 +8848,7 @@
    "title": "Will any person receive a presidential pardon before Dec 1, 2026? Before Dec 1, 2026"
   },
   {
-   "checked_at": "2026-11-28T14:34:24+00:00",
+   "checked_at": "2026-11-28T20:55:55+00:00",
    "close": "2026-12-09T11:59:00Z",
    "event": "KXMXCPIYOY-26DEC09",
    "placed_at": "2026-11-28T14:34:24+00:00",
@@ -8704,6 +8860,20 @@
    "taker": false,
    "ticker": "KXMXCPIYOY-26DEC09-T4.2",
    "title": "Will Mexico\u2019s full-month annual headline inflation rate for November 2026 be above 4.2%? Above 4.2%"
+  },
+  {
+   "checked_at": "2026-11-28T20:55:55+00:00",
+   "close": "2026-12-01T09:59:00Z",
+   "event": "KXEAHICPYOY-26DEC01",
+   "placed_at": "2026-11-28T20:55:55+00:00",
+   "price": 0.88,
+   "rule": "longshot_no",
+   "series": "KXEAHICPYOY",
+   "side": "no",
+   "status": "resting",
+   "taker": false,
+   "ticker": "KXEAHICPYOY-26DEC01-T3.9",
+   "title": "Will Eurostat\u2019s flash estimate of the euro area\u2019s annual inflation rate for November 2026 be above 3"
   }
  ],
  "pushed": {
@@ -10560,6 +10730,7 @@
   "KXFSFRIDAYTOP",
   "KXFSLR",
   "KXFSLRA",
+  "KXFT",
   "KXFTA",
   "KXFTACOUNTRIES",
   "KXFTAPRC",
@@ -12158,7 +12329,16 @@
   "KXNEXTJUDICIARYCHAIR",
   "KXNEXTMANAGER",
   "KXNEXTNATOSECGEN",
+  "KXNEXTOUTBENELUX",
+  "KXNEXTOUTCARBUR",
+  "KXNEXTOUTEASIA",
+  "KXNEXTOUTEU",
+  "KXNEXTOUTIBSA",
+  "KXNEXTOUTNORDIC",
+  "KXNEXTOUTSAM",
+  "KXNEXTOUTTAKLAI",
   "KXNEXTOUTUS",
+  "KXNEXTOUTWM",
   "KXNEXTPRESSECPERM",
   "KXNEXTSECARMY",
   "KXNEXTSPEAKER",
@@ -16351,6 +16531,13 @@
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 2,
+    "quoted": 2,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 0.0
    }
   ],
   "KXARMINWAGE": [
@@ -16504,6 +16691,13 @@
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 7,
+    "quoted": 7,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 229.2
    }
   ],
   "KXAUDUSDAD": [
@@ -17470,6 +17664,13 @@
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 10,
+    "quoted": 10,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 0.0
    }
   ],
   "KXCHIJOHNSONBALLOT": [
@@ -17655,6 +17856,13 @@
     "quoted": 11,
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 12,
+    "quoted": 11,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
     "vol": 0.0
    }
   ],
@@ -18720,6 +18928,13 @@
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 2,
+    "quoted": 2,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 0.0
    }
   ],
   "KXDEBTPOWERHOUSE": [
@@ -19015,6 +19230,13 @@
     "spread": 0.078,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 204.7
+   },
+   {
+    "n": 2,
+    "quoted": 2,
+    "spread": 0.078,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 204.7
    }
   ],
   "KXDPRESDELCOUNT": [
@@ -19044,6 +19266,13 @@
     "quoted": 24,
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 24,
+    "quoted": 24,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
     "vol": 0.0
    }
   ],
@@ -19161,6 +19390,13 @@
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 660.0
+   },
+   {
+    "n": 7,
+    "quoted": 5,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 1438.4
    }
   ],
   "KXEARNINGSMENTIONAMAT": [
@@ -19553,6 +19789,13 @@
     "spread": 0.89,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 4.0
+   },
+   {
+    "n": 1,
+    "quoted": 1,
+    "spread": 0.89,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 4.0
    }
   ],
   "KXEUAIHRDECISION": [
@@ -19582,6 +19825,13 @@
     "quoted": 2,
     "spread": 0.98,
     "t": "2026-11-28T14:34:24+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 2,
+    "quoted": 2,
+    "spread": 0.98,
+    "t": "2026-11-28T20:55:55+00:00",
     "vol": 0.0
    }
   ],
@@ -19970,6 +20220,15 @@
     "spread": 0.1,
     "t": "2026-11-24T16:29:51+00:00",
     "vol": 0.0
+   }
+  ],
+  "KXFT": [
+   {
+    "n": 16,
+    "quoted": 16,
+    "spread": 0.07,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 200.0
    }
   ],
   "KXFUTU": [
@@ -20607,6 +20866,13 @@
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 7,
+    "quoted": 7,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 194.0
    }
   ],
   "KXGRAMMYCOUNT": [
@@ -21533,6 +21799,13 @@
     "spread": 0.02,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 26312.7
+   },
+   {
+    "n": 12,
+    "quoted": 7,
+    "spread": 0.01,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 104171.7
    }
   ],
   "KXHIGHPHIL": [
@@ -21815,6 +22088,13 @@
     "spread": 0.06,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 6443.5
+   },
+   {
+    "n": 12,
+    "quoted": 7,
+    "spread": 0.01,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 14588.6
    }
   ],
   "KXHIGHTATL": [
@@ -21985,6 +22265,13 @@
     "spread": 0.01,
     "t": "2026-11-25T20:14:40+00:00",
     "vol": 52809.3
+   },
+   {
+    "n": 12,
+    "quoted": 6,
+    "spread": 0.04,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 12554.2
    }
   ],
   "KXHIGHTBOS": [
@@ -22376,6 +22663,13 @@
     "spread": 0.01,
     "t": "2026-11-27T14:25:45+00:00",
     "vol": 10423.1
+   },
+   {
+    "n": 12,
+    "quoted": 6,
+    "spread": 0.01,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 21517.5
    }
   ],
   "KXHIGHTHOU": [
@@ -22632,6 +22926,13 @@
     "spread": 0.07,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 3404.7
+   },
+   {
+    "n": 12,
+    "quoted": 9,
+    "spread": 0.04,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 9498.1
    }
   ],
   "KXHIGHTMIN": [
@@ -23428,6 +23729,13 @@
     "spread": 0.01,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 2314.9
+   },
+   {
+    "n": 12,
+    "quoted": 9,
+    "spread": 0.06,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 7567.5
    }
   ],
   "KXHIGHTSFO": [
@@ -23486,6 +23794,13 @@
     "spread": 0.02,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 5795.9
+   },
+   {
+    "n": 12,
+    "quoted": 10,
+    "spread": 0.04,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 11230.8
    }
   ],
   "KXHOUSECONTEMPTANY": [
@@ -23573,6 +23888,13 @@
     "quoted": 1,
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 1,
+    "quoted": 1,
+    "spread": 0.07,
+    "t": "2026-11-28T20:55:55+00:00",
     "vol": 0.0
    }
   ],
@@ -23662,6 +23984,13 @@
     "spread": 0.07,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 2,
+    "quoted": 2,
+    "spread": 0.01,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 1.0
    }
   ],
   "KXHUANGHOUSEPUBLIC": [
@@ -23705,6 +24034,13 @@
     "quoted": 1,
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 1,
+    "quoted": 1,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
     "vol": 0.0
    }
   ],
@@ -23869,6 +24205,13 @@
     "quoted": 1,
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 1,
+    "quoted": 1,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
     "vol": 0.0
    }
   ],
@@ -24370,6 +24713,13 @@
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 6,
+    "quoted": 6,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 800.0
    }
   ],
   "KXJENSENMENTION": [
@@ -24792,6 +25142,13 @@
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 4,
+    "quoted": 4,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 0.0
    }
   ],
   "KXLOB": [
@@ -25041,6 +25398,13 @@
     "spread": null,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 1878.6
+   },
+   {
+    "n": 12,
+    "quoted": 5,
+    "spread": 0.07,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 10140.1
    }
   ],
   "KXLOWTAUS": [
@@ -25257,6 +25621,13 @@
     "spread": 0.02,
     "t": "2026-11-23T14:40:17+00:00",
     "vol": 2613.8
+   },
+   {
+    "n": 12,
+    "quoted": 6,
+    "spread": 0.15,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 5459.9
    }
   ],
   "KXLOWTDC": [
@@ -25548,6 +25919,13 @@
     "spread": 0.22,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 1529.7
+   },
+   {
+    "n": 12,
+    "quoted": 12,
+    "spread": 0.12,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 3177.8
    }
   ],
   "KXLOWTEWR": [
@@ -25678,6 +26056,13 @@
     "spread": 0.03,
     "t": "2026-11-22T18:04:34+00:00",
     "vol": 747.9
+   },
+   {
+    "n": 12,
+    "quoted": 6,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 1553.0
    }
   ],
   "KXLOWTLAX": [
@@ -25880,6 +26265,13 @@
     "spread": 0.07,
     "t": "2026-11-26T13:13:39+00:00",
     "vol": 706.5
+   },
+   {
+    "n": 12,
+    "quoted": 6,
+    "spread": 0.06,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 4783.1
    }
   ],
   "KXLOWTMIN": [
@@ -25959,6 +26351,13 @@
     "spread": 0.04,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 942.9
+   },
+   {
+    "n": 12,
+    "quoted": 5,
+    "spread": 0.01,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 1659.7
    }
   ],
   "KXLOWTNOLA": [
@@ -26792,6 +27191,13 @@
     "spread": 0.16,
     "t": "2026-11-23T14:40:17+00:00",
     "vol": 604.8
+   },
+   {
+    "n": 12,
+    "quoted": 6,
+    "spread": 0.08,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 1604.7
    }
   ],
   "KXLOWTSFO": [
@@ -27351,6 +27757,13 @@
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 3,
+    "quoted": 3,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 0.0
    }
   ],
   "KXMORRISCONF": [
@@ -27568,6 +27981,13 @@
     "quoted": 7,
     "spread": 0.2,
     "t": "2026-11-28T14:34:24+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 7,
+    "quoted": 7,
+    "spread": 0.2,
+    "t": "2026-11-28T20:55:55+00:00",
     "vol": 0.0
    }
   ],
@@ -27906,6 +28326,87 @@
     "vol": 176.0
    }
   ],
+  "KXNEXTOUTBENELUX": [
+   {
+    "n": 3,
+    "quoted": 3,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 0.0
+   }
+  ],
+  "KXNEXTOUTCARBUR": [
+   {
+    "n": 2,
+    "quoted": 2,
+    "spread": 0.98,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 0.0
+   }
+  ],
+  "KXNEXTOUTEASIA": [
+   {
+    "n": 3,
+    "quoted": 3,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 0.0
+   }
+  ],
+  "KXNEXTOUTEU": [
+   {
+    "n": 4,
+    "quoted": 4,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 0.0
+   }
+  ],
+  "KXNEXTOUTIBSA": [
+   {
+    "n": 3,
+    "quoted": 3,
+    "spread": 0.98,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 0.0
+   }
+  ],
+  "KXNEXTOUTNORDIC": [
+   {
+    "n": 5,
+    "quoted": 5,
+    "spread": 0.095,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 0.0
+   }
+  ],
+  "KXNEXTOUTSAM": [
+   {
+    "n": 4,
+    "quoted": 4,
+    "spread": 0.98,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 0.0
+   }
+  ],
+  "KXNEXTOUTTAKLAI": [
+   {
+    "n": 2,
+    "quoted": 2,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 19.3
+   }
+  ],
+  "KXNEXTOUTWM": [
+   {
+    "n": 4,
+    "quoted": 4,
+    "spread": 0.98,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 0.0
+   }
+  ],
   "KXNORTHCYPRUSPARLI": [
    {
     "n": 3,
@@ -27947,6 +28448,13 @@
     "quoted": 3,
     "spread": 0.05,
     "t": "2026-11-28T14:34:24+00:00",
+    "vol": 132.0
+   },
+   {
+    "n": 3,
+    "quoted": 3,
+    "spread": 0.05,
+    "t": "2026-11-28T20:55:55+00:00",
     "vol": 132.0
    }
   ],
@@ -27992,6 +28500,13 @@
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 1,
+    "quoted": 1,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 0.0
    }
   ],
   "KXNPSREORG": [
@@ -28035,6 +28550,13 @@
     "quoted": 1,
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 1,
+    "quoted": 1,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
     "vol": 0.0
    }
   ],
@@ -28760,6 +29282,13 @@
     "quoted": 10,
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 12,
+    "quoted": 10,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
     "vol": 0.0
    }
   ],
@@ -29582,6 +30111,13 @@
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 24,
+    "quoted": 24,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 0.0
    }
   ],
   "KXRPRESDELEGATE": [
@@ -29828,6 +30364,13 @@
     "spread": 0.01,
     "t": "2026-11-23T03:43:49+00:00",
     "vol": 10568840.0
+   },
+   {
+    "n": 128,
+    "quoted": 86,
+    "spread": 0.02,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 9913573.0
    }
   ],
   "KXRUBIONSAOUT": [
@@ -29873,6 +30416,13 @@
     "quoted": 2,
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 2,
+    "quoted": 2,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
     "vol": 0.0
    }
   ],
@@ -30336,6 +30886,13 @@
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 4,
+    "quoted": 4,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 0.0
    }
   ],
   "KXSLOVENIAZIURS": [
@@ -30592,6 +31149,13 @@
     "quoted": 6,
     "spread": 0.98,
     "t": "2026-11-28T14:34:24+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 10,
+    "quoted": 6,
+    "spread": 0.98,
+    "t": "2026-11-28T20:55:55+00:00",
     "vol": 0.0
    }
   ],
@@ -31032,6 +31596,13 @@
     "quoted": 5,
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 5,
+    "quoted": 5,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
     "vol": 0.0
    }
   ],
@@ -32698,6 +33269,13 @@
     "spread": 0.1,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 18,
+    "quoted": 18,
+    "spread": 0.1,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 0.0
    }
   ],
   "KXWAYMOFREEWAYSTATE": [
@@ -32765,6 +33343,13 @@
     "spread": 0.09,
     "t": "2026-11-28T14:34:24+00:00",
     "vol": 123.0
+   },
+   {
+    "n": 2,
+    "quoted": 2,
+    "spread": 0.09,
+    "t": "2026-11-28T20:55:55+00:00",
+    "vol": 284.0
    }
   ],
   "KXWINDSPEEDNYC": [
