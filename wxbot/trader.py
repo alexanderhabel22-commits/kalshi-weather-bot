@@ -299,6 +299,12 @@ def settings(cfg: Config) -> dict:
         t["mode"] = env
     if t["mode"] not in ("off", "paper", "live"):
         t["mode"] = "off"
+    # Repo-side real-money switch (Alex, Nov 28 2026: "the bot off completely"). It beats
+    # the TRADING_MODE variable: with real_money = false nothing real is ever sent; "live"
+    # becomes "paper" so paper logging and data collection keep running.
+    t["real_off"] = t.get("real_money", True) is False
+    if t["real_off"] and t["mode"] == "live":
+        t["mode"] = "paper"
     b = t["bankroll"] = float(cfg.bankroll)
     # scale-up kit (OFF until the reviews pass): tighter caps/stops as the bankroll grows
     t, tr = scaleup.main_limits(t, scaleup.params(cfg), b)
@@ -1033,6 +1039,84 @@ def run(cfg: Config, *, now: datetime, http: Http, client: KalshiClient | None =
         flush_alerts(http, cfg, dry_run)
 
 
+def close_all(client: KalshiClient | None, http, cfg, now: datetime, out: dict) -> None:
+    """Liquidate (Alex, Nov 28 2026: "Shut everything down and close all positions").
+    1) every real position in our ledger: sell all held contracts at the current bid
+       (immediate-or-cancel, reduce-only, booked on its row like an exit);
+    2) then sweep Kalshi's own position list and sell anything still held there (e.g. a
+       ledger mismatch or a hand trade), also at the bid, logged only.
+    Whatever the bid can't take stays held; the next run (5 minutes later) tries again.
+    A market with no bid is skipped (nothing to sell into) and listed in out["stops"]."""
+    if client is None:
+        out["stops"].append("close-all: no API key, nothing sold")
+        return
+    rows = load()
+    held = [r for r in rows if r.get("mode") == "live" and _holds(r)]
+    tickers = sorted({r["ticker"] for r in held})
+    markets = kalshi.get_markets(http, tickers) if tickers else {}
+    sold = []
+
+    def bid_of(m, side):
+        yb, ya = kalshi.price(m, "yes_bid"), kalshi.price(m, "yes_ask")
+        b = yb if side == "yes" else (round(1 - ya, 2) if ya is not None else None)
+        return b if b is not None and 0.01 <= b <= 0.99 else None
+
+    for r in held:
+        m = markets.get(r["ticker"])
+        if not m or m.get("result"):
+            continue                          # settling anyway
+        b = bid_of(m, r.get("side"))
+        if b is None:
+            out["stops"].append(f"close-all: no bid on {r['ticker']} {r.get('side')}")
+            continue
+        if _sell(http, r, rows, b, "close all (Alex, Nov 28)", client, cfg, False, now):
+            sold.append(f"{r['ticker']} {r.get('side')} @ {b:.2f}")
+    save(rows)
+    # sweep: anything Kalshi still shows as held
+    try:
+        js = client._get("/portfolio/positions", {"limit": 200, "count_filter": "position"})
+        left = js.get("market_positions") or []
+    except Exception as exc:
+        log.warning("close-all sweep read failed: %s", exc)
+        left = []
+    pos = {}
+    for p in left:
+        tk = p.get("ticker") or p.get("market_ticker")
+        v = next((p[k] for k in ("position_fp", "position") if p.get(k) not in (None, "")), 0)
+        n = int(abs(float(v)))
+        side = "yes" if float(v) > 0 else "no"
+        if tk in tickers:
+            continue      # our ledger handled this market this run (its list may lag); next run re-checks
+        if tk and n > 0:
+            pos[tk] = (side, n)
+    ms = kalshi.get_markets(http, sorted(pos)) if pos else {}
+    for tk, (side, n) in sorted(pos.items()):
+        m = ms.get(tk)
+        if not m or m.get("result") or m.get("status") not in (None, "active", "open"):
+            continue
+        b = bid_of(m, side)
+        if b is None:
+            out["stops"].append(f"close-all: no bid on {tk} {side}")
+            continue
+        while n > 0:
+            k = min(n, 25)
+            try:
+                o = client.sell_now(tk, side, b, k, f"ca{now:%d%H%M%S}-{tk}-{n}"[:60])
+                got = order_fill_count(o, k)
+            except (HttpError, OrderRejected) as exc:
+                log.warning("close-all sweep %s rejected: %s", tk, exc)
+                break
+            if got > 0:
+                sold.append(f"{tk} {side} x{got} @ {b:.2f} (sweep)")
+            if got < k:
+                break
+            n -= k
+    if sold:
+        out["stops"].append("CLOSE ALL: sold " + "; ".join(sold))
+        _alert(http, cfg, "Closing all positions",
+               "Sold: " + "; ".join(sold), False, 4, ["warning"])
+
+
 def _run(cfg: Config, *, now: datetime, http: Http, client: KalshiClient | None = None,
          dry_run: bool = False) -> dict:
     t0 = time.monotonic()
@@ -1048,6 +1132,22 @@ def _run(cfg: Config, *, now: datetime, http: Http, client: KalshiClient | None 
                 write_json(STATE, st)
             _off_cancel(client, cfg, http, now, out)
         return out
+    if t["real_off"]:
+        # real money off: book fills Kalshi already made on resting real orders, cancel
+        # what still rests, then run with no API client, so no real buy can be sent.
+        # close_all_positions = true (Alex, Nov 28: "close all positions"): also sell every
+        # held real position at the bid, immediate-or-cancel, every run until none is left.
+        if not dry_run:
+            try:
+                _off_cancel(client, cfg, http, now, out)
+            except Exception as exc:      # never block the paper run
+                log.warning("real-money-off cancel failed: %s", exc)
+            if t.get("close_all_positions") is True:
+                try:
+                    close_all(client or KalshiClient.from_env(http), http, cfg, now, out)
+                except Exception as exc:
+                    log.warning("close-all failed: %s", exc)
+        client = None
     specs = {name: strategy_settings(cfg, name, t) for name in strategies()}
     modes = {n: m for n, sp in specs.items() if (m := strategy_mode(gmode, sp))}
     need_live = "live" in modes.values()
@@ -1058,7 +1158,7 @@ def _run(cfg: Config, *, now: datetime, http: Http, client: KalshiClient | None 
             out["stops"].append("swing active: other strategies on paper")
     except Exception as exc:          # never block the run
         log.warning("swing check failed: %s", exc)
-    if need_live and client is None:
+    if need_live and client is None and not t["real_off"]:
         client = KalshiClient.from_env(http)
         if client is None:
             out["stops"].append("live mode but no API key: live strategies skipped")

@@ -16,6 +16,7 @@ def cfg(mode="paper", bankroll=40.0, **mentions_kw):
     c = load_config()
     c.raw["account"]["bankroll"] = bankroll
     c.raw["trading"]["mode"] = mode
+    c.raw["trading"]["real_money"] = True           # repo has real money off; tests opt in
     for name in ("mentions", "favorites", "macro_fade", "locks", "weather", "weather_late"):
         c.raw["trading"][name]["live"] = False      # tests opt in to real money explicitly
     c.raw["trading"]["mentions"].update({"contracts": 3, "word_pct": 0.05})   # sizes these tests were written for
@@ -502,7 +503,10 @@ def test_only_approved_strategies_trade_real_money():
     # Weather day-before was a small real-money test Nov 5-11 and is back on paper.
     c = load_config()
     live = {n for n in trader.strategies()
-            if trader.strategy_mode(c.raw["trading"]["mode"], c.raw["trading"].get(n, {})) == "live"}
+            if trader.strategy_mode("live", c.raw["trading"].get(n, {})) == "live"}
+    # Nov 28 ~10 PM ET (Alex: "the bot off completely"): real_money = false, so right now
+    # nothing is real; the set below is what would trade if Alex turns real money back on.
+    assert trader.settings(c)["mode"] == "paper" and trader.settings(c)["real_off"]
     # Alex, Nov 11 2:18 PM ET: late-day lows (weather_late) live in its place, 1 contract.
     # Alex, Nov 12 2:34 PM ET: Mentions back to paper (no edge in the audit), Fed/CPI 1 -> 3.
     # Alex, Nov 12 2:38 PM ET ("ok testing with real money"): the two new rules at 1 contract.
@@ -1016,3 +1020,63 @@ def test_favorites_mid_real_test_mid_size_entertainment():
     assert all(i.strategy == "favorites_mid" and i.count == 2 for i in out)
     assert {i.event for i in favorites.candidates(events, NOW, live, None)} == {"KXRT-BIG"}   # no overlap
     assert favorites_mid.extra(events, NOW, mid, live, {"KXRT-MID": {"KXRT-MID-X", "KXRT-MID-Y"}}) == []
+
+
+def test_real_money_off_beats_live_variable(monkeypatch):
+    """config real_money = false (Nov 28): even with TRADING_MODE=live, nothing real is
+    sent, resting real orders are cancelled, and strategies keep logging on paper."""
+    class Cl(FakeClient):
+        def cancel(self, oid, ticker=""):
+            self.cancelled.append(oid)
+    cl = Cl()
+    http = Http([mkt("a", 0.12, 0.16), mkt("b", 0.12, 0.16)])
+    c = cfg(mode="live", live=True)
+    c.raw["trading"]["real_money"] = True
+    out = trader.run(c, now=NOW, http=http, client=cl)
+    assert len(out["placed"]) == 2 and len(cl.placed) == 2
+    monkeypatch.setenv("TRADING_MODE", "live")
+    c.raw["trading"]["real_money"] = False
+    assert trader.settings(c)["mode"] == "paper"
+    out = trader.run(c, now=NOW + timedelta(minutes=5), http=http, client=cl)
+    assert out["mode"] == "paper" and len(cl.placed) == 2           # no new real order
+    assert sorted(cl.cancelled) == ["o1", "o2"] and "KILL SWITCH" in out["stops"][0]
+    assert all(r["mode"] == "paper" for r in out["placed"])
+
+
+def test_repo_config_has_real_money_off():
+    c = load_config()
+    assert c.raw["trading"]["real_money"] is False and c.raw["trading"]["mode"] == "paper"
+
+
+def test_close_all_sells_held_real_positions_at_the_bid(monkeypatch):
+    """close_all_positions (Nov 28): every held real position is sold at the bid, IOC,
+    and booked; then Kalshi's own position list is swept for anything else."""
+    class Cl(FakeClient):
+        sold, gets = [], []
+
+        def cancel(self, oid, ticker=""):
+            self.cancelled.append(oid)
+
+        def sell_now(self, ticker, side, price, count, cid):
+            self.sold.append((ticker, side, price, count))
+            return {"status": "executed", "fill_count": count}
+
+        def _get(self, path, params=None):
+            self.gets.append(path)
+            return {"market_positions": [{"ticker": "KXTRUMPMENTION-26NOV06-a", "position_fp": "-2"},
+                                         {"ticker": "KXTRUMPMENTION-26NOV06-z", "position_fp": "3"}]}
+    cl = Cl()
+    http = Http([mkt("a", 0.12, 0.16), mkt("z", 0.40, 0.44)])
+    c = cfg(mode="live", live=True)
+    trader.run(c, now=NOW, http=http, client=cl)
+    cl.orders["o1"] = {"status": "executed", "fill_count": 2}
+    monkeypatch.setenv("TRADING_MODE", "live")
+    c.raw["trading"].update(real_money=False, close_all_positions=True)
+    out = trader.run(c, now=NOW + timedelta(minutes=5), http=http, client=cl)
+    # ledger NO on "a" (2 held) sold at the NO bid 1 - 0.16 = 0.84; sweep sells the hand-held 3 YES "z" at 0.40
+    assert ("KXTRUMPMENTION-26NOV06-a", "no", 0.84, 2) in cl.sold
+    assert ("KXTRUMPMENTION-26NOV06-z", "yes", 0.40, 3) in cl.sold and len(cl.sold) == 2
+    r = next(r for r in trader.load() if r["ticker"].endswith("-a") and r["mode"] == "live")
+    assert r["status"] == "settled" and r["result"] == "exit"
+    assert any("CLOSE ALL" in s for s in out["stops"])
+    assert not out["placed"] or all(p["mode"] == "paper" for p in out["placed"])
