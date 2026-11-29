@@ -13,6 +13,15 @@ his call once paper results earn it. It is a small real-money test (~$37 bankrol
 started Nov 3, 2026; topped up to $49.71 on Nov 5) in place of paper trading; Alex adds money only if the
 record earns it. Be candid about odds and risk; no hype.
 
+## REAL MONEY OFF, ALL POSITIONS CLOSED (Nov 28, 2026)
+- Alex, Nov 28 ~9:52-9:56 PM ET: "Then the bot off completely please" / "Shut everything down and close all
+  positions". PR #379: `config.toml [trading] real_money = false` (beats the TRADING_MODE variable; live becomes
+  paper, resting real orders cancelled, no real buys) and `close_all_positions = true` (each 5-min run sells every
+  held real position at the bid, IOC reduce-only, then sweeps Kalshi's own position list). Paper logging and
+  data collection keep running. NO real money trades now. Turning real money back on needs Alex's explicit OK:
+  set `real_money = true`, `close_all_positions = false`, `mode = "live"`.
+- Everything below about live strategies is history.
+
 ## Server deleted (Nov 27, 2026)
 - The DigitalOcean droplet `kalshi-m15` ($12/mo) was DESTROYED Nov 27 ~10:10 PM ET (Alex: not paying $12/mo for a
   server doing nothing positive). Everything that ran there is gone: 15-min bot (paper), fast quake YES (real $0,

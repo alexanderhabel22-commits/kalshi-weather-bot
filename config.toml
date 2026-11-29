@@ -81,7 +81,13 @@ spread_inflation = 1.15
 # Even in "live", a strategy only trades real money once its own table says
 # live = true (it passed its paper test and Alex said go); otherwise paper.
 # New edge = a module in wxbot/strats/ (NAME + propose) + a [trading.<NAME>] table.
-mode = "live"                    # REAL money since Nov 5 7 PM ET (Alex's OK) for the strategies
+# REAL MONEY OFF since Nov 28, 2026 ~10 PM ET (Alex: "Then the bot off completely please").
+# real_money = false beats the TRADING_MODE variable: nothing real is sent (no buys, no exit
+# sells), resting real orders are cancelled, every strategy logs on paper only. Held real
+# positions settle on their own. Turning real money back on needs Alex's explicit OK.
+real_money = false
+close_all_positions = true       # Alex, Nov 28 ~9:56 PM ET: "Shut everything down and close all positions": sell every held real position at the bid each run until none is left
+mode = "paper"                   # was "live": REAL money from Nov 5 7 PM ET (Alex's OK) for the strategies
                                  # whose table says live = true: mentions, favorites, macro_fade,
                                  # weather_late (late-day lows, Nov 11). Weather day-before back
                                  # to paper Nov 11. LOCKs stay paper. KILL SWITCH: set the GitHub
