@@ -36,3 +36,15 @@ def no_swing_pause(request, monkeypatch):
     from wxbot import swing
     monkeypatch.setattr(swing, "pause_others", lambda cfg, now: False)
     yield
+
+
+@pytest.fixture(autouse=True)
+def pushes_switch_on(request, monkeypatch):
+    """config.toml has phone pushes OFF since Nov 28, 2026; the push-logic tests check
+    behaviour with pushes on. test_notify_switch checks the off switch itself."""
+    if request.module.__name__.endswith("test_notify_switch"):
+        yield
+        return
+    from wxbot import notify
+    monkeypatch.setattr(notify, "pushes_on", lambda cfg: True)
+    yield

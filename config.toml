@@ -51,6 +51,8 @@ max_open_frac = 0.60             # up to 60% open at once
 min_edge_lock = 0.02             # take locks with 2¢+ edge after fees
 
 [alerts]
+phone_pushes = false           # MASTER ntfy switch. false = no phone pushes at all (Alex, Nov 28 2026).
+                                 # Logging, reports, dashboard keep running. true = pushes back on.
 quiet_start = 0                  # no alerts from midnight...
 quiet_end = 7                    # ...to 7 AM (local)
 quiet_allows_locks = false

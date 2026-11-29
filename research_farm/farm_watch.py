@@ -93,9 +93,25 @@ def push_text(hits: list[dict]) -> tuple[str, str]:
     return title, "\n".join(lines)
 
 
+def pushes_on() -> bool:
+    """Same master switch as the main bot: config.toml [alerts] phone_pushes."""
+    try:
+        import tomllib
+        cfg = tomllib.loads((Path(__file__).resolve().parent.parent / "config.toml").read_text())
+        v = cfg.get("alerts", {}).get("phone_pushes", True)
+    except Exception:  # noqa: BLE001
+        return True
+    if isinstance(v, str):
+        return v.strip().lower() not in ("off", "false", "no", "0")
+    return bool(v)
+
+
 def send(title: str, msg: str, click: str) -> bool:
     topic = os.environ.get("NTFY_TOPIC")
     print(f"=== {title} ===\n{msg}")
+    if not pushes_on():
+        print("phone pushes off (config [alerts] phone_pushes = false): not sent")
+        return True
     if not topic or os.environ.get("DRY_RUN") == "1":
         return False
     body = json.dumps({"topic": topic, "title": title, "message": msg, "priority": 3,
