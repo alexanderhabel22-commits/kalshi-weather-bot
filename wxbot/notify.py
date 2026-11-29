@@ -11,12 +11,26 @@ from .util import Config, Http, HttpError
 log = logging.getLogger("wxbot")
 
 
+def pushes_on(cfg: Config) -> bool:
+    """Master phone-push switch: config [alerts] phone_pushes. Off since Nov 28, 2026
+    (Alex: "Turn off all ntfy alerts"). Everything else (logging, reports, dashboard) runs."""
+    v = cfg.get("alerts", "phone_pushes", True)
+    if isinstance(v, str):
+        return v.strip().lower() not in ("off", "false", "no", "0")
+    return bool(v)
+
+
 def send(http: Http | None, cfg: Config, title: str, message: str, *, priority: int = 3,
          tags: list[str] | None = None, click: str | None = None, dry_run: bool = False) -> bool:
     topic = os.environ.get("NTFY_TOPIC") or cfg.get("alerts", "ntfy_topic", "")
     server = (os.environ.get("NTFY_SERVER") or cfg.get("alerts", "ntfy_server", "")
               or "https://ntfy.sh").rstrip("/")
     print(f"\n=== {title} ===\n{message}\n")
+    if not pushes_on(cfg):
+        # Muted on purpose: report "handled" so callers log/dedupe as usual and don't
+        # retry every run or flag "alert not delivered".
+        log.info("phone pushes off ([alerts] phone_pushes = false): not sent")
+        return not dry_run
     if dry_run or not topic or http is None:
         if not topic and not dry_run:
             log.warning("NTFY_TOPIC not set: alert printed only")

@@ -67,6 +67,12 @@ record earns it. Be candid about odds and risk; no hype.
   file) on github.com afterward. The "Node.js 20 is deprecated" and "Ubuntu 26"
   annotations on runs are harmless; fixing the first means bumping action
   versions in `scan.yml`, so leave it to Alex or skip it.
+- **PHONE PUSHES OFF since Nov 28, 2026** (Alex: "Turn off all ntfy alerts too"). Master
+  switch `config.toml` `[alerts] phone_pushes = false`: `wxbot/notify.send` (every push from the
+  main bot, reports, radar, drift, reviews, stops, fills) and `research_farm/farm_watch.py` send
+  nothing and report the push as handled, so logging, reports and the dashboard carry on and
+  nothing retries. Workflows only pass the secret; none push on their own. Back on only with
+  Alex's OK: set `phone_pushes = true`.
 - ntfy topic was rotated on Nov 3 after the old one appeared in the public
   README. The topic lives only in the `NTFY_TOPIC` secret and Alex's ntfy app.
 
