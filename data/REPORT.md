@@ -1,6 +1,6 @@
 # Weather bot report
 
-Updated Sat Nov 28, 09:00 PM · bankroll $43.81 · risk level normal · EDGE alerts off
+Updated Sun Nov 29, 09:00 PM · bankroll $0.93 · risk level normal · EDGE alerts off
 
 ## Alerts sent to your phone
 
@@ -25,13 +25,13 @@ By type: LOCK 0-2 (-$4.47).
 
 | Day | Locks seen | Cheap enough to alert | Priced ≥98¢ when first seen |
 |---|---|---|---|
-| 2026-11-22 | 103 | 0 | 103 |
 | 2026-11-23 | 109 | 0 | 109 |
 | 2026-11-24 | 106 | 0 | 106 |
 | 2026-11-25 | 96 | 0 | 96 |
 | 2026-11-26 | 106 | 0 | 106 |
 | 2026-11-27 | 121 | 0 | 121 |
-| 2026-11-28 | 134 | 0 | 134 |
+| 2026-11-28 | 136 | 0 | 136 |
+| 2026-11-29 | 131 | 0 | 131 |
 
 Over these days, 0% of decided brackets were ever cheap enough to be worth buying. The rest were already priced in by other traders.
 
@@ -54,14 +54,14 @@ Verdict: keep near-lock alerts silent. Needs 50+ settled calls, a profit, and th
 
 | Lead time | City-days | Model bias | Model avg miss | 80% range held | NWS avg miss |
 |---|---|---|---|---|---|
-| More than 24h out | 3289 | +0.4°F | 1.9°F | 95% (target 80%) | 2.0°F |
-| 12–24h out | 1851 | +0.5°F | 1.5°F | 92% (target 80%) | 1.9°F |
-| 6–12h out | 930 | +0.3°F | 0.7°F | 94% (target 80%) | 1.7°F |
-| Last 6h | 652 | +0.1°F | 0.5°F | 93% (target 80%) | 1.5°F |
+| More than 24h out | 3457 | +0.4°F | 2.0°F | 94% (target 80%) | 2.0°F |
+| 12–24h out | 1943 | +0.5°F | 1.5°F | 91% (target 80%) | 1.9°F |
+| 6–12h out | 976 | +0.3°F | 0.7°F | 94% (target 80%) | 1.7°F |
+| Last 6h | 682 | +0.1°F | 0.5°F | 93% (target 80%) | 1.5°F |
 
 Bias is actual minus model median (positive = model too cold). If the 80% range holds far more than 80% of the time, the model is too unsure; far less, too sure.
 
-Biggest city biases (12h+ out): Denver low -2.6°F (n=141); Dallas high +2.2°F (n=141); San Antonio low -2.1°F (n=88); Austin low -2.1°F (n=141); Newark high +2.0°F (n=73).
+Biggest city biases (12h+ out): Denver low -2.7°F (n=147); Dallas high +2.2°F (n=147); Austin low -2.2°F (n=147); San Antonio low -2.2°F (n=94); Newark high +2.0°F (n=78).
 
 ## Rain census (silent test): monthly rain thresholds already passed
 
@@ -90,14 +90,13 @@ Provisional = NWS report plus hourly station rain since; official = NWS climate 
 
 Orders the bot would rest 1¢ inside the spread about 36 hours before close (no money). Filled = a real trade printed at our price or better.
 
-Placed 823 · open 72 · graded 751 · filled 629 (83%)
+Placed 859 · open 71 · graded 788 · filled 664 (84%)
 
-- All fills (1 contract each): 629 contracts, 270 won, P&L $-16.75 on $286.75 (-5.8%)
-- Certain fills only (traded through our price): 620 contracts, 261 won, P&L $-18.76 on $279.76 (-6.7%)
+- All fills (1 contract each): 664 contracts, 287 won, P&L $-15.30 on $302.30 (-5.1%)
+- Certain fills only (traded through our price): 654 contracts, 277 won, P&L $-17.99 on $294.99 (-6.1%)
 
 | Day | Fills | Won | P&L |
 |---|---|---|---|
-| 2026-11-18 | 30 | 10 | $-3.75 |
 | 2026-11-19 | 18 | 7 | $-1.88 |
 | 2026-11-20 | 24 | 12 | $-0.34 |
 | 2026-11-21 | 23 | 9 | $-2.29 |
@@ -107,23 +106,24 @@ Placed 823 · open 72 · graded 751 · filled 629 (83%)
 | 2026-11-25 | 26 | 15 | $+2.10 |
 | 2026-11-26 | 28 | 11 | $-1.45 |
 | 2026-11-27 | 29 | 12 | $-0.05 |
+| 2026-11-28 | 35 | 17 | $+1.45 |
 
 ## Paper test: late-day weather orders
 
 No money. From midday on, the rule sells the brackets that still need the temperature to pass today's low/high so far (kind need, buys NO) and buys the bracket that holds it (kind holds). Filled = a real trade printed at our price or better. Backtest for lows, need: +3.7c per contract in Sep-Nov 2026. The lows, need orders also trade real money (strategy weather_late).
 
-Written 1356 · open 72 · graded 1284 · filled 1112
+Written 1432 · open 81 · graded 1351 · filled 1163
 
 | Group | Fills | Won | P&L | Per contract (± 1 se) |
 |---|---|---|---|---|
-| lows, need | 265 | 188 | $+3.57 on $184.43 | +1.3c ±1.4 |
-| lows, holds | 116 | 66 | $+1.27 on $64.73 | +1.1c ±3.6 |
-| highs, need | 519 | 259 | $-12.50 on $271.50 | -2.4c ±0.8 |
-| highs, holds | 212 | 119 | $+5.51 on $113.49 | +2.6c ±2.8 |
+| lows, need | 275 | 195 | $+3.82 on $191.18 | +1.4c ±1.4 |
+| lows, holds | 119 | 68 | $+1.03 on $66.97 | +0.9c ±3.5 |
+| highs, need | 548 | 274 | $-12.90 on $286.90 | -2.4c ±0.8 |
+| highs, holds | 221 | 123 | $+4.05 on $118.95 | +1.8c ±2.7 |
 
 ## Automatic trading
 
-Mode: **live** · bankroll $43.81 · caps: 10 contracts/order, $43.81 open (100%), daily stop $-4.38 (10%), total stop $-10.95 (25%)
+Mode: **paper** · bankroll $0.93 · caps: 10 contracts/order, $0.93 open (100%), daily stop $-0.09 (10%), total stop $-0.23 (25%) · **HALTED: live**
 
 Scale-up kit: **OFF** (switches on after the 500-contract reviews + Nov 17 checkpoint). At this bankroll it would use the 'test money' tier.
 
@@ -131,22 +131,22 @@ Scale-up kit: **OFF** (switches on after the 500-contract reviews + Nov 17 check
 |---|---|---|---|---|---|---|
 | ai_fade | live | 2 | 0 | 2 | 2 | $+0.73 |
 | ai_fade | paper | 1 | 0 | 1 | 1 | $+0.32 |
-| fade_leads | live | 1 | 1 | 1 | 0 | $+0.00 |
+| fade_leads | live | 1 | 0 | 1 | 1 | $+0.00 |
 | fade_leads_paper | paper | 1 | 1 | 1 | 0 | $+0.00 |
 | favorites | live | 20 | 0 | 17 | 17 | $+3.37 |
 | favorites | paper | 4 | 0 | 4 | 4 | $+0.28 |
-| favorites_mid | live | 1 | 1 | 0 | 0 | $+0.00 |
+| favorites_mid | live | 1 | 0 | 0 | 0 | $+0.00 |
 | fx_paper | paper | 81 | 65 | 81 | 16 | $+1.69 |
-| macro_fade | live | 10 | 6 | 6 | 3 | $-0.63 |
+| macro_fade | live | 10 | 0 | 6 | 6 | $-0.19 |
 | macro_fade | paper | 4 | 0 | 4 | 4 | $-0.60 |
-| macro_wide | live | 15 | 2 | 6 | 6 | $+0.45 |
+| macro_wide | live | 16 | 0 | 7 | 7 | $+0.41 |
 | macro_wide | paper | 3 | 0 | 2 | 2 | $+0.23 |
 | mentions | live | 11 | 0 | 11 | 11 | $+3.96 |
 | mentions | paper | 11 | 0 | 11 | 11 | $+0.90 |
 | mentions_wide | paper | 18 | 1 | 16 | 16 | $+1.11 |
 | ndx_range | live | 60 | 0 | 0 | 0 | $+0.00 |
-| oneoff | live | 1 | 1 | 1 | 0 | $+0.00 |
-| quake_ladder | live | 9 | 2 | 9 | 7 | $-0.88 |
+| oneoff | live | 1 | 0 | 1 | 1 | $-0.14 |
+| quake_ladder | live | 9 | 0 | 9 | 9 | $-0.93 |
 | quake_no | live | 5 | 0 | 5 | 5 | $-0.24 |
 | quake_no_paper | paper | 4 | 0 | 4 | 4 | $-1.14 |
 | rain_evening | live | 8 | 0 | 8 | 8 | $-0.89 |
@@ -164,7 +164,7 @@ Mode: **APPLIED to live sizing** · last re-graded 2026-11-28 · hurdle 3c profi
 | Strategy | Settled events (real/paper) | Risked | Profit | Per $1 | Trust | Grade | Size x |
 |---|---|---|---|---|---|---|---|
 | ai_fade | 2/0 | $8.07 | $+0.73 | +9.0c | 2% | +3.1c | 1.04 (target 1.04) |
-| fade_leads | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
+| fade_leads | 1/0 | $1.72 | $+0.00 | +0.0c | 1% | +3.0c | 1.00 (target 0.99) |
 | fade_leads_paper | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
 | favorites | 7/0 | $60.81 | $+3.37 | +5.5c | 9% | +3.2c | 1.08 (target 1.08) |
 | favorites_mid | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
@@ -173,13 +173,13 @@ Mode: **APPLIED to live sizing** · last re-graded 2026-11-28 · hurdle 3c profi
 | gas_fav_paper | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
 | locks | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
 | m15_natgas | 248/0 | $205.64 | $+0.36 | +0.2c | 60% | +1.3c | 0.75 (target 0.44) |
-| macro_fade | 3/0 | $2.63 | $-0.63 | -23.9c | 3% | +2.3c | 0.77 (target 0.77) |
-| macro_wide | 3/0 | $8.37 | $+0.45 | +5.4c | 2% | +3.0c | 1.01 (target 1.01) |
+| macro_fade | 5/0 | $15.53 | $-0.19 | -1.2c | 2% | +2.9c | 0.77 (target 0.97) |
+| macro_wide | 4/0 | $10.07 | $+0.41 | +4.1c | 2% | +3.0c | 1.01 (target 1.01) |
 | mentions | 5/0 | $32.04 | $+3.96 | +12.4c | 3% | +3.3c | 1.09 (target 1.09) |
 | mentions_wide | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
 | ndx_range | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
-| oneoff | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
-| quake_ladder | 4/0 | $5.88 | $-0.88 | -15.0c | 2% | +2.6c | 0.84 (target 0.88) |
+| oneoff | 1/0 | $7.03 | $-0.14 | -2.0c | 1% | +3.0c | 1.00 (target 0.99) |
+| quake_ladder | 5/0 | $7.43 | $-0.93 | -12.5c | 2% | +2.6c | 0.84 (target 0.88) |
 | quake_ladder_paper | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
 | quake_no | 4/0 | $6.24 | $-0.24 | -3.9c | 3% | +2.8c | 0.89 (target 0.92) |
 | quake_no_guard_paper | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
@@ -194,7 +194,7 @@ Trust = how much the grade follows the strategy's own record instead of the hurd
 
 ## New Kalshi markets (launch watcher)
 
-Watching 17195 series since 2026-11-05; 400 new series have opened markets, 858 waiting for their first market.
+Watching 17198 series since 2026-11-05; 400 new series have opened markets, 861 waiting for their first market.
 
 
 | Opened | Series | Category | Freq | Markets | Spread | Test |
@@ -217,6 +217,6 @@ Watching 17195 series since 2026-11-05; 400 new series have opened markets, 858 
 
 ## Bot health
 
-Scans per day: 11-22: 292, 11-23: 290, 11-24: 291, 11-25: 283, 11-26: 291, 11-27: 291, 11-28: 254
+Scans per day: 11-23: 290, 11-24: 291, 11-25: 283, 11-26: 291, 11-27: 291, 11-28: 290, 11-29: 256
 
 - 2026-11-17: could not reach NWS observations
