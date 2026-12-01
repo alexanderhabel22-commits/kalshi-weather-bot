@@ -67,8 +67,9 @@ def test_fill_flags():
 
 
 class Http:
-    def __init__(self, result="", trades=()):
+    def __init__(self, result="", trades=(), extra=None):
         self.result, self.trades, self.calls = result, list(trades), []
+        self.extra = extra or {}
 
     def get_json(self, url, params=None, headers=None):
         self.calls.append(url)
@@ -78,7 +79,8 @@ class Http:
         if url.endswith("/markets/trades"):
             return {"trades": [{"yes_price_dollars": f"{p:.2f}"} for p in self.trades], "cursor": ""}
         if "/markets/" in url:
-            return {"market": {"close_time": CLOSE.isoformat(), "result": self.result}}
+            return {"market": {"close_time": CLOSE.isoformat(), "result": self.result,
+                               **self.extra}}
         raise HttpError(404, url)
 
 
@@ -107,3 +109,18 @@ def test_place_once_at_36h_then_fill_and_grade():
     db.save_orders(orders)
     text = "\n".join(db.report_section(db.load_orders()))
     assert "filled 1 (50%)" in text and "$-0.11" in text
+
+
+def test_scalar_settlement_grades_at_settlement_value():
+    # Kalshi sometimes settles weather at a fair price (result "scalar", San Diego Nov 17)
+    orders = [{"ticker": "KXHIGHNY-26NOV06-B60.5", "side": side, "price": px, "status": "open",
+               "close": CLOSE.isoformat(), "placed_at": (CLOSE - timedelta(hours=10)).isoformat()}
+              for side, px in (("yes", 0.18), ("no", 0.71))]
+    # not finalized yet -> left open
+    assert db.settle(Http("scalar", trades=[0.10],
+                          extra={"status": "closed"}), orders, CLOSE + timedelta(hours=8)) == 0
+    http = Http("scalar", trades=[0.10, 0.40],
+                extra={"status": "finalized", "settlement_value_dollars": "0.0100"})
+    assert db.settle(http, orders, CLOSE + timedelta(days=6)) == 2
+    assert [o["pnl"] for o in orders] == ["-0.17", "0.28"]
+    assert all(o["status"] == "filled" and o["result"] == "scalar" for o in orders)
