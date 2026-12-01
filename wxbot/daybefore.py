@@ -248,7 +248,13 @@ def settle(http: Http, orders: list[dict], now: datetime) -> int:
             continue
         close = parse_iso(m.get("close_time"))
         res = (m.get("result") or "").lower()
-        if close is None or now < close or res not in ("yes", "no"):
+        yes_val = {"yes": 1.0, "no": 0.0}.get(res)
+        if res == "scalar" and (m.get("status") or "").lower() in ("finalized", "settled") \
+                and m.get("settlement_value_dollars") not in (None, ""):
+            # Kalshi settled at a fair price instead of yes/no (San Diego Nov 17):
+            # YES is paid settlement_value_dollars, NO the rest
+            yes_val = min(max(float(m["settlement_value_dollars"]), 0.0), 1.0)
+        if close is None or now < close or yes_val is None:
             continue
         try:
             prints = trade_prices(http, tk, parse_iso(o["placed_at"]), close)
@@ -257,10 +263,10 @@ def settle(http: Http, orders: list[dict], now: datetime) -> int:
             continue
         price = float(o["price"])
         touched, through = fill_flags(o["side"], price, prints)
-        won = res == o["side"]
+        payout = yes_val if o["side"] == "yes" else 1.0 - yes_val
         o.update(status="filled" if touched else "unfilled", touched=int(touched),
                  through=int(through), result=res, settled_at=now.isoformat(timespec="seconds"),
-                 pnl=f"{(1.0 if won else 0.0) - price:.2f}" if touched else "")
+                 pnl=f"{payout - price:.2f}" if touched else "")
         n += 1
     return n
 
