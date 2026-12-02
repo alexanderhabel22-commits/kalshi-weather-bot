@@ -48,9 +48,7 @@
     "max_cpc": -2.0,
     "min_fills": 50
    },
-   "series": [
-    "KXMC"
-   ]
+   "series": []
   },
   "favorites_mid": {
    "contracts": 0,
@@ -85,9 +83,7 @@
     "max_cpc": -5.0,
     "min_fills": 20
    },
-   "series": [
-    "KXCPIYOY"
-   ]
+   "series": []
   },
   "macro_wide": {
    "contracts": 12,
@@ -104,7 +100,6 @@
     "min_fills": 20
    },
    "series": [
-    "KXAAAGASW",
     "KXJOBLESSCLAIMS"
    ]
   },
@@ -236,17 +231,17 @@
    ]
   },
   "weather_late": {
-   "contracts": 431,
-   "cpc": -1.9111969111969112,
-   "cpc_last20": -14.25,
+   "contracts": 432,
+   "cpc": -2.0846153846153848,
+   "cpc_last20": -12.7,
    "fill_rate": 0.8552631578947368,
-   "fills": 259,
+   "fills": 260,
    "flags": [
-    "ADVERSE SELECTION: orders we missed would have made +14.8c, fills made -1.9c"
+    "ADVERSE SELECTION: orders we missed would have made +14.8c, fills made -2.1c"
    ],
    "missed": 30,
    "missed_cpc": 14.766666666666667,
-   "pnl": -8.15,
+   "pnl": -8.62,
    "rule": {
     "max_cpc": -3.0,
     "min_fills": 50
@@ -261,30 +256,22 @@
   }
  },
  "last_new": [
-  "KXCHAMPTOUR",
-  "KXGM",
-  "KXNCAAFCFPEXACTORDER",
-  "KXPGAHOLESCORE",
-  "KXPREMMATCH",
-  "KXTMM",
-  "KXTSAXMASPEAKDAY",
-  "KXURCMATCH",
-  "KXUSDCNHAD",
-  "KXUSDCZKAD",
-  "KXUSDHKDAD",
-  "KXUSDHUFAD",
-  "KXUSDIDRAD",
-  "KXUSDKRWAD",
-  "KXUSDMYRAD",
-  "KXUSDPHPAD",
-  "KXUSDPLNAD",
-  "KXUSDSGDAD",
-  "KXUSDTHBAD",
-  "KXUSDTRYAD",
-  "KXUSDTWDAD",
-  "KXUSDZARAD"
+  "KXFEDXMASEVE",
+  "KXFEIJOOVOTES",
+  "KXFIBAECUPSPREAD",
+  "KXFIBAECUPTOTAL",
+  "KXGOHMERTCONF",
+  "KXINTLFRIENDLYGAME",
+  "KXLSBGAME",
+  "KXMSCOURTDISTRICTS",
+  "KXNYOPENPRIM",
+  "KXPBAGAME",
+  "KXPRESCRYPTOBANHOUSE",
+  "KXRAINDAYSLAX",
+  "KXSPAINCITIZENPRIORITY",
+  "KXSURVPRICELAW"
  ],
- "last_run": "2026-12-02T00:26:55+00:00",
+ "last_run": "2026-12-02T16:07:52+00:00",
  "listings": {
   "KX10YRRATE15M": {
    "category": "Financials",
@@ -2476,6 +2463,18 @@
    "series": "KXFACUPGAME",
    "title": "Wycombe vs Milton Keynes: Regulation Time Moneyline"
   },
+  "KXFEDXMASEVE": {
+   "category": "Politics",
+   "events": 1,
+   "example": "KXFEDXMASEVE-26DEC24-DEC25",
+   "example_event": "KXFEDXMASEVE-26DEC24",
+   "exchange_index": 0,
+   "first_markets": "2026-12-02T16:07:52+00:00",
+   "first_seen": "2026-12-02T16:07:52+00:00",
+   "n_markets": 1,
+   "series": "KXFEDXMASEVE",
+   "title": "Will Trump give federal workers Christmas Eve off?"
+  },
   "KXFEIJOOPM": {
    "category": "Elections",
    "events": 1,
@@ -2488,6 +2487,18 @@
    "series": "KXFEIJOOPM",
    "title": "When will Alberto N\u00fa\u00f1ez Feij\u00f3o become the next Prime Minister of Spain?"
   },
+  "KXFEIJOOVOTES": {
+   "category": "Elections",
+   "events": 1,
+   "example": "KXFEIJOOVOTES-27APR01-AL189",
+   "example_event": "KXFEIJOOVOTES-27APR01",
+   "exchange_index": 0,
+   "first_markets": "2026-12-02T16:07:52+00:00",
+   "first_seen": "2026-12-02T16:07:52+00:00",
+   "n_markets": 8,
+   "series": "KXFEIJOOVOTES",
+   "title": "How many votes will Feij\u00f3o get on his first investiture ballot?"
+  },
   "KXFIBAECUPGAME": {
    "category": "Sports",
    "events": 1,
@@ -2496,6 +2507,24 @@
    "first_seen": "2026-12-01T19:18:10+00:00",
    "series": "KXFIBAECUPGAME",
    "title": "KB Bashkimi vs Manchester Basketball"
+  },
+  "KXFIBAECUPSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "example_event": "KXFIBAECUPSPREAD-26DEC021400BASMAN",
+   "exchange_index": 3,
+   "first_seen": "2026-12-02T16:07:52+00:00",
+   "series": "KXFIBAECUPSPREAD",
+   "title": "KB Bashkimi vs Manchester Basketball: Spread"
+  },
+  "KXFIBAECUPTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "example_event": "KXFIBAECUPTOTAL-26DEC021400BASMAN",
+   "exchange_index": 3,
+   "first_seen": "2026-12-02T16:07:52+00:00",
+   "series": "KXFIBAECUPTOTAL",
+   "title": "KB Bashkimi vs Manchester Basketball: Total Points"
   },
   "KXFIBAGAME": {
    "category": "Sports",
@@ -2682,6 +2711,18 @@
    "n_markets": 10,
    "series": "KXGM",
    "title": "GM U.S. vehicle deliveries in Q4 2026"
+  },
+  "KXGOHMERTCONF": {
+   "category": "Politics",
+   "events": 1,
+   "example": "KXGOHMERTCONF-26DEC02",
+   "example_event": "KXGOHMERTCONF-26DEC02",
+   "exchange_index": 0,
+   "first_markets": "2026-12-02T16:07:52+00:00",
+   "first_seen": "2026-12-02T16:07:52+00:00",
+   "n_markets": 1,
+   "series": "KXGOHMERTCONF",
+   "title": "Will the Senate confirm Louie Gohmert as U.S. attorney?"
   },
   "KXGOLDBACH": {
    "category": "Science and Technology",
@@ -3084,6 +3125,15 @@
    "n_markets": 2,
    "series": "KXINDONESIAVP",
    "title": "Who will be the next Vice President of Indonesia?"
+  },
+  "KXINTLFRIENDLYGAME": {
+   "category": "Sports",
+   "events": 1,
+   "example_event": "KXINTLFRIENDLYGAME-26DEC09PERPAN",
+   "exchange_index": 0,
+   "first_seen": "2026-12-02T16:07:52+00:00",
+   "series": "KXINTLFRIENDLYGAME",
+   "title": "Peru vs Panama"
   },
   "KXINX15M": {
    "category": "Financials",
@@ -3748,6 +3798,15 @@
    "series": "KXLPBCGAME",
    "title": "Leones de Santa Marta vs Toros de Sincelejo"
   },
+  "KXLSBGAME": {
+   "category": "Sports",
+   "events": 2,
+   "example_event": "KXLSBGAME-26DEC051710NACFLA",
+   "exchange_index": 3,
+   "first_seen": "2026-12-02T16:07:52+00:00",
+   "series": "KXLSBGAME",
+   "title": "Club Nacional vs Flamengo RJ"
+  },
   "KXMACRONENDORSE27": {
    "category": "Elections",
    "events": 1,
@@ -3939,6 +3998,18 @@
    "n_markets": 9,
    "series": "KXMRVLREV",
    "title": "Marvell revenue in Q3 2027"
+  },
+  "KXMSCOURTDISTRICTS": {
+   "category": "Politics",
+   "events": 1,
+   "example": "KXMSCOURTDISTRICTS-27JAN01-27JAN01",
+   "example_event": "KXMSCOURTDISTRICTS-27JAN01",
+   "exchange_index": 0,
+   "first_markets": "2026-12-02T16:07:52+00:00",
+   "first_seen": "2026-12-02T16:07:52+00:00",
+   "n_markets": 1,
+   "series": "KXMSCOURTDISTRICTS",
+   "title": "Will Mississippi redraw its Supreme Court districts in 2026?"
   },
   "KXMXCPIYOY": {
    "category": "Economics",
@@ -4558,6 +4629,18 @@
    "series": "KXNYCOPENPRIM",
    "title": "Will New York City hold an open primaries referendum?"
   },
+  "KXNYOPENPRIM": {
+   "category": "Politics",
+   "events": 1,
+   "example": "KXNYOPENPRIM-29JAN01-29JAN01",
+   "example_event": "KXNYOPENPRIM-29JAN01",
+   "exchange_index": 0,
+   "first_markets": "2026-12-02T16:07:52+00:00",
+   "first_seen": "2026-12-02T16:07:52+00:00",
+   "n_markets": 2,
+   "series": "KXNYOPENPRIM",
+   "title": "Will New York adopt statewide open primaries?"
+  },
   "KXNYSENMAJ": {
    "category": "Politics",
    "events": 1,
@@ -4626,6 +4709,15 @@
    "first_seen": "2026-11-29T19:14:24+00:00",
    "series": "KXOVERWATCH",
    "title": "Overwatch Champions Series World Finals Champion"
+  },
+  "KXPBAGAME": {
+   "category": "Sports",
+   "events": 2,
+   "example_event": "KXPBAGAME-26DEC040630ROADCON",
+   "exchange_index": 3,
+   "first_seen": "2026-12-02T16:07:52+00:00",
+   "series": "KXPBAGAME",
+   "title": "Road Warriors vs Converge Fiberxers"
   },
   "KXPERLIGA1ADVANCE": {
    "category": "Sports",
@@ -4900,6 +4992,18 @@
    "series": "KXPREMMATCH",
    "title": "Bristol Bears vs Bath Rugby"
   },
+  "KXPRESCRYPTOBANHOUSE": {
+   "category": "Politics",
+   "events": 1,
+   "example": "KXPRESCRYPTOBANHOUSE-26DEC-28JAN01",
+   "example_event": "KXPRESCRYPTOBANHOUSE-26DEC",
+   "exchange_index": 0,
+   "first_markets": "2026-12-02T16:07:52+00:00",
+   "first_seen": "2026-12-02T16:07:52+00:00",
+   "n_markets": 2,
+   "series": "KXPRESCRYPTOBANHOUSE",
+   "title": "Will the House pass a presidential crypto ban?"
+  },
   "KXPRESDEBATECOUNTD": {
    "category": "Elections",
    "events": 1,
@@ -5061,6 +5165,18 @@
    "n_markets": 51,
    "series": "KXRAINCHRISTMAS",
    "title": "Where will it rain on Christmas?"
+  },
+  "KXRAINDAYSLAX": {
+   "category": "Climate and Weather",
+   "events": 1,
+   "example": "KXRAINDAYSLAX-19DEC26-05JAN27-T8",
+   "example_event": "KXRAINDAYSLAX-19DEC26-05JAN27",
+   "exchange_index": 0,
+   "first_markets": "2026-12-02T16:07:52+00:00",
+   "first_seen": "2026-12-02T16:07:52+00:00",
+   "n_markets": 4,
+   "series": "KXRAINDAYSLAX",
+   "title": "Rainy days in Los Angeles over the holidays?"
   },
   "KXRAINNYE": {
    "category": "Climate and Weather",
@@ -5506,6 +5622,18 @@
    "series": "KXSNOWNYE",
    "title": "Where will it snow on New Year's Eve?"
   },
+  "KXSPAINCITIZENPRIORITY": {
+   "category": "Politics",
+   "events": 1,
+   "example": "KXSPAINCITIZENPRIORITY-28JAN01",
+   "example_event": "KXSPAINCITIZENPRIORITY-28JAN01",
+   "exchange_index": 0,
+   "first_markets": "2026-12-02T16:07:52+00:00",
+   "first_seen": "2026-12-02T16:07:52+00:00",
+   "n_markets": 1,
+   "series": "KXSPAINCITIZENPRIORITY",
+   "title": "Will Spain give citizens priority for public benefits before 2028?"
+  },
   "KXSRBCUPADVANCE": {
    "category": "Sports",
    "events": 4,
@@ -5664,6 +5792,18 @@
    "first_seen": "2026-12-01T19:18:10+00:00",
    "series": "KXSURFCOMPETITION",
    "title": "Women's Lexus Pipe Masters Winner"
+  },
+  "KXSURVPRICELAW": {
+   "category": "Politics",
+   "events": 1,
+   "example": "KXSURVPRICELAW-28JAN01",
+   "example_event": "KXSURVPRICELAW-28JAN01",
+   "exchange_index": 0,
+   "first_markets": "2026-12-02T16:07:52+00:00",
+   "first_seen": "2026-12-02T16:07:52+00:00",
+   "n_markets": 1,
+   "series": "KXSURVPRICELAW",
+   "title": "Will Congress restrict surveillance pricing before 2028?"
   },
   "KXSVK1LBTTS": {
    "category": "Sports",
@@ -7628,10 +7768,16 @@
    "new": 22,
    "placed": 1,
    "t": "2026-12-02T00:26:55+00:00"
+  },
+  {
+   "events": 19554,
+   "new": 14,
+   "placed": 1,
+   "t": "2026-12-02T16:07:52+00:00"
   }
  ],
- "open_events": 19412,
- "open_series": 5038,
+ "open_events": 19554,
+ "open_series": 5088,
  "paper": [
   {
    "cents": 3.0,
@@ -10323,7 +10469,7 @@
    "title": "Will there be more than 380 transit calls through the Bosporus Strait from Nov 23, 2026 to Nov 29, 2"
   },
   {
-   "checked_at": "2026-12-02T00:26:55+00:00",
+   "checked_at": "2026-12-02T16:07:52+00:00",
    "close": "2026-12-08T15:00:00Z",
    "event": "KXBOSPORUSWEEKLY-26DEC06",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -10337,7 +10483,7 @@
    "title": "Will there be more than 400 transit calls through the Bosporus Strait from Nov 30, 2026 to Dec 6, 20"
   },
   {
-   "checked_at": "2026-12-02T00:26:55+00:00",
+   "checked_at": "2026-12-02T16:07:52+00:00",
    "close": "2026-12-08T15:00:00Z",
    "event": "KXBOSPORUSWEEKLY-26DEC06",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -10400,7 +10546,7 @@
    "title": "Will there be more than 540 transit calls through the Cape of Good Hope from Nov 23, 2026 to Nov 29,"
   },
   {
-   "checked_at": "2026-12-02T00:26:55+00:00",
+   "checked_at": "2026-12-02T16:07:52+00:00",
    "close": "2026-12-08T15:00:00Z",
    "event": "KXGOODHOPEWEEKLY-26DEC06",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -10414,7 +10560,7 @@
    "title": "Will there be more than 600 transit calls through the Cape of Good Hope from Nov 30, 2026 to Dec 6, "
   },
   {
-   "checked_at": "2026-12-02T00:26:55+00:00",
+   "checked_at": "2026-12-02T16:07:52+00:00",
    "close": "2026-12-08T15:00:00Z",
    "event": "KXGOODHOPEWEEKLY-26DEC06",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -10428,7 +10574,7 @@
    "title": "Will there be more than 580 transit calls through the Cape of Good Hope from Nov 30, 2026 to Dec 6, "
   },
   {
-   "checked_at": "2026-12-02T00:26:55+00:00",
+   "checked_at": "2026-12-02T16:07:52+00:00",
    "close": "2026-12-08T15:00:00Z",
    "event": "KXGOODHOPEWEEKLY-26DEC06",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -10458,7 +10604,7 @@
    "title": "Will there be more than 1700 transit calls through the Malacca Strait from Nov 23, 2026 to Nov 29, 2"
   },
   {
-   "checked_at": "2026-12-02T00:26:55+00:00",
+   "checked_at": "2026-12-02T16:07:52+00:00",
    "close": "2026-12-08T15:00:00Z",
    "event": "KXMALACCAWEEKLY-26DEC06",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -10504,7 +10650,7 @@
    "title": "Will there be more than 1650 transit calls through the Taiwan Strait from Nov 23, 2026 to Nov 29, 20"
   },
   {
-   "checked_at": "2026-12-02T00:26:55+00:00",
+   "checked_at": "2026-12-02T16:07:52+00:00",
    "close": "2026-12-08T15:00:00Z",
    "event": "KXTAIWANSTRAITWEEKLY-26DEC06",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -10518,7 +10664,7 @@
    "title": "Will there be more than 1750 transit calls through the Taiwan Strait from Nov 30, 2026 to Dec 6, 202"
   },
   {
-   "checked_at": "2026-12-02T00:26:55+00:00",
+   "checked_at": "2026-12-02T16:07:52+00:00",
    "close": "2026-12-08T15:00:00Z",
    "event": "KXTAIWANSTRAITWEEKLY-26DEC06",
    "placed_at": "2026-11-26T19:37:55+00:00",
@@ -10580,7 +10726,7 @@
    "title": "Will any person receive a presidential pardon before Dec 1, 2026? Before Dec 1, 2026"
   },
   {
-   "checked_at": "2026-12-02T00:26:55+00:00",
+   "checked_at": "2026-12-02T16:07:52+00:00",
    "close": "2026-12-09T11:59:00Z",
    "event": "KXMXCPIYOY-26DEC09",
    "placed_at": "2026-11-28T14:34:24+00:00",
@@ -10660,7 +10806,7 @@
    "title": "Will Eurostat\u2019s flash estimate of the euro area\u2019s annual inflation rate for November 2026 be above 3"
   },
   {
-   "checked_at": "2026-12-02T00:26:55+00:00",
+   "checked_at": "2026-12-02T16:07:52+00:00",
    "close": "2026-12-09T11:59:00Z",
    "event": "KXMXCPIYOY-26DEC09",
    "placed_at": "2026-11-30T14:33:11+00:00",
@@ -10674,7 +10820,7 @@
    "title": "Will Mexico\u2019s full-month annual headline inflation rate for November 2026 be above 4.3%? Above 4.3%"
   },
   {
-   "checked_at": "2026-12-02T00:26:55+00:00",
+   "checked_at": "2026-12-02T16:07:52+00:00",
    "close": "2026-12-15T04:59:00Z",
    "event": "KXARGFALKLANDS-28JAN01",
    "placed_at": "2026-12-01T05:13:07+00:00",
@@ -10688,7 +10834,7 @@
    "title": "Will Argentina pass its Falklands sovereignty bill before Dec 15, 2026? Before Dec 15, 2026"
   },
   {
-   "checked_at": "2026-12-02T00:26:55+00:00",
+   "checked_at": "2026-12-02T16:07:52+00:00",
    "close": "2026-12-08T04:59:00Z",
    "event": "KXARGFALKLANDS-28JAN01",
    "placed_at": "2026-12-02T00:26:55+00:00",
@@ -10700,6 +10846,20 @@
    "taker": false,
    "ticker": "KXARGFALKLANDS-28JAN01-26DEC08",
    "title": "Will Argentina pass its Falklands sovereignty bill before Dec 8, 2026? Before Dec 8, 2026"
+  },
+  {
+   "checked_at": "2026-12-02T16:07:52+00:00",
+   "close": "2026-12-08T04:59:00Z",
+   "event": "KXCHENGLIWUNOUT-26NOV",
+   "placed_at": "2026-12-02T16:07:52+00:00",
+   "price": 0.91,
+   "rule": "longshot_no",
+   "series": "KXCHENGLIWUNOUT",
+   "side": "no",
+   "status": "resting",
+   "taker": false,
+   "ticker": "KXCHENGLIWUNOUT-26NOV-26DEC08",
+   "title": "Will Cheng Li-wun be out as Chairperson of the Kuomintang (KMT) before Dec 8, 2026? Before Dec 8, 20"
   }
  ],
  "pushed": {
@@ -12541,13 +12701,17 @@
   "KXFEDMEET",
   "KXFEDMENTION",
   "KXFEDREFORM",
+  "KXFEDXMASEVE",
   "KXFEIJOOPM",
+  "KXFEIJOOVOTES",
   "KXFENTYTTS",
   "KXFERCPJM",
   "KXFERT",
   "KXFESTIVALEVENT",
   "KXFETTERMANSWITCH",
   "KXFIBAECUPGAME",
+  "KXFIBAECUPSPREAD",
+  "KXFIBAECUPTOTAL",
   "KXFIBAGAME",
   "KXFIBASPREAD",
   "KXFIBATOTAL",
@@ -12692,6 +12856,7 @@
   "KXGLASGOWCOUNCIL",
   "KXGM",
   "KXGOAASSEMBLY",
+  "KXGOHMERTCONF",
   "KXGOLD15M",
   "KXGOLDBACH",
   "KXGOLDD",
@@ -13009,6 +13174,7 @@
   "KXINTC",
   "KXINTCA",
   "KXINTERSTELLAR",
+  "KXINTLFRIENDLYGAME",
   "KXINTRANSEMP",
   "KXINX",
   "KXINX15M",
@@ -13499,6 +13665,7 @@
   "KXLPGAR2LEAD",
   "KXLPGAR3LEAD",
   "KXLPGATOUR",
+  "KXLSBGAME",
   "KXLTGOVRACE",
   "KXLUBGAME",
   "KXLUCASRESIGN",
@@ -13762,6 +13929,7 @@
   "KXMSCIADDQ",
   "KXMSCIREMOVEQ",
   "KXMSCOTTON",
+  "KXMSCOURTDISTRICTS",
   "KXMSFTPERM",
   "KXMSGOVRUN",
   "KXMSPSNOWM",
@@ -14621,6 +14789,7 @@
   "KXNYCTAXMILLIONS",
   "KXNYDATACENTERS",
   "KXNYNJPORTTEU",
+  "KXNYOPENPRIM",
   "KXNYQSBS",
   "KXNYSECEEMP",
   "KXNYSECIRCUIT",
@@ -14765,6 +14934,7 @@
   "KXPAYA",
   "KXPAYROLLS",
   "KXPAYROLLSPARTYCOMBO",
+  "KXPBAGAME",
   "KXPBR",
   "KXPBRA",
   "KXPCECORE",
@@ -14900,6 +15070,7 @@
   "KXPREM",
   "KXPREMIERLEAGUE",
   "KXPREMMATCH",
+  "KXPRESCRYPTOBANHOUSE",
   "KXPRESDEBATECANDD",
   "KXPRESDEBATECANDR",
   "KXPRESDEBATECOUNTD",
@@ -14994,6 +15165,7 @@
   "KXRAINCOACHELLA",
   "KXRAINDALM",
   "KXRAINDAUS",
+  "KXRAINDAYSLAX",
   "KXRAINDBOS",
   "KXRAINDCHI",
   "KXRAINDCLL",
@@ -15501,6 +15673,7 @@
   "KXSPAINABROAD",
   "KXSPAINANYSEAT",
   "KXSPAINBULLFIGHTING",
+  "KXSPAINCITIZENPRIORITY",
   "KXSPAINCOMBO",
   "KXSPAINFACOUNT",
   "KXSPAINGOVT",
@@ -15656,6 +15829,7 @@
   "KXSUPERVOTEDARIO",
   "KXSUPREMECOURTCHARGE",
   "KXSURFCOMPETITION",
+  "KXSURVPRICELAW",
   "KXSUSPENDGASTAX",
   "KXSVK1LBTTS",
   "KXSVK1LGAME",
@@ -18336,6 +18510,13 @@
     "spread": 0.1,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 2,
+    "quoted": 2,
+    "spread": 0.1,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 0.0
    }
   ],
   "KXALBUMCHART": [
@@ -18459,6 +18640,13 @@
     "spread": 0.04,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 38502.1
+   },
+   {
+    "n": 67,
+    "quoted": 52,
+    "spread": 0.04,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 39547.5
    }
   ],
   "KXALPOGERETRACT": [
@@ -18581,6 +18769,13 @@
     "quoted": 6,
     "spread": 0.08,
     "t": "2026-12-02T00:26:55+00:00",
+    "vol": 200.0
+   },
+   {
+    "n": 6,
+    "quoted": 6,
+    "spread": 0.03,
+    "t": "2026-12-02T16:07:52+00:00",
     "vol": 200.0
    }
   ],
@@ -18811,6 +19006,13 @@
     "quoted": 5,
     "spread": 0.05,
     "t": "2026-12-02T00:26:55+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 5,
+    "quoted": 5,
+    "spread": 0.01,
+    "t": "2026-12-02T16:07:52+00:00",
     "vol": 0.0
    }
   ],
@@ -19232,6 +19434,13 @@
     "spread": 0.07,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 824.8
+   },
+   {
+    "n": 9,
+    "quoted": 9,
+    "spread": 0.08,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 6493.6
    }
   ],
   "KXBOARDNVDA": [
@@ -19971,6 +20180,13 @@
     "spread": 0.09,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 1,
+    "quoted": 1,
+    "spread": 0.07,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 0.0
    }
   ],
   "KXCHENGLIWUNOUT": [
@@ -20001,6 +20217,13 @@
     "spread": 0.96,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 4,
+    "quoted": 4,
+    "spread": 0.07,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 219.8
    }
   ],
   "KXCHICAGOMAYOR1R": [
@@ -20559,6 +20782,13 @@
     "spread": 0.1,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 2,
+    "quoted": 2,
+    "spread": 0.06,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 173.4
    }
   ],
   "KXCOLCABOUT": [
@@ -20753,6 +20983,13 @@
     "quoted": 3,
     "spread": 0.1,
     "t": "2026-12-02T00:26:55+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 3,
+    "quoted": 3,
+    "spread": 0.03,
+    "t": "2026-12-02T16:07:52+00:00",
     "vol": 0.0
    }
   ],
@@ -22204,6 +22441,13 @@
     "spread": 0.084,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 4,
+    "quoted": 4,
+    "spread": 0.058,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 1664.0
    }
   ],
   "KXEAHICPYOY": [
@@ -23251,6 +23495,15 @@
     "vol": 768.3
    }
   ],
+  "KXFEDXMASEVE": [
+   {
+    "n": 1,
+    "quoted": 1,
+    "spread": 0.1,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 0.0
+   }
+  ],
   "KXFEIJOOPM": [
    {
     "n": 5,
@@ -23279,6 +23532,15 @@
     "spread": 0.07,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 282.0
+   }
+  ],
+  "KXFEIJOOVOTES": [
+   {
+    "n": 8,
+    "quoted": 8,
+    "spread": 0.1,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 0.0
    }
   ],
   "KXFISAWARRANT": [
@@ -23346,6 +23608,13 @@
     "spread": 0.06,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 421.0
+   },
+   {
+    "n": 7,
+    "quoted": 7,
+    "spread": 0.06,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 421.0
    }
   ],
   "KXFIVEA": [
@@ -23361,6 +23630,13 @@
     "quoted": 6,
     "spread": 0.09,
     "t": "2026-12-02T00:26:55+00:00",
+    "vol": 1.0
+   },
+   {
+    "n": 6,
+    "quoted": 6,
+    "spread": 0.09,
+    "t": "2026-12-02T16:07:52+00:00",
     "vol": 1.0
    }
   ],
@@ -23651,6 +23927,22 @@
     "quoted": 10,
     "spread": 0.1,
     "t": "2026-12-02T00:26:55+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 10,
+    "quoted": 10,
+    "spread": 0.1,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 0.0
+   }
+  ],
+  "KXGOHMERTCONF": [
+   {
+    "n": 1,
+    "quoted": 1,
+    "spread": 0.09,
+    "t": "2026-12-02T16:07:52+00:00",
     "vol": 0.0
    }
   ],
@@ -28702,6 +28994,13 @@
     "spread": 0.07,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 40117.2
+   },
+   {
+    "n": 60,
+    "quoted": 19,
+    "spread": 0.04,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 90966.4
    }
   ],
   "KXINX15M": [
@@ -29057,6 +29356,13 @@
     "spread": 0.03,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 20808.3
+   },
+   {
+    "n": 11,
+    "quoted": 11,
+    "spread": 0.03,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 22501.0
    }
   ],
   "KXJPNCPIYOY": [
@@ -29412,6 +29718,13 @@
     "spread": 0.02,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 795.3
+   },
+   {
+    "n": 16,
+    "quoted": 6,
+    "spread": 0.08,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 1181.7
    }
   ],
   "KXLESOTHOPARLI": [
@@ -30052,6 +30365,13 @@
     "spread": 0.05,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 16688.0
+   },
+   {
+    "n": 12,
+    "quoted": 6,
+    "spread": 0.11,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 3968.5
    }
   ],
   "KXLOWTBOS": [
@@ -31206,6 +31526,13 @@
     "spread": 0.09,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 3044.8
+   },
+   {
+    "n": 12,
+    "quoted": 7,
+    "spread": 0.09,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 1863.1
    }
   ],
   "KXLOWTMIN": [
@@ -31397,6 +31724,13 @@
     "spread": 0.04,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 3818.7
+   },
+   {
+    "n": 12,
+    "quoted": 6,
+    "spread": 0.1,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 1863.3
    }
   ],
   "KXLOWTNOLA": [
@@ -31665,6 +31999,13 @@
     "spread": 0.03,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 4198.0
+   },
+   {
+    "n": 12,
+    "quoted": 5,
+    "spread": 0.11,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 4171.3
    }
   ],
   "KXLOWTNYC": [
@@ -32498,6 +32839,13 @@
     "spread": 0.05,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 778.6
+   },
+   {
+    "n": 12,
+    "quoted": 8,
+    "spread": 0.15,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 832.2
    }
   ],
   "KXLOWTSFO": [
@@ -32584,6 +32932,13 @@
     "spread": 0.06,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 2021.3
+   },
+   {
+    "n": 12,
+    "quoted": 8,
+    "spread": 0.09,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 4743.9
    }
   ],
   "KXLOWTTTN": [
@@ -33449,6 +33804,15 @@
     "vol": 0.0
    }
   ],
+  "KXMSCOURTDISTRICTS": [
+   {
+    "n": 1,
+    "quoted": 1,
+    "spread": 0.1,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 0.0
+   }
+  ],
   "KXMXCPIYOY": [
    {
     "n": 7,
@@ -33815,6 +34179,13 @@
     "spread": 0.14,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 1288.2
+   },
+   {
+    "n": 60,
+    "quoted": 19,
+    "spread": 0.04,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 86951.2
    }
   ],
   "KXNATGASD": [
@@ -35429,6 +35800,15 @@
     "vol": 0.0
    }
   ],
+  "KXNYOPENPRIM": [
+   {
+    "n": 2,
+    "quoted": 2,
+    "spread": 0.1,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 0.0
+   }
+  ],
   "KXNYSENMAJ": [
    {
     "n": 9,
@@ -36162,6 +36542,15 @@
     "spread": 0.9,
     "t": "2026-11-27T14:25:45+00:00",
     "vol": 4.0
+   }
+  ],
+  "KXPRESCRYPTOBANHOUSE": [
+   {
+    "n": 2,
+    "quoted": 2,
+    "spread": 0.1,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 0.0
    }
   ],
   "KXPRESDEBATECOUNTD": [
@@ -36957,6 +37346,15 @@
     "quoted": 0,
     "spread": null,
     "t": "2026-11-27T14:25:45+00:00",
+    "vol": 0.0
+   }
+  ],
+  "KXRAINDAYSLAX": [
+   {
+    "n": 4,
+    "quoted": 4,
+    "spread": 0.1,
+    "t": "2026-12-02T16:07:52+00:00",
     "vol": 0.0
    }
   ],
@@ -38046,6 +38444,13 @@
     "spread": 0.1,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 8,
+    "quoted": 8,
+    "spread": 0.1,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 0.0
    }
   ],
   "KXSHAKA": [
@@ -38061,6 +38466,13 @@
     "quoted": 6,
     "spread": 0.1,
     "t": "2026-12-02T00:26:55+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 6,
+    "quoted": 6,
+    "spread": 0.1,
+    "t": "2026-12-02T16:07:52+00:00",
     "vol": 0.0
    }
   ],
@@ -38496,6 +38908,15 @@
     "vol": 0.0
    }
   ],
+  "KXSPAINCITIZENPRIORITY": [
+   {
+    "n": 1,
+    "quoted": 1,
+    "spread": 0.1,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 0.0
+   }
+  ],
   "KXSSINVESTFUND": [
    {
     "n": 3,
@@ -38623,6 +39044,15 @@
     "quoted": 6,
     "spread": 0.98,
     "t": "2026-11-30T14:33:11+00:00",
+    "vol": 0.0
+   }
+  ],
+  "KXSURVPRICELAW": [
+   {
+    "n": 1,
+    "quoted": 1,
+    "spread": 0.1,
+    "t": "2026-12-02T16:07:52+00:00",
     "vol": 0.0
    }
   ],
@@ -38922,6 +39352,13 @@
     "spread": 0.1,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 14,
+    "quoted": 5,
+    "spread": 0.1,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 170.0
    }
   ],
   "KXTRUMPDCGOLFDAYS": [
@@ -38938,6 +39375,13 @@
     "spread": 0.1,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 800.0
+   },
+   {
+    "n": 4,
+    "quoted": 4,
+    "spread": 0.09,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 1038.0
    }
   ],
   "KXTRUMPELSAYEDMEET": [
@@ -39230,6 +39674,13 @@
     "spread": 0.1,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 646.8
+   },
+   {
+    "n": 11,
+    "quoted": 3,
+    "spread": 0.08,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 2183.2
    }
   ],
   "KXTTFD": [
@@ -39567,6 +40018,13 @@
     "spread": 0.01,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 322641.2
+   },
+   {
+    "n": 14,
+    "quoted": 5,
+    "spread": 0.01,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 339132.3
    }
   ],
   "KXUKCHINAEVTARIFF": [
@@ -39856,6 +40314,13 @@
     "spread": null,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 20,
+    "quoted": 0,
+    "spread": null,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 0.0
    }
   ],
   "KXUSDCZKAD": [
@@ -39865,6 +40330,13 @@
     "spread": null,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 20,
+    "quoted": 0,
+    "spread": null,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 5.0
    }
   ],
   "KXUSDHKDAD": [
@@ -39873,6 +40345,13 @@
     "quoted": 0,
     "spread": null,
     "t": "2026-12-02T00:26:55+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 20,
+    "quoted": 0,
+    "spread": null,
+    "t": "2026-12-02T16:07:52+00:00",
     "vol": 0.0
    }
   ],
@@ -39883,6 +40362,13 @@
     "spread": null,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 20,
+    "quoted": 0,
+    "spread": null,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 0.0
    }
   ],
   "KXUSDIDRAD": [
@@ -39891,6 +40377,13 @@
     "quoted": 0,
     "spread": null,
     "t": "2026-12-02T00:26:55+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 20,
+    "quoted": 0,
+    "spread": null,
+    "t": "2026-12-02T16:07:52+00:00",
     "vol": 0.0
    }
   ],
@@ -39981,6 +40474,13 @@
     "quoted": 0,
     "spread": null,
     "t": "2026-12-02T00:26:55+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 20,
+    "quoted": 0,
+    "spread": null,
+    "t": "2026-12-02T16:07:52+00:00",
     "vol": 0.0
    }
   ],
@@ -40158,6 +40658,13 @@
     "spread": null,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 20,
+    "quoted": 0,
+    "spread": null,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 0.0
    }
   ],
   "KXUSDNOKAD": [
@@ -40204,6 +40711,13 @@
     "spread": null,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 20,
+    "quoted": 0,
+    "spread": null,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 0.0
    }
   ],
   "KXUSDPLNAD": [
@@ -40212,6 +40726,13 @@
     "quoted": 0,
     "spread": null,
     "t": "2026-12-02T00:26:55+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 20,
+    "quoted": 0,
+    "spread": null,
+    "t": "2026-12-02T16:07:52+00:00",
     "vol": 0.0
    }
   ],
@@ -40222,6 +40743,13 @@
     "spread": null,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 20,
+    "quoted": 0,
+    "spread": null,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 0.0
    }
   ],
   "KXUSDTHBAD": [
@@ -40230,6 +40758,13 @@
     "quoted": 1,
     "spread": 0.39,
     "t": "2026-12-02T00:26:55+00:00",
+    "vol": 0.7
+   },
+   {
+    "n": 20,
+    "quoted": 1,
+    "spread": 0.39,
+    "t": "2026-12-02T16:07:52+00:00",
     "vol": 0.7
    }
   ],
@@ -40240,6 +40775,13 @@
     "spread": null,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 20,
+    "quoted": 0,
+    "spread": null,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 0.0
    }
   ],
   "KXUSDTWDAD": [
@@ -40249,6 +40791,13 @@
     "spread": null,
     "t": "2026-12-02T00:26:55+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 20,
+    "quoted": 0,
+    "spread": null,
+    "t": "2026-12-02T16:07:52+00:00",
+    "vol": 0.0
    }
   ],
   "KXUSDZARAD": [
@@ -40257,6 +40806,13 @@
     "quoted": 0,
     "spread": null,
     "t": "2026-12-02T00:26:55+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 20,
+    "quoted": 0,
+    "spread": null,
+    "t": "2026-12-02T16:07:52+00:00",
     "vol": 0.0
    }
   ],
