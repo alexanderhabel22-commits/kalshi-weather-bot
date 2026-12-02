@@ -8303,6 +8303,7 @@
   "KXAHEMOM",
   "KXAHL",
   "KXAHLGAME",
+  "KXAIACCORDBIND",
   "KXAIADOPTION",
   "KXAIADSHOUSE",
   "KXAIAPPARRAY",
@@ -9255,6 +9256,7 @@
   "KXBELGIANPLSPREAD",
   "KXBELGIANPLTOTAL",
   "KXBELGIUMBUDGET",
+  "KXBELGRADEMAYOR",
   "KXBELICHICK",
   "KXBELICHICKUNC",
   "KXBELIZECITYMAYOR",
@@ -11731,6 +11733,8 @@
   "KXECLIPSECOVER",
   "KXECLIPSECOVERBUFF",
   "KXECLIPSEREYK",
+  "KXECMOVD",
+  "KXECMOVR",
   "KXECONPATH",
   "KXECONSTATCORECPIYOY",
   "KXECONSTATCPI",
@@ -12799,6 +12803,7 @@
   "KXFRPRESADVANCE",
   "KXFRPRESBALLOT",
   "KXFRPRESCANDCOUNT",
+  "KXFRPRESDROPOUT",
   "KXFRPROTEST",
   "KXFRPSNOM",
   "KXFRYENDORSE",
@@ -13750,12 +13755,14 @@
   "KXHOUSEBILLS",
   "KXHOUSECONTEMPT",
   "KXHOUSECONTEMPTANY",
+  "KXHOUSEDEMLEADER",
   "KXHOUSEDEMLEADRUN",
   "KXHOUSEEPSTEIN",
   "KXHOUSEEPSTEIN2",
   "KXHOUSEETHICS",
   "KXHOUSEEXPANDLAW",
   "KXHOUSEEXPEL",
+  "KXHOUSEGOPLEADER",
   "KXHOUSEGOPLEADRUN",
   "KXHOUSEGOVTFUND",
   "KXHOUSEIN7",
@@ -17121,6 +17128,7 @@
   "KXNCSUPREMECOURT",
   "KXNDAA",
   "KXNDAABILL",
+  "KXNDAASTOPGAP",
   "KXNDALR",
   "KXNDEBTSHRINK",
   "KXNDJOINCONF",
@@ -17370,6 +17378,7 @@
   "KXNEXTROMANIAPM",
   "KXNEXTSCSENATOR",
   "KXNEXTSECARMY",
+  "KXNEXTSENMAJLEAD",
   "KXNEXTSPEAKER",
   "KXNEXTSTATE",
   "KXNEXTSTATEFLOCK",
@@ -18946,6 +18955,7 @@
   "KXPRESSSECCOUNT",
   "KXPRESSSECTENURE",
   "KXPRESSTATE",
+  "KXPRESSTOCKBANHOUSE",
   "KXPRESTAIWAN",
   "KXPRESTALK",
   "KXPRESTALKPUTIN",
@@ -20125,10 +20135,13 @@
   "KXSENCONVICTHEGSETH",
   "KXSENDEMLEADRUN",
   "KXSENDEMLEADVOTE",
+  "KXSENDEMLEADWIN",
   "KXSENDEMNEITHER",
   "KXSENDEMNO3",
+  "KXSENDEMTERMLIMITS",
   "KXSENDEMWHIP",
   "KXSENEGALIMF",
+  "KXSENGOPLEADER",
   "KXSENGOPLEADRUN",
   "KXSENMAJ",
   "KXSENMAJLEAVE",
@@ -20561,6 +20574,7 @@
   "KXSPAINPSOECOUNT",
   "KXSPAINTURNOUT",
   "KXSPAINVOXCOUNT",
+  "KXSPAINVOXMIN",
   "KXSPANBERGERFUNDRAISE",
   "KXSPANBERGERMENTION",
   "KXSPANBERGEROUTPERFORMRCP",
@@ -20578,6 +20592,7 @@
   "KXSPEAKER",
   "KXSPEAKER120",
   "KXSPEAKER120VOTE",
+  "KXSPEAKER121",
   "KXSPEAKERMAJLEADCOMBO",
   "KXSPEAKERVOTE",
   "KXSPECIALPROSECUTOREPSTEIN",
@@ -22005,6 +22020,7 @@
   "KXTRUMPWEP",
   "KXTRUMPWESTERNWALL",
   "KXTRUMPWORLDCUP",
+  "KXTRUMPWSJFEES",
   "KXTRUMPXIPUTIN",
   "KXTRUMPZELENSKYBILAT",
   "KXTRUMPZELENSKYY",
@@ -22101,6 +22117,8 @@
   "KXTWITCHSUBSYOURRAGEGAMING",
   "KXTWITTERAPP",
   "KXTWIXPOS",
+  "KXTWNOMDPP",
+  "KXTWNOMKMT",
   "KXTWOW",
   "KXTX02R",
   "KXTX18D",
@@ -22779,6 +22797,7 @@
   "KXUSOST",
   "KXUSOWOMENSINGLES",
   "KXUSPINCOME",
+  "KXUSPOPCHANGE",
   "KXUSPPI",
   "KXUSPPIYOY",
   "KXUSPS",
@@ -24510,7 +24529,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-02T16:30:33+00:00",
+ "last_check": "2026-12-02T17:00:36+00:00",
  "pending": {
   "KX20YRRATED": {
    "category": "Financials",
@@ -25068,6 +25087,15 @@
    "new_category": false,
    "series": "KXAFCCL2TOTAL",
    "title": "Total"
+  },
+  "KXAIACCORDBIND": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXAIACCORDBIND",
+   "title": "Will the US make part of the White House AI accord binding?"
   },
   "KXAISCORE": {
    "category": "Science and Technology",
@@ -25742,6 +25770,15 @@
    "new_category": false,
    "series": "KXBELGIUMBUDGET",
    "title": "Belgium 2027 federal budget deal"
+  },
+  "KXBELGRADEMAYOR": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXBELGRADEMAYOR",
+   "title": "Belgrade mayoral election winner"
   },
   "KXBERKELEYAPPS": {
    "category": "Entertainment",
@@ -26977,6 +27014,24 @@
    "series": "KXEASTPOTOMACBLOCK",
    "title": "Will a judge block the East Potomac closure?"
   },
+  "KXECMOVD": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXECMOVD",
+   "title": "Democratic presidential Electoral College margin (Directional)"
+  },
+  "KXECMOVR": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXECMOVR",
+   "title": "Republican presidential Electoral College margin (Directional)"
+  },
   "KXEFLL2ADVANCE": {
    "category": "Sports",
    "checked": "2026-11-12T17:30:28+00:00",
@@ -27291,6 +27346,15 @@
    "new_category": false,
    "series": "KXFRANCEBUDGETRULE",
    "title": "Will France enact a constitutional budget rule?"
+  },
+  "KXFRPRESDROPOUT": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXFRPRESDROPOUT",
+   "title": "Who will drop out of the French presidential race?"
   },
   "KXGBPUSDUD": {
    "category": "Financials",
@@ -27645,6 +27709,24 @@
    "series": "KXHOUSECONTEMPTANY",
    "title": "House holds anyone in contempt of Congress"
   },
+  "KXHOUSEDEMLEADER": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXHOUSEDEMLEADER",
+   "title": "Next House Democratic leader election"
+  },
+  "KXHOUSEGOPLEADER": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXHOUSEGOPLEADER",
+   "title": "House Republican Leader"
+  },
   "KXHOUSERUNOFFMOVD": {
    "category": "Elections",
    "fee_multiplier": 1,
@@ -27729,7 +27811,7 @@
   },
   "KXHURRLANDTX4": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:00:38+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-23T20:30:29+00:00",
    "frequency": "custom",
@@ -29247,6 +29329,15 @@
    "series": "KXNCAAWSOCCER",
    "title": "Womens college soccer"
   },
+  "KXNDAASTOPGAP": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXNDAASTOPGAP",
+   "title": "NDAA and stopgap in one bill"
+  },
   "KXNEEEPS": {
    "category": "Financials",
    "fee_multiplier": 1,
@@ -29447,6 +29538,15 @@
    "new_category": false,
    "series": "KXNEXTOUTWM",
    "title": "First of Burnham, Carney, Albanese or Luxon to leave office"
+  },
+  "KXNEXTSENMAJLEAD": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXNEXTSENMAJLEAD",
+   "title": "Who will win the next U.S. Senate Majority Leader election?"
   },
   "KXNFLBUCKAIKMANSB": {
    "category": "Sports",
@@ -30394,6 +30494,15 @@
    "series": "KXPRESDEBATETWONIGHTD",
    "title": "First 2028 Democratic debate over two nights"
   },
+  "KXPRESSTOCKBANHOUSE": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXPRESSTOCKBANHOUSE",
+   "title": "House passage of a presidential stock trading ban"
+  },
   "KXPRESWINGEN": {
    "category": "Elections",
    "fee_multiplier": 1,
@@ -30622,7 +30731,7 @@
   },
   "KXRAINDCOACHELLA": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-11T22:00:46+00:00",
    "frequency": "daily",
@@ -30931,6 +31040,15 @@
    "series": "KXSENATEFASTTRACK",
    "title": "Will the Senate adopt a bipartisan fast track?"
   },
+  "KXSENDEMLEADWIN": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXSENDEMLEADWIN",
+   "title": "Senate Democratic leader election winner?"
+  },
   "KXSENDEMNEITHER": {
    "category": "Elections",
    "fee_multiplier": 1,
@@ -30939,6 +31057,24 @@
    "new_category": false,
    "series": "KXSENDEMNEITHER",
    "title": "Votes for neither Schumer nor Van Hollen"
+  },
+  "KXSENDEMTERMLIMITS": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXSENDEMTERMLIMITS",
+   "title": "Senate Democratic committee term limits"
+  },
+  "KXSENGOPLEADER": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXSENGOPLEADER",
+   "title": "Senate Republican Leader"
   },
   "KXSFINANCECHAIR": {
    "category": "Politics",
@@ -31073,7 +31209,7 @@
   },
   "KXSNOWDAYSAUS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:30:25+00:00",
    "frequency": "custom",
@@ -31083,7 +31219,7 @@
   },
   "KXSNOWDAYSBAL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:30:25+00:00",
    "frequency": "custom",
@@ -31093,7 +31229,7 @@
   },
   "KXSNOWDAYSBOS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:00:28+00:00",
    "frequency": "custom",
@@ -31103,7 +31239,7 @@
   },
   "KXSNOWDAYSCHI": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:00:28+00:00",
    "frequency": "custom",
@@ -31113,7 +31249,7 @@
   },
   "KXSNOWDAYSCLE": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:30:25+00:00",
    "frequency": "custom",
@@ -31123,7 +31259,7 @@
   },
   "KXSNOWDAYSCLT": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:30:25+00:00",
    "frequency": "custom",
@@ -31133,7 +31269,7 @@
   },
   "KXSNOWDAYSCVG": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:00:28+00:00",
    "frequency": "custom",
@@ -31143,7 +31279,7 @@
   },
   "KXSNOWDAYSDC": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:00:28+00:00",
    "frequency": "custom",
@@ -31153,7 +31289,7 @@
   },
   "KXSNOWDAYSDEN": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:00:28+00:00",
    "frequency": "custom",
@@ -31163,7 +31299,7 @@
   },
   "KXSNOWDAYSDFW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:00:28+00:00",
    "frequency": "custom",
@@ -31173,7 +31309,7 @@
   },
   "KXSNOWDAYSDTW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:00:28+00:00",
    "frequency": "custom",
@@ -31183,7 +31319,7 @@
   },
   "KXSNOWDAYSHOU": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:30:25+00:00",
    "frequency": "custom",
@@ -31193,7 +31329,7 @@
   },
   "KXSNOWDAYSIND": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:00:28+00:00",
    "frequency": "custom",
@@ -31203,7 +31339,7 @@
   },
   "KXSNOWDAYSKC": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:30:25+00:00",
    "frequency": "custom",
@@ -31213,7 +31349,7 @@
   },
   "KXSNOWDAYSMSP": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:00:28+00:00",
    "frequency": "custom",
@@ -31223,7 +31359,7 @@
   },
   "KXSNOWDAYSNASH": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:30:25+00:00",
    "frequency": "custom",
@@ -31233,7 +31369,7 @@
   },
   "KXSNOWDAYSNOLA": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:30:25+00:00",
    "frequency": "custom",
@@ -31243,7 +31379,7 @@
   },
   "KXSNOWDAYSNYC": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:00:28+00:00",
    "frequency": "custom",
@@ -31253,7 +31389,7 @@
   },
   "KXSNOWDAYSPDX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:30:25+00:00",
    "frequency": "custom",
@@ -31263,7 +31399,7 @@
   },
   "KXSNOWDAYSPHL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:00:28+00:00",
    "frequency": "custom",
@@ -31273,7 +31409,7 @@
   },
   "KXSNOWDAYSPHX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:30:25+00:00",
    "frequency": "custom",
@@ -31283,7 +31419,7 @@
   },
   "KXSNOWDAYSPIT": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:00:28+00:00",
    "frequency": "custom",
@@ -31293,7 +31429,7 @@
   },
   "KXSNOWDAYSSEA": {
    "category": "Climate and Weather",
-   "checked": "2026-12-02T16:30:33+00:00",
+   "checked": "2026-12-02T17:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T19:00:28+00:00",
    "frequency": "custom",
@@ -31329,6 +31465,15 @@
    "series": "KXSPAINCOMBO",
    "title": "Spain election winner \u00d7 next prime minister"
   },
+  "KXSPAINVOXMIN": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXSPAINVOXMIN",
+   "title": "Which ministries will Vox head in Spain's next government?"
+  },
   "KXSPCXAGI": {
    "category": "Science and Technology",
    "checked": "2026-11-21T23:30:33+00:00",
@@ -31356,6 +31501,15 @@
    "new_category": false,
    "series": "KXSPCXREV",
    "title": "SpaceX total revenue"
+  },
+  "KXSPEAKER121": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXSPEAKER121",
+   "title": "121st Congress: Who will be Speaker of the House?"
   },
   "KXSSINVESTFUND": {
    "category": "Politics",
@@ -31885,6 +32039,15 @@
    "series": "KXTRUMPPOPE",
    "title": "Will Trump talk to Pope Leo XIV?"
   },
+  "KXTRUMPWSJFEES": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXTRUMPWSJFEES",
+   "title": "Trump owes the WSJ legal fees"
+  },
   "KXTSAXMASPEAKDAY": {
    "category": "Economics",
    "fee_multiplier": 1,
@@ -31920,6 +32083,24 @@
    "new_category": false,
    "series": "KXTWINPRIME",
    "title": "Twin prime conjecture resolution"
+  },
+  "KXTWNOMDPP": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXTWNOMDPP",
+   "title": "Taiwan DPP presidential nomination winner"
+  },
+  "KXTWNOMKMT": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXTWNOMKMT",
+   "title": "Taiwan Kuomintang presidential nomination winner"
   },
   "KXTXH1BFREEZE": {
    "category": "Politics",
@@ -32996,6 +33177,15 @@
    "new_category": false,
    "series": "KXUSOFFVAC",
    "title": "U.S. overall office vacancy rate"
+  },
+  "KXUSPOPCHANGE": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-02T17:00:36+00:00",
+   "frequency": "annual",
+   "new_category": false,
+   "series": "KXUSPOPCHANGE",
+   "title": "U.S. population change"
   },
   "KXVA": {
    "category": "Financials",
