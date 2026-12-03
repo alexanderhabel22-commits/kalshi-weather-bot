@@ -8948,6 +8948,7 @@
   "KXBALANCESHEET",
   "KXBALDONILIVELY",
   "KXBALDYOPEN",
+  "KXBALDYSNOW",
   "KXBALEARIC",
   "KXBALGAME",
   "KXBALLERLEAGUE",
@@ -8978,6 +8979,7 @@
   "KXBANXUK",
   "KXBANXUS",
   "KXBARCELONACOUNCIL",
+  "KXBARCELONAMAYOR",
   "KXBAREKNUCKLEMATCH",
   "KXBAREV",
   "KXBARIWEISSOUT",
@@ -9452,6 +9454,7 @@
   "KXBRDEP",
   "KXBRECKCLOSE",
   "KXBRECKOPEN",
+  "KXBRECKSNOW",
   "KXBREMEN",
   "KXBRENNANCHARGE",
   "KXBRENT15M",
@@ -10767,6 +10770,7 @@
   "KXCYCLINGSTAGE",
   "KXCYCLINGTEAM",
   "KXCYCLOCOUNT",
+  "KXCYPRUSSCHENGEN",
   "KXCYTISINICLINE",
   "KXCYTOTEST",
   "KXCZECHCOALITION",
@@ -12640,6 +12644,7 @@
   "KXFRPRES1R1ST",
   "KXFRPRES1R2ND",
   "KXFRPRES1R3RD",
+  "KXFRPRES1RREGIONS",
   "KXFRPRESADVANCE",
   "KXFRPRESBALLOT",
   "KXFRPRESCANDCOUNT",
@@ -13420,6 +13425,7 @@
   "KXHEATWARNING",
   "KXHEAVENLYCLOSE",
   "KXHEAVENLYOPEN",
+  "KXHEAVENLYSNOW",
   "KXHEDUCATIONCHAIR",
   "KXHEGSETH",
   "KXHEGSETHANNOUNCEOUT",
@@ -15309,6 +15315,7 @@
   "KXMANUCON",
   "KXMANUTOP5",
   "KXMAPRIMARY",
+  "KXMAPRIORAUTH",
   "KXMAR",
   "KXMARA",
   "KXMARALAGO",
@@ -18764,6 +18771,7 @@
   "KXPPSTATESIDE",
   "KXPPTONIGHT",
   "KXPPUNISH",
+  "KXPQCDEADLINE",
   "KXPR51",
   "KXPRADHAMOUT",
   "KXPRAGUEMAYOR",
@@ -20285,6 +20293,7 @@
   "KXSNOWA",
   "KXSNOWAZ",
   "KXSNOWBASINOPEN",
+  "KXSNOWBASINSNOW",
   "KXSNOWBIRDOPEN",
   "KXSNOWCHIM",
   "KXSNOWCHRISTMAS",
@@ -20910,6 +20919,7 @@
   "KXSUEZTRAFFIC",
   "KXSUEZWEEKLY",
   "KXSUGARBUSHOPEN",
+  "KXSUGARBUSHSNOW",
   "KXSUGARMON",
   "KXSUGARW",
   "KXSUI",
@@ -21015,6 +21025,7 @@
   "KXSWINGSTATES24KH",
   "KXSWINGSWEEP24",
   "KXSWISS10MILLION",
+  "KXSWISSFEBREF",
   "KXSWISSFEDCOUNCIL",
   "KXSWISSLEAGUEADVANCE",
   "KXSWISSLEAGUEBTTS",
@@ -24420,7 +24431,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-03T19:30:28+00:00",
+ "last_check": "2026-12-03T20:00:38+00:00",
  "pending": {
   "KX20YRRATED": {
    "category": "Financials",
@@ -25584,6 +25595,25 @@
    "series": "KXBAEPS",
    "title": "Boeing GAAP diluted EPS"
   },
+  "KXBALDYSNOW": {
+   "category": "Climate and Weather",
+   "checked": "2026-12-03T20:00:38+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-03T20:00:38+00:00",
+   "frequency": "annual",
+   "new_category": false,
+   "series": "KXBALDYSNOW",
+   "title": "Bald Mountain season snowfall"
+  },
+  "KXBARCELONAMAYOR": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-03T20:00:38+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXBARCELONAMAYOR",
+   "title": "Barcelona mayoral election winner"
+  },
   "KXBAREV": {
    "category": "Financials",
    "fee_multiplier": 1,
@@ -25833,6 +25863,16 @@
    "new_category": false,
    "series": "KXBOTOLATOTAL",
    "title": "Total"
+  },
+  "KXBRECKSNOW": {
+   "category": "Climate and Weather",
+   "checked": "2026-12-03T20:00:38+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-03T20:00:38+00:00",
+   "frequency": "annual",
+   "new_category": false,
+   "series": "KXBRECKSNOW",
+   "title": "Breckenridge season snowfall"
   },
   "KXBRKB": {
    "category": "Financials",
@@ -26669,6 +26709,15 @@
    "series": "KXCYBERDIRCONF",
    "title": "National Cyber Director Senate confirmation"
   },
+  "KXCYPRUSSCHENGEN": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-03T20:00:38+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXCYPRUSSCHENGEN",
+   "title": "Cyprus joins the Schengen Area"
+  },
   "KXDARTMOUTHAPPS": {
    "category": "Entertainment",
    "checked": "2026-11-14T02:00:30+00:00",
@@ -27301,6 +27350,15 @@
    "series": "KXFRANCEBUDGETRULE",
    "title": "Will France enact a constitutional budget rule?"
   },
+  "KXFRPRES1RREGIONS": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-03T20:00:38+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXFRPRES1RREGIONS",
+   "title": "French presidential first round: regions won"
+  },
   "KXFRPRESDROPOUT": {
    "category": "Elections",
    "fee_multiplier": 1,
@@ -27615,6 +27673,16 @@
    "series": "KXHDREV",
    "title": "Home Depot total revenue"
   },
+  "KXHEAVENLYSNOW": {
+   "category": "Climate and Weather",
+   "checked": "2026-12-03T20:00:38+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-03T20:00:38+00:00",
+   "frequency": "annual",
+   "new_category": false,
+   "series": "KXHEAVENLYSNOW",
+   "title": "Heavenly season snowfall"
+  },
   "KXHEGSETHCONVICT": {
    "category": "Politics",
    "checked": "2026-11-12T18:30:41+00:00",
@@ -27627,7 +27695,7 @@
   },
   "KXHIGHCEBBR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -27637,7 +27705,7 @@
   },
   "KXHIGHCEDDB": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -27647,7 +27715,7 @@
   },
   "KXHIGHCEGLL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -27657,7 +27725,7 @@
   },
   "KXHIGHCEHAM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -27667,7 +27735,7 @@
   },
   "KXHIGHCLSGG": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -27677,7 +27745,7 @@
   },
   "KXHIGHCLTFM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -27687,7 +27755,7 @@
   },
   "KXHIGHCMMMX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -27697,7 +27765,7 @@
   },
   "KXHIGHCRJTT": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -27707,7 +27775,7 @@
   },
   "KXHIGHCRKSI": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -27717,7 +27785,7 @@
   },
   "KXHIGHCSBGR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -27727,7 +27795,7 @@
   },
   "KXHIGHCVHHH": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -27902,7 +27970,7 @@
   },
   "KXHURRLANDTX4": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-23T20:30:29+00:00",
    "frequency": "custom",
@@ -28754,7 +28822,7 @@
   },
   "KXLOWCEBBR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28764,7 +28832,7 @@
   },
   "KXLOWCEDDB": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28774,7 +28842,7 @@
   },
   "KXLOWCEGLL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28784,7 +28852,7 @@
   },
   "KXLOWCEHAM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28794,7 +28862,7 @@
   },
   "KXLOWCLSGG": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28804,7 +28872,7 @@
   },
   "KXLOWCLTFM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28814,7 +28882,7 @@
   },
   "KXLOWCMMMX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28824,7 +28892,7 @@
   },
   "KXLOWCRJTT": {
    "category": "Climate and Weather",
-   "checked": "2026-12-03T19:30:28+00:00",
+   "checked": "2026-12-03T20:00:38+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28993,6 +29061,15 @@
    "new_category": false,
    "series": "KXMALACCAWEEKLY",
    "title": "Traffic through the Malacca Strait"
+  },
+  "KXMAPRIORAUTH": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-03T20:00:38+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXMAPRIORAUTH",
+   "title": "Medicare Advantage prior authorization law"
   },
   "KXMAREPS": {
    "category": "Financials",
@@ -30830,6 +30907,15 @@
    "series": "KXPPLWMATCH",
    "title": "Women's PPL Match"
   },
+  "KXPQCDEADLINE": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-03T20:00:38+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXPQCDEADLINE",
+   "title": "Will the US move up its quantum-safe deadline?"
+  },
   "KXPRESCRYPTOBANHOUSE": {
    "category": "Politics",
    "fee_multiplier": 1,
@@ -31568,6 +31654,16 @@
    "series": "KXSNDKREV",
    "title": "Sandisk total revenue"
   },
+  "KXSNOWBASINSNOW": {
+   "category": "Climate and Weather",
+   "checked": "2026-12-03T20:00:38+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-03T20:00:38+00:00",
+   "frequency": "annual",
+   "new_category": false,
+   "series": "KXSNOWBASINSNOW",
+   "title": "Snowbasin season snowfall"
+  },
   "KXSOYBEAND": {
    "category": "Commodities",
    "checked": "2026-11-12T16:00:32+00:00",
@@ -31681,6 +31777,16 @@
    "series": "KXSTATELEGMS",
    "title": "Mississippi Legislature race winner?"
   },
+  "KXSUGARBUSHSNOW": {
+   "category": "Climate and Weather",
+   "checked": "2026-12-03T20:00:38+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-03T20:00:38+00:00",
+   "frequency": "annual",
+   "new_category": false,
+   "series": "KXSUGARBUSHSNOW",
+   "title": "Sugarbush season snowfall"
+  },
   "KXSUPERETTANADVANCE": {
    "category": "Sports",
    "checked": "2026-11-12T16:30:29+00:00",
@@ -31749,6 +31855,15 @@
    "new_category": false,
    "series": "KXSVK1LADVANCE",
    "title": "Advance"
+  },
+  "KXSWISSFEBREF": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-03T20:00:38+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXSWISSFEBREF",
+   "title": "Which February Swiss referendums will pass"
   },
   "KXSWISSNUCLEARREF": {
    "category": "Elections",
