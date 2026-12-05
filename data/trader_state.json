@@ -2,7 +2,7 @@
  "ai_fade": {},
  "allocator": {
   "apply": true,
-  "graded_at": "2026-11-28T20:10:55+00:00",
+  "graded_at": "2026-12-05T20:11:05+00:00",
   "grades": {
    "ai_fade": {
     "events_live": 2,
@@ -16,15 +16,15 @@
     "trust": 0.02
    },
    "fade_leads": {
-    "events_live": 0,
+    "events_live": 1,
     "events_paper": 0,
-    "grade": 0.03,
+    "grade": 0.0298,
     "profit": 0.0,
-    "risked": 0.0,
-    "roi": null,
-    "se": null,
-    "target": 1.0,
-    "trust": 0.0
+    "risked": 1.72,
+    "roi": 0.0,
+    "se": 0.4035,
+    "target": 0.993,
+    "trust": 0.007
    },
    "fade_leads_paper": {
     "events_live": 0,
@@ -126,26 +126,26 @@
     "trust": 0.6
    },
    "macro_fade": {
-    "events_live": 3,
+    "events_live": 5,
     "events_paper": 0,
-    "grade": 0.0231,
-    "profit": -0.63,
-    "risked": 2.63,
-    "roi": -0.2395,
-    "se": 0.2162,
-    "target": 0.77,
-    "trust": 0.026
+    "grade": 0.0292,
+    "profit": -0.19,
+    "risked": 15.53,
+    "roi": -0.0122,
+    "se": 0.2578,
+    "target": 0.973,
+    "trust": 0.018
    },
    "macro_wide": {
-    "events_live": 3,
+    "events_live": 4,
     "events_paper": 0,
-    "grade": 0.0304,
-    "profit": 0.45,
-    "risked": 8.37,
-    "roi": 0.0538,
-    "se": 0.2749,
-    "target": 1.013,
-    "trust": 0.016
+    "grade": 0.0302,
+    "profit": 0.41,
+    "risked": 10.07,
+    "roi": 0.0407,
+    "se": 0.2392,
+    "target": 1.007,
+    "trust": 0.021
    },
    "mentions": {
     "events_live": 5,
@@ -181,26 +181,26 @@
     "trust": 0.0
    },
    "oneoff": {
-    "events_live": 0,
+    "events_live": 1,
     "events_paper": 0,
-    "grade": 0.03,
-    "profit": 0.0,
-    "risked": 0.0,
-    "roi": null,
-    "se": null,
-    "target": 1.0,
-    "trust": 0.0
+    "grade": 0.0296,
+    "profit": -0.14,
+    "risked": 7.03,
+    "roi": -0.0199,
+    "se": 0.3827,
+    "target": 0.987,
+    "trust": 0.008
    },
    "quake_ladder": {
-    "events_live": 4,
+    "events_live": 5,
     "events_paper": 0,
-    "grade": 0.0253,
-    "profit": -1.0,
-    "risked": 5.0,
-    "roi": -0.2,
-    "se": 0.2413,
-    "target": 0.843,
-    "trust": 0.021
+    "grade": 0.0264,
+    "profit": -0.93,
+    "risked": 7.43,
+    "roi": -0.1252,
+    "se": 0.2261,
+    "target": 0.88,
+    "trust": 0.023
    },
    "quake_ladder_paper": {
     "events_live": 0,
@@ -214,15 +214,15 @@
     "trust": 0.0
    },
    "quake_no": {
-    "events_live": 3,
+    "events_live": 4,
     "events_paper": 0,
-    "grade": 0.0267,
-    "profit": -0.46,
-    "risked": 4.46,
-    "roi": -0.1031,
-    "se": 0.219,
-    "target": 0.89,
-    "trust": 0.025
+    "grade": 0.0277,
+    "profit": -0.24,
+    "risked": 6.24,
+    "roi": -0.0385,
+    "se": 0.188,
+    "target": 0.923,
+    "trust": 0.033
    },
    "quake_no_guard_paper": {
     "events_live": 0,
@@ -291,15 +291,15 @@
     "trust": 0.023
    },
    "weather_late": {
-    "events_live": 178,
+    "events_live": 179,
     "events_paper": 0,
-    "grade": 0.016,
-    "profit": -8.15,
-    "risked": 244.72,
-    "roi": -0.0333,
-    "se": 0.0658,
-    "target": 0.533,
-    "trust": 0.22
+    "grade": 0.0156,
+    "profit": -8.62,
+    "risked": 245.19,
+    "roi": -0.0352,
+    "se": 0.0657,
+    "target": 0.52,
+    "trust": 0.221
    }
   },
   "history": [
@@ -391,12 +391,44 @@
      "weather": 0.85,
      "weather_late": 0.727
     }
+   },
+   {
+    "at": "2026-12-05T20:11:05+00:00",
+    "multipliers": {
+     "ai_fade": 1.04,
+     "fade_leads": 0.993,
+     "fade_leads_paper": 1.0,
+     "favorites": 1.077,
+     "favorites_late": 1.0,
+     "favorites_mid": 1.0,
+     "favorites_wide": 1.0,
+     "fx_paper": 1.0,
+     "gas_fav_paper": 1.0,
+     "locks": 1.0,
+     "m15_natgas": 0.5,
+     "macro_fade": 0.973,
+     "macro_wide": 1.007,
+     "mentions": 1.087,
+     "mentions_wide": 1.0,
+     "ndx_range": 1.0,
+     "oneoff": 0.987,
+     "quake_ladder": 0.88,
+     "quake_ladder_paper": 1.0,
+     "quake_no": 0.923,
+     "quake_no_guard_paper": 1.0,
+     "quake_no_paper": 1.0,
+     "rain_evening": 0.827,
+     "ship_paper": 1.0,
+     "spx_range": 0.873,
+     "weather": 0.85,
+     "weather_late": 0.52
+    }
    }
   ],
   "hurdle": 0.03,
   "multipliers": {
    "ai_fade": 1.04,
-   "fade_leads": 1.0,
+   "fade_leads": 0.993,
    "fade_leads_paper": 1.0,
    "favorites": 1.077,
    "favorites_late": 1.0,
@@ -405,23 +437,23 @@
    "fx_paper": 1.0,
    "gas_fav_paper": 1.0,
    "locks": 1.0,
-   "m15_natgas": 0.75,
-   "macro_fade": 0.77,
-   "macro_wide": 1.013,
+   "m15_natgas": 0.5,
+   "macro_fade": 0.973,
+   "macro_wide": 1.007,
    "mentions": 1.087,
    "mentions_wide": 1.0,
    "ndx_range": 1.0,
-   "oneoff": 1.0,
-   "quake_ladder": 0.843,
+   "oneoff": 0.987,
+   "quake_ladder": 0.88,
    "quake_ladder_paper": 1.0,
-   "quake_no": 0.89,
+   "quake_no": 0.923,
    "quake_no_guard_paper": 1.0,
    "quake_no_paper": 1.0,
    "rain_evening": 0.827,
    "ship_paper": 1.0,
    "spx_range": 0.873,
    "weather": 0.85,
-   "weather_late": 0.727
+   "weather_late": 0.52
   }
  },
  "archive_day": "2026-12-05",
