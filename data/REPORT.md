@@ -1,6 +1,6 @@
 # Weather bot report
 
-Updated Fri Dec 04, 09:00 PM · bankroll $49.71 · risk level normal · EDGE alerts off
+Updated Sat Dec 05, 09:00 PM · bankroll $49.71 · risk level normal · EDGE alerts off
 
 ## Alerts sent to your phone
 
@@ -25,13 +25,13 @@ By type: LOCK 0-2 (-$4.47).
 
 | Day | Locks seen | Cheap enough to alert | Priced ≥98¢ when first seen |
 |---|---|---|---|
-| 2026-11-28 | 136 | 0 | 136 |
 | 2026-11-29 | 135 | 0 | 135 |
 | 2026-11-30 | 137 | 0 | 137 |
 | 2026-12-01 | 139 | 0 | 139 |
 | 2026-12-02 | 112 | 0 | 112 |
 | 2026-12-03 | 104 | 0 | 104 |
 | 2026-12-04 | 107 | 0 | 107 |
+| 2026-12-05 | 106 | 0 | 106 |
 
 Over these days, 0% of decided brackets were ever cheap enough to be worth buying. The rest were already priced in by other traders.
 
@@ -41,12 +41,12 @@ None logged. Add a line per trade you place: `ticker,side,contracts,price,note` 
 
 ## Silent near-lock test (late-day calls the model rates 95%+, not yet certain)
 
-**Record: 120-20**, -$16.15 if you had taken them (-5.5%). Pending: 1.
-Accuracy (Brier, lower is better): model 0.134 vs market 0.121 → **market ahead**.
+**Record: 121-20**, -$15.99 if you had taken them (-5.4%). Pending: 0.
+Accuracy (Brier, lower is better): model 0.134 vs market 0.120 → **market ahead**.
 
 | Model said | Calls | Market said (avg) | Actually won |
 |---|---|---|---|
-| 90-99% | 140 | 87% | 86% |
+| 90-99% | 141 | 87% | 86% |
 
 Verdict: keep near-lock alerts silent. Needs 50+ settled calls, a profit, and the model beating the market.
 
@@ -54,14 +54,14 @@ Verdict: keep near-lock alerts silent. Needs 50+ settled calls, a profit, and th
 
 | Lead time | City-days | Model bias | Model avg miss | 80% range held | NWS avg miss |
 |---|---|---|---|---|---|
-| More than 24h out | 4301 | +0.4°F | 2.0°F | 94% (target 80%) | 2.1°F |
-| 12–24h out | 2405 | +0.5°F | 1.5°F | 91% (target 80%) | 1.9°F |
-| 6–12h out | 1207 | +0.2°F | 0.8°F | 93% (target 80%) | 1.7°F |
-| Last 6h | 833 | +0.1°F | 0.5°F | 92% (target 80%) | 1.5°F |
+| More than 24h out | 4465 | +0.4°F | 2.0°F | 94% (target 80%) | 2.1°F |
+| 12–24h out | 2495 | +0.5°F | 1.5°F | 90% (target 80%) | 1.9°F |
+| 6–12h out | 1252 | +0.2°F | 0.8°F | 93% (target 80%) | 1.7°F |
+| Last 6h | 863 | +0.1°F | 0.5°F | 92% (target 80%) | 1.5°F |
 
 Bias is actual minus model median (positive = model too cold). If the 80% range holds far more than 80% of the time, the model is too unsure; far less, too sure.
 
-Biggest city biases (12h+ out): Denver low -2.9°F (n=177); Austin low -2.7°F (n=177); San Antonio low -2.2°F (n=124); Oklahoma City low -2.2°F (n=124); Newark high +2.1°F (n=103).
+Biggest city biases (12h+ out): Denver low -2.8°F (n=183); Austin low -2.7°F (n=183); Oklahoma City low -2.3°F (n=130); San Antonio low -2.2°F (n=130); Newark high +2.2°F (n=108).
 
 ## Rain census (silent test): monthly rain thresholds already passed
 
@@ -90,14 +90,13 @@ Provisional = NWS report plus hourly station rain since; official = NWS climate 
 
 Orders the bot would rest 1¢ inside the spread about 36 hours before close (no money). Filled = a real trade printed at our price or better.
 
-Placed 1082 · open 91 · graded 991 · filled 833 (84%)
+Placed 1131 · open 91 · graded 1040 · filled 870 (83%)
 
-- All fills (1 contract each): 833 contracts, 351 won, P&L $-26.68 on $377.68 (-7.1%)
-- Certain fills only (traded through our price): 818 contracts, 336 won, P&L $-30.74 on $366.74 (-8.4%)
+- All fills (1 contract each): 870 contracts, 368 won, P&L $-25.77 on $393.77 (-6.5%)
+- Certain fills only (traded through our price): 854 contracts, 352 won, P&L $-30.15 on $382.15 (-7.9%)
 
 | Day | Fills | Won | P&L |
 |---|---|---|---|
-| 2026-11-24 | 16 | 7 | $-0.56 |
 | 2026-11-25 | 26 | 15 | $+2.10 |
 | 2026-11-26 | 28 | 11 | $-1.45 |
 | 2026-11-27 | 29 | 12 | $-0.05 |
@@ -107,19 +106,20 @@ Placed 1082 · open 91 · graded 991 · filled 833 (84%)
 | 2026-12-01 | 47 | 18 | $-2.77 |
 | 2026-12-02 | 31 | 11 | $-2.72 |
 | 2026-12-03 | 33 | 10 | $-5.84 |
+| 2026-12-04 | 37 | 17 | $+0.91 |
 
 ## Paper test: late-day weather orders
 
 No money. From midday on, the rule sells the brackets that still need the temperature to pass today's low/high so far (kind need, buys NO) and buys the bracket that holds it (kind holds). Filled = a real trade printed at our price or better. Backtest for lows, need: +3.7c per contract in Sep-Nov 2026. The lows, need orders also trade real money (strategy weather_late).
 
-Written 1793 · open 74 · graded 1719 · filled 1487
+Written 1879 · open 88 · graded 1791 · filled 1548
 
 | Group | Fills | Won | P&L | Per contract (± 1 se) |
 |---|---|---|---|---|
-| lows, need | 355 | 248 | $+3.58 on $244.42 | +1.0c ±1.2 |
-| lows, holds | 153 | 83 | $-0.19 on $83.19 | -0.1c ±3.1 |
-| highs, need | 709 | 361 | $-14.32 on $375.33 | -2.0c ±0.7 |
-| highs, holds | 270 | 154 | $+6.55 on $147.46 | +2.4c ±2.5 |
+| lows, need | 367 | 257 | $+4.48 on $252.52 | +1.2c ±1.2 |
+| lows, holds | 163 | 90 | $+0.58 on $89.42 | +0.4c ±3.0 |
+| highs, need | 737 | 376 | $-13.03 on $389.04 | -1.8c ±0.8 |
+| highs, holds | 281 | 160 | $+7.04 on $152.97 | +2.5c ±2.4 |
 
 ## Automatic trading
 
@@ -159,12 +159,12 @@ Scale-up kit: **OFF** (switches on after the 500-contract reviews + Nov 17 check
 
 ## Strategy grades (allocator)
 
-Mode: **APPLIED to live sizing** · last re-graded 2026-11-28 · hurdle 3c profit per $1 risked
+Mode: **APPLIED to live sizing** · last re-graded 2026-12-05 · hurdle 3c profit per $1 risked
 
 | Strategy | Settled events (real/paper) | Risked | Profit | Per $1 | Trust | Grade | Size x |
 |---|---|---|---|---|---|---|---|
 | ai_fade | 2/0 | $8.07 | $+0.73 | +9.0c | 2% | +3.1c | 1.04 (target 1.04) |
-| fade_leads | 1/0 | $1.72 | $+0.00 | +0.0c | 1% | +3.0c | 1.00 (target 0.99) |
+| fade_leads | 1/0 | $1.72 | $+0.00 | +0.0c | 1% | +3.0c | 0.99 (target 0.99) |
 | fade_leads_paper | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
 | favorites | 7/0 | $60.81 | $+3.37 | +5.5c | 9% | +3.2c | 1.08 (target 1.08) |
 | favorites_mid | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
@@ -172,23 +172,23 @@ Mode: **APPLIED to live sizing** · last re-graded 2026-11-28 · hurdle 3c profi
 | fx_paper | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
 | gas_fav_paper | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
 | locks | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
-| m15_natgas | 248/0 | $205.64 | $+0.36 | +0.2c | 60% | +1.3c | 0.75 (target 0.44) |
-| macro_fade | 5/0 | $15.53 | $-0.19 | -1.2c | 2% | +2.9c | 0.77 (target 0.97) |
+| m15_natgas | 248/0 | $205.64 | $+0.36 | +0.2c | 60% | +1.3c | 0.50 (target 0.44) |
+| macro_fade | 5/0 | $15.53 | $-0.19 | -1.2c | 2% | +2.9c | 0.97 (target 0.97) |
 | macro_wide | 4/0 | $10.07 | $+0.41 | +4.1c | 2% | +3.0c | 1.01 (target 1.01) |
 | mentions | 5/0 | $32.04 | $+3.96 | +12.4c | 3% | +3.3c | 1.09 (target 1.09) |
 | mentions_wide | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
 | ndx_range | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
-| oneoff | 1/0 | $7.03 | $-0.14 | -2.0c | 1% | +3.0c | 1.00 (target 0.99) |
-| quake_ladder | 5/0 | $7.43 | $-0.93 | -12.5c | 2% | +2.6c | 0.84 (target 0.88) |
+| oneoff | 1/0 | $7.03 | $-0.14 | -2.0c | 1% | +3.0c | 0.99 (target 0.99) |
+| quake_ladder | 5/0 | $7.43 | $-0.93 | -12.5c | 2% | +2.6c | 0.88 (target 0.88) |
 | quake_ladder_paper | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
-| quake_no | 4/0 | $6.24 | $-0.24 | -3.9c | 3% | +2.8c | 0.89 (target 0.92) |
+| quake_no | 4/0 | $6.24 | $-0.24 | -3.9c | 3% | +2.8c | 0.92 (target 0.92) |
 | quake_no_guard_paper | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
 | quake_no_paper | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
 | rain_evening | 5/0 | $6.89 | $-0.89 | -12.9c | 3% | +2.5c | 0.83 (target 0.83) |
 | ship_paper | 0/0 | $0.00 | $+0.00 |  | 0% | +3.0c | 1.00 (target 1.00) |
 | spx_range | 1/0 | $1.50 | $-1.50 | -100.0c | 0% | +2.6c | 0.87 (target 0.87) |
 | weather | 37/0 | $20.84 | $-3.43 | -16.5c | 2% | +2.5c | 0.85 (target 0.85) |
-| weather_late | 179/0 | $245.19 | $-8.62 | -3.5c | 22% | +1.6c | 0.73 (target 0.52) |
+| weather_late | 179/0 | $245.19 | $-8.62 | -3.5c | 22% | +1.6c | 0.52 (target 0.52) |
 
 Trust = how much the grade follows the strategy's own record instead of the hurdle. It grows with settled events and grows slower for longshots (noisier per dollar).
 
@@ -217,6 +217,6 @@ Watching 17445 series since 2026-11-05; 376 new series have opened markets, 1073
 
 ## Bot health
 
-Scans per day: 11-28: 290, 11-29: 291, 11-30: 290, 12-01: 289, 12-02: 288, 12-03: 286, 12-04: 255
+Scans per day: 11-29: 291, 11-30: 290, 12-01: 289, 12-02: 288, 12-03: 286, 12-04: 290, 12-05: 255
 
 - 2026-11-17: could not reach NWS observations
