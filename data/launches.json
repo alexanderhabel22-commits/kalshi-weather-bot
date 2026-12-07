@@ -9555,6 +9555,7 @@
   "KXBTC40VS50",
   "KXBTC45VS50",
   "KXBTC50VS100",
+  "KXBTC5M",
   "KXBTC60VS100",
   "KXBTC70VS100",
   "KXBTC75VS100",
@@ -10211,6 +10212,7 @@
   "KXCIATTARELLIOUTPERFORMRCP",
   "KXCISAED",
   "KXCISAEXTEND",
+  "KXCISSIECONF",
   "KXCIT301",
   "KXCITIESWEATHER",
   "KXCITITOKEN",
@@ -13673,6 +13675,7 @@
   "KXHORMUZTRAFFIC",
   "KXHORMUZTRAFFICW",
   "KXHORMUZWEEKLY",
+  "KXHORMUZZERO",
   "KXHOST",
   "KXHOSTRNCCONV",
   "KXHOT100",
@@ -16832,6 +16835,7 @@
   "KXNCAAFCFPDDSFQUAL",
   "KXNCAAFCFPEXACTORDER",
   "KXNCAAFCFPEXPAND",
+  "KXNCAAFCFPODDEVEN",
   "KXNCAAFCFPOUTCOME",
   "KXNCAAFCFPPOLL",
   "KXNCAAFCFPSAMECONF",
@@ -17623,6 +17627,7 @@
   "KXNFLNBA",
   "KXNFLNEXTCOACHOUT",
   "KXNFLNEXTINT",
+  "KXNFLNEXTOC",
   "KXNFLNEXTTD",
   "KXNFLNEXTTEAM",
   "KXNFLNFCCHAMP",
@@ -21932,6 +21937,7 @@
   "KXTRUMPLULA",
   "KXTRUMPMAMDANI",
   "KXTRUMPMAMDANISHAKE",
+  "KXTRUMPMASSPARDON",
   "KXTRUMPMEET",
   "KXTRUMPMEETDEMS",
   "KXTRUMPMEETDLEAD",
@@ -22916,6 +22922,7 @@
   "KXVAHOD1",
   "KXVAHOUSE",
   "KXVAHOUSEDEM",
+  "KXVAHOUSEDEMSEATS",
   "KXVAILOPEN",
   "KXVALENCIABLOCMAJ",
   "KXVALENCIACOUNCIL",
@@ -24578,7 +24585,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-07T17:30:40+00:00",
+ "last_check": "2026-12-07T18:00:36+00:00",
  "pending": {
   "KX20YRRATED": {
    "category": "Financials",
@@ -26278,6 +26285,15 @@
    "series": "KXBTC45VS50",
    "title": "Will BTC hit $45,000 before $50,000?"
   },
+  "KXBTC5M": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-07T18:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXBTC5M",
+   "title": "BTC 5 min"
+  },
   "KXBTCDIFFEOY": {
    "category": "Crypto",
    "fee_multiplier": 1,
@@ -26781,6 +26797,15 @@
    "new_category": false,
    "series": "KXCHSBLGAME",
    "title": "Switzerland SBL Game"
+  },
+  "KXCISSIECONF": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-07T18:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXCISSIECONF",
+   "title": "Will the Senate confirm Cissie Graham Lynch as religious freedom ambassador?"
   },
   "KXCMUAPPS": {
    "category": "Entertainment",
@@ -28342,7 +28367,7 @@
   },
   "KXHDDDFW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T16:30:31+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -28352,7 +28377,7 @@
   },
   "KXHDDIAH": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T16:30:31+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -28362,7 +28387,7 @@
   },
   "KXHDDLAS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T16:30:31+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -28479,7 +28504,7 @@
   },
   "KXHIGHCEBBR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28489,7 +28514,7 @@
   },
   "KXHIGHCEDDB": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28499,7 +28524,7 @@
   },
   "KXHIGHCEGLL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28509,7 +28534,7 @@
   },
   "KXHIGHCEHAM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28519,7 +28544,7 @@
   },
   "KXHIGHCLSGG": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28529,7 +28554,7 @@
   },
   "KXHIGHCLTFM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28539,7 +28564,7 @@
   },
   "KXHIGHCMMMX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28549,7 +28574,7 @@
   },
   "KXHIGHCRJTT": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28559,7 +28584,7 @@
   },
   "KXHIGHCRKSI": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28569,7 +28594,7 @@
   },
   "KXHIGHCSBGR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28579,7 +28604,7 @@
   },
   "KXHIGHCVHHH": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -28678,6 +28703,15 @@
    "new_category": false,
    "series": "KXHOLIDAYONLINE",
    "title": "U.S. holiday online spending"
+  },
+  "KXHORMUZZERO": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-07T18:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXHORMUZZERO",
+   "title": "Will the Strait of Hormuz have zero transits again?"
   },
   "KXHOUSECONTEMPTANY": {
    "category": "Politics",
@@ -28808,7 +28842,7 @@
   },
   "KXHURRLANDTX4": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-23T20:30:29+00:00",
    "frequency": "custom",
@@ -29804,7 +29838,7 @@
   },
   "KXLOWCEBBR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29814,7 +29848,7 @@
   },
   "KXLOWCEDDB": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29824,7 +29858,7 @@
   },
   "KXLOWCEGLL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29834,7 +29868,7 @@
   },
   "KXLOWCEHAM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29844,7 +29878,7 @@
   },
   "KXLOWCLSGG": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29854,7 +29888,7 @@
   },
   "KXLOWCLTFM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29864,7 +29898,7 @@
   },
   "KXLOWCMMMX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29874,7 +29908,7 @@
   },
   "KXLOWCRJTT": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29884,7 +29918,7 @@
   },
   "KXLOWCRKSI": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29894,7 +29928,7 @@
   },
   "KXLOWCSBGR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-07T17:00:34+00:00",
+   "checked": "2026-12-07T18:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30812,6 +30846,15 @@
    "series": "KXNCAAFCFPEXACTORDER",
    "title": "College Football Playoff Seed Exact Order"
   },
+  "KXNCAAFCFPODDEVEN": {
+   "category": "Sports",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-07T18:00:36+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXNCAAFCFPODDEVEN",
+   "title": "CFP National Championship Winner to Have Odd/Even Seed"
+  },
   "KXNCAAFCFPOUTCOME": {
    "category": "Sports",
    "fee_multiplier": 1,
@@ -31203,6 +31246,15 @@
    "new_category": false,
    "series": "KXNFLDIVISIONQUAL",
    "title": "Number of NFL Teams to Make the Playoffs in Each Division"
+  },
+  "KXNFLNEXTOC": {
+   "category": "Sports",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-07T18:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXNFLNEXTOC",
+   "title": "Next NFL Offensive Coordinator"
   },
   "KXNFLPASSINTPROT": {
    "category": "Sports",
@@ -33635,6 +33687,15 @@
    "series": "KXTRUMPINTERVIEWD",
    "title": "Will Trump give an interview?"
   },
+  "KXTRUMPMASSPARDON": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-07T18:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXTRUMPMASSPARDON",
+   "title": "Trump pardons 50 or more people at once"
+  },
   "KXTRUMPMEETDEMS": {
    "category": "Politics",
    "checked": "2026-11-12T19:00:28+00:00",
@@ -34883,6 +34944,15 @@
    "new_category": false,
    "series": "KXVA",
    "title": "Visa annual KPI"
+  },
+  "KXVAHOUSEDEMSEATS": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-07T18:00:36+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXVAHOUSEDEMSEATS",
+   "title": "Virginia House of Delegates Democratic seats"
   },
   "KXVANCECOUNTRIES": {
    "category": "Politics",
