@@ -9481,6 +9481,8 @@
   "KXBRENNANCHARGE",
   "KXBRENT15M",
   "KXBRENTD",
+  "KXBRENTHIGHM",
+  "KXBRENTLOWM",
   "KXBRENTMON",
   "KXBRENTW",
   "KXBRENTWEX",
@@ -10581,6 +10583,8 @@
   "KXCOPPERCABLE",
   "KXCOPPERD",
   "KXCOPPEREVENT",
+  "KXCOPPERHIGHM",
+  "KXCOPPERLOWM",
   "KXCOPPERMON",
   "KXCOPPEROPEN",
   "KXCOPPERTARIFF",
@@ -13021,6 +13025,8 @@
   "KXGOLDEOY",
   "KXGOLDEVENT",
   "KXGOLDH",
+  "KXGOLDHIGHM",
+  "KXGOLDLOWM",
   "KXGOLDMON",
   "KXGOLDPRICE",
   "KXGOLDSILVER",
@@ -15133,7 +15139,45 @@
   "KXLNBPTOTAL",
   "KXLOB",
   "KXLOBA",
+  "KXLOCALAK",
+  "KXLOCALAR",
+  "KXLOCALAZ",
+  "KXLOCALCA",
+  "KXLOCALCO",
+  "KXLOCALCT",
+  "KXLOCALDE",
+  "KXLOCALFL",
+  "KXLOCALGA",
+  "KXLOCALHI",
+  "KXLOCALIA",
+  "KXLOCALID",
+  "KXLOCALIL",
+  "KXLOCALIN",
+  "KXLOCALKS",
+  "KXLOCALKY",
+  "KXLOCALLA",
   "KXLOCALLAW",
+  "KXLOCALMA",
+  "KXLOCALME",
+  "KXLOCALMI",
+  "KXLOCALMN",
+  "KXLOCALMO",
+  "KXLOCALMS",
+  "KXLOCALMT",
+  "KXLOCALNC",
+  "KXLOCALND",
+  "KXLOCALNH",
+  "KXLOCALNJ",
+  "KXLOCALNM",
+  "KXLOCALNV",
+  "KXLOCALNY",
+  "KXLOCALOH",
+  "KXLOCALOK",
+  "KXLOCALOR",
+  "KXLOCALPA",
+  "KXLOCALRI",
+  "KXLOCALSC",
+  "KXLOCALWA",
   "KXLOCATIONOPENERICEMANUEL",
   "KXLOCATIONOPENTESLADRIVEIN",
   "KXLOKSABHAEXPAND",
@@ -16454,6 +16498,8 @@
   "KXNATFRIEDMANMETA",
   "KXNATGAS15M",
   "KXNATGASD",
+  "KXNATGASHIGHM",
+  "KXNATGASLOWM",
   "KXNATGASMON",
   "KXNATGASW",
   "KXNATHANDOGS",
@@ -16573,6 +16619,7 @@
   "KXNBADRAFTMATCHUP",
   "KXNBADRAFTOU",
   "KXNBADRAFTPICK",
+  "KXNBADRAFTPICKKK",
   "KXNBADRAFTTEAM",
   "KXNBADRAFTTOP",
   "KXNBADRAFTTOP10",
@@ -16752,6 +16799,7 @@
   "KXNBATOJOINCBA",
   "KXNBATOP3",
   "KXNBATOP5ROTY",
+  "KXNBATOPDRAFT",
   "KXNBATOPPICK",
   "KXNBATOTAL",
   "KXNBATOTALPRECISE",
@@ -18509,6 +18557,8 @@
   "KXPALISADESHOME",
   "KXPALLADIUM15M",
   "KXPALLADIUMH",
+  "KXPALLADIUMHIGHM",
+  "KXPALLADIUMLOWM",
   "KXPALNYT",
   "KXPALOHOME",
   "KXPAMAILMARGIN",
@@ -18812,6 +18862,8 @@
   "KXPLANETFITNESSSUBS",
   "KXPLATINUM15M",
   "KXPLATINUMH",
+  "KXPLATINUMHIGHM",
+  "KXPLATINUMLOWM",
   "KXPLATNERAPPEAR",
   "KXPLATNERCOLLINSDEBATE",
   "KXPLATNERDROPOUT",
@@ -20369,6 +20421,8 @@
   "KXSILVERD",
   "KXSILVEREVENT",
   "KXSILVERH",
+  "KXSILVERHIGHM",
+  "KXSILVERLOWM",
   "KXSILVERMON",
   "KXSILVERSTATES",
   "KXSILVERW",
@@ -23824,6 +23878,8 @@
   "KXWTIE",
   "KXWTIEU",
   "KXWTIH",
+  "KXWTIHIGHM",
+  "KXWTILOWM",
   "KXWTIMAX",
   "KXWTIMAXM",
   "KXWTIMIN",
@@ -24635,7 +24691,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-09T17:00:35+00:00",
+ "last_check": "2026-12-09T17:30:29+00:00",
  "pending": {
   "KX20YRRATED": {
    "category": "Financials",
@@ -25945,7 +26001,7 @@
   },
   "KXBALDYSNOW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:00:38+00:00",
    "frequency": "annual",
@@ -26268,13 +26324,31 @@
   },
   "KXBRECKSNOW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:00:38+00:00",
    "frequency": "annual",
    "new_category": false,
    "series": "KXBRECKSNOW",
    "title": "Breckenridge season snowfall"
+  },
+  "KXBRENTHIGHM": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXBRENTHIGHM",
+   "title": "Brent crude monthly high"
+  },
+  "KXBRENTLOWM": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXBRENTLOWM",
+   "title": "Brent crude monthly low"
   },
   "KXBRFISCALPEC": {
    "category": "Politics",
@@ -26698,7 +26772,7 @@
   },
   "KXCDDATL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -26708,7 +26782,7 @@
   },
   "KXCDDBOS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -26718,7 +26792,7 @@
   },
   "KXCDDBUR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -26728,7 +26802,7 @@
   },
   "KXCDDCVG": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -26738,7 +26812,7 @@
   },
   "KXCDDDFW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -26748,7 +26822,7 @@
   },
   "KXCDDIAH": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -26758,7 +26832,7 @@
   },
   "KXCDDLAS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -26768,7 +26842,7 @@
   },
   "KXCDDLGA": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -26778,7 +26852,7 @@
   },
   "KXCDDMSP": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -26788,7 +26862,7 @@
   },
   "KXCDDORD": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -26798,7 +26872,7 @@
   },
   "KXCDDPDX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:00:35+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -26808,7 +26882,7 @@
   },
   "KXCDDPHL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:00:35+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27224,6 +27298,24 @@
    "new_category": false,
    "series": "KXCOPEPS",
    "title": "ConocoPhillips GAAP diluted EPS"
+  },
+  "KXCOPPERHIGHM": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXCOPPERHIGHM",
+   "title": "Copper monthly high"
+  },
+  "KXCOPPERLOWM": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXCOPPERLOWM",
+   "title": "Copper monthly low"
   },
   "KXCOPREV": {
    "category": "Financials",
@@ -28472,6 +28564,24 @@
    "series": "KXGOLDBACH",
    "title": "Goldbach conjecture resolution"
   },
+  "KXGOLDHIGHM": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXGOLDHIGHM",
+   "title": "Gold monthly high"
+  },
+  "KXGOLDLOWM": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXGOLDLOWM",
+   "title": "Gold monthly low"
+  },
   "KXGOODHOPEWEEKLY": {
    "category": "Politics",
    "fee_multiplier": 1,
@@ -28661,7 +28771,7 @@
   },
   "KXHDDBOS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:00:35+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -28741,7 +28851,7 @@
   },
   "KXHDDPDX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:00:35+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -28751,7 +28861,7 @@
   },
   "KXHDDPHL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:00:35+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -28761,7 +28871,7 @@
   },
   "KXHDDSAC": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:00:35+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -28798,7 +28908,7 @@
   },
   "KXHEAVENLYSNOW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:00:38+00:00",
    "frequency": "annual",
@@ -30150,6 +30260,348 @@
    "series": "KXLMTREV",
    "title": "Lockheed Martin total revenue"
   },
+  "KXLOCALAK": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALAK",
+   "title": "Alaska local election winner?"
+  },
+  "KXLOCALAR": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALAR",
+   "title": "Arkansas local election winner?"
+  },
+  "KXLOCALAZ": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALAZ",
+   "title": "Arizona local election winner?"
+  },
+  "KXLOCALCA": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALCA",
+   "title": "California local election winner?"
+  },
+  "KXLOCALCO": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALCO",
+   "title": "Colorado local election winner?"
+  },
+  "KXLOCALCT": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALCT",
+   "title": "Connecticut local election winner?"
+  },
+  "KXLOCALDE": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALDE",
+   "title": "Delaware local election winner?"
+  },
+  "KXLOCALFL": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALFL",
+   "title": "Florida local election winner?"
+  },
+  "KXLOCALGA": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALGA",
+   "title": "Georgia local election winner?"
+  },
+  "KXLOCALHI": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALHI",
+   "title": "Hawaii local election winner?"
+  },
+  "KXLOCALIA": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALIA",
+   "title": "Iowa local election winner?"
+  },
+  "KXLOCALID": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALID",
+   "title": "Idaho local election winner?"
+  },
+  "KXLOCALIL": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALIL",
+   "title": "Illinois local election winner?"
+  },
+  "KXLOCALIN": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALIN",
+   "title": "Indiana local election winner?"
+  },
+  "KXLOCALKS": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALKS",
+   "title": "Kansas local election winner?"
+  },
+  "KXLOCALKY": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALKY",
+   "title": "Kentucky local election winner?"
+  },
+  "KXLOCALLA": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALLA",
+   "title": "Louisiana local election winner?"
+  },
+  "KXLOCALMA": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALMA",
+   "title": "Massachusetts local election winner?"
+  },
+  "KXLOCALME": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALME",
+   "title": "Maine local election winner?"
+  },
+  "KXLOCALMI": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALMI",
+   "title": "Michigan local election winner?"
+  },
+  "KXLOCALMN": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALMN",
+   "title": "Minnesota local election winner?"
+  },
+  "KXLOCALMO": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALMO",
+   "title": "Missouri local election winner?"
+  },
+  "KXLOCALMS": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALMS",
+   "title": "Mississippi local election winner?"
+  },
+  "KXLOCALMT": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALMT",
+   "title": "Montana local election winner?"
+  },
+  "KXLOCALNC": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALNC",
+   "title": "North Carolina local election winner?"
+  },
+  "KXLOCALND": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALND",
+   "title": "North Dakota local election winner?"
+  },
+  "KXLOCALNH": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALNH",
+   "title": "New Hampshire local election winner?"
+  },
+  "KXLOCALNJ": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALNJ",
+   "title": "New Jersey local election winner?"
+  },
+  "KXLOCALNM": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALNM",
+   "title": "New Mexico local election winner?"
+  },
+  "KXLOCALNV": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALNV",
+   "title": "Nevada local election winner?"
+  },
+  "KXLOCALNY": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALNY",
+   "title": "New York local election winner?"
+  },
+  "KXLOCALOH": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALOH",
+   "title": "Ohio local election winner?"
+  },
+  "KXLOCALOK": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALOK",
+   "title": "Oklahoma local election winner?"
+  },
+  "KXLOCALOR": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALOR",
+   "title": "Oregon local election winner?"
+  },
+  "KXLOCALPA": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALPA",
+   "title": "Pennsylvania local election winner?"
+  },
+  "KXLOCALRI": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALRI",
+   "title": "Rhode Island local election winner?"
+  },
+  "KXLOCALSC": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALSC",
+   "title": "South Carolina local election winner?"
+  },
+  "KXLOCALWA": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLOCALWA",
+   "title": "Washington local election winner?"
+  },
   "KXLOKSABHAEXPAND": {
    "category": "Politics",
    "fee_multiplier": 1,
@@ -30240,7 +30692,7 @@
   },
   "KXLOWCRJTT": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30250,7 +30702,7 @@
   },
   "KXLOWCRKSI": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30260,7 +30712,7 @@
   },
   "KXLOWCSBGR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30270,7 +30722,7 @@
   },
   "KXLOWCVHHH": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -31009,6 +31461,24 @@
    "series": "KXNASDAQ24H",
    "title": "Nasdaq 24-hour weekday trading"
   },
+  "KXNATGASHIGHM": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXNATGASHIGHM",
+   "title": "Natural gas monthly high"
+  },
+  "KXNATGASLOWM": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXNATGASLOWM",
+   "title": "Natural gas monthly low"
+  },
   "KXNAZARAANNOUNCEOUT": {
    "category": "Politics",
    "fee_multiplier": 1,
@@ -31065,6 +31535,15 @@
    "new_category": false,
    "series": "KXNBABLKPROT",
    "title": "NBA Player Blocks Protected"
+  },
+  "KXNBADRAFTPICKKK": {
+   "category": "Sports",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXNBADRAFTPICKKK",
+   "title": "NBA Draft Pick"
   },
   "KXNBANEXTCOACH": {
    "category": "Sports",
@@ -31123,6 +31602,15 @@
    "new_category": false,
    "series": "KXNBASTOCKPROT",
    "title": "NBA Player Steals + Blocks Protected"
+  },
+  "KXNBATOPDRAFT": {
+   "category": "Sports",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXNBATOPDRAFT",
+   "title": "NBA Top Draft Pick"
   },
   "KXNBBSPREAD": {
    "category": "Sports",
@@ -32222,6 +32710,24 @@
    "series": "KXPAABORTION",
    "title": "Pennsylvania abortion rights amendment"
   },
+  "KXPALLADIUMHIGHM": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXPALLADIUMHIGHM",
+   "title": "Palladium monthly high"
+  },
+  "KXPALLADIUMLOWM": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXPALLADIUMLOWM",
+   "title": "Palladium monthly low"
+  },
   "KXPANW": {
    "category": "Financials",
    "checked": "2026-11-21T04:00:27+00:00",
@@ -32468,6 +32974,24 @@
    "new_category": false,
    "series": "KXPIKERJENNINGSDISMISS",
    "title": "Will Hasan Piker's lawsuit against Scott Jennings be dismissed?"
+  },
+  "KXPLATINUMHIGHM": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXPLATINUMHIGHM",
+   "title": "Platinum monthly high"
+  },
+  "KXPLATINUMLOWM": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXPLATINUMLOWM",
+   "title": "Platinum monthly low"
   },
   "KXPLD": {
    "category": "Financials",
@@ -33386,6 +33910,24 @@
    "series": "KXSHEINBAUMAPPROVAL",
    "title": "Sheinbaum's El Financiero approval rating"
   },
+  "KXSILVERHIGHM": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXSILVERHIGHM",
+   "title": "Silver monthly high"
+  },
+  "KXSILVERLOWM": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXSILVERLOWM",
+   "title": "Silver monthly low"
+  },
   "KXSIMSEKOUT": {
    "category": "Politics",
    "fee_multiplier": 1,
@@ -33499,7 +34041,7 @@
   },
   "KXSNOWBASINSNOW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:00:38+00:00",
    "frequency": "annual",
@@ -33631,7 +34173,7 @@
   },
   "KXSUGARBUSHSNOW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T16:30:28+00:00",
+   "checked": "2026-12-09T17:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:00:38+00:00",
    "frequency": "annual",
@@ -35841,6 +36383,24 @@
    "new_category": false,
    "series": "KXWTACOMPETE",
    "title": "To compete in WTA tournament"
+  },
+  "KXWTIHIGHM": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXWTIHIGHM",
+   "title": "WTI crude monthly high"
+  },
+  "KXWTILOWM": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXWTILOWM",
+   "title": "WTI crude monthly low"
   },
   "KXWTTTEAMMATCH": {
    "category": "Sports",
