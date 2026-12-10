@@ -25,24 +25,6 @@
  "found": [
   {
    "alert_worthy": false,
-   "category": "Sports",
-   "checked": "2026-11-11T01:00:30+00:00",
-   "example": "KXNBASEEDCHAMP-27-S8",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-10T18:00:28+00:00",
-   "frequency": "custom",
-   "markets_seen": "2026-11-11T01:00:30+00:00",
-   "median_spread": 0.99,
-   "n_open": 8,
-   "new_category": false,
-   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (99c), so makers haven't arrived yet.",
-   "series": "KXNBASEEDCHAMP",
-   "status": "live",
-   "title": "NBA Seed of Champion",
-   "volume": 0.0
-  },
-  {
-   "alert_worthy": false,
    "category": "Elections",
    "checked": "2026-11-11T02:00:31+00:00",
    "example": "KXGDPPARTYCOMBO-30MAR-REP-LE0.0",
@@ -7053,6 +7035,24 @@
    "series": "KXDROUGHTPLAINS",
    "status": "live",
    "title": "Plains drought",
+   "volume": 0.0
+  },
+  {
+   "alert_worthy": true,
+   "category": "Climate and Weather",
+   "checked": "2026-12-10T00:30:29+00:00",
+   "example": "KXDROUGHTKS-01MAR27-31MAY27-NONE",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T02:00:36+00:00",
+   "frequency": "custom",
+   "markets_seen": "2026-12-10T00:30:29+00:00",
+   "median_spread": 0.1,
+   "n_open": 6,
+   "new_category": false,
+   "recommendation": "Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet.",
+   "series": "KXDROUGHTKS",
+   "status": "live",
+   "title": "Kansas drought level",
    "volume": 0.0
   }
  ],
@@ -24829,7 +24829,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-10T00:00:32+00:00",
+ "last_check": "2026-12-10T00:30:29+00:00",
  "pending": {
   "KX20YRRATED": {
    "category": "Financials",
@@ -26220,7 +26220,7 @@
   },
   "KXBALDYSNOW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:30:27+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:00:38+00:00",
    "frequency": "annual",
@@ -26561,7 +26561,7 @@
   },
   "KXBRECKSNOW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:30:27+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:00:38+00:00",
    "frequency": "annual",
@@ -27105,7 +27105,7 @@
   },
   "KXCDDLAS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:00:33+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27115,7 +27115,7 @@
   },
   "KXCDDLGA": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:00:33+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27125,7 +27125,7 @@
   },
   "KXCDDMSP": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:30:27+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27135,7 +27135,7 @@
   },
   "KXCDDORD": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:30:27+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27145,7 +27145,7 @@
   },
   "KXCDDPDX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:30:27+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -28181,16 +28181,6 @@
    "new_category": false,
    "series": "KXDROUGHTIA",
    "title": "Iowa drought level"
-  },
-  "KXDROUGHTKS": {
-   "category": "Climate and Weather",
-   "checked": "2026-12-09T23:00:33+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-09T02:00:36+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXDROUGHTKS",
-   "title": "Kansas drought level"
   },
   "KXDROUGHTND": {
    "category": "Climate and Weather",
@@ -29286,7 +29276,7 @@
   },
   "KXHDDLGA": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:00:33+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29296,7 +29286,7 @@
   },
   "KXHDDMSP": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:00:33+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29306,7 +29296,7 @@
   },
   "KXHDDORD": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:00:33+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29373,7 +29363,7 @@
   },
   "KXHEAVENLYSNOW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:30:27+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:00:38+00:00",
    "frequency": "annual",
@@ -31420,7 +31410,7 @@
   },
   "KXLOWCEBBR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:00:33+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -31430,7 +31420,7 @@
   },
   "KXLOWCEDDB": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:30:27+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -31440,7 +31430,7 @@
   },
   "KXLOWCEGLL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:30:27+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -31450,7 +31440,7 @@
   },
   "KXLOWCEHAM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:30:27+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -31460,7 +31450,7 @@
   },
   "KXLOWCLSGG": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:30:27+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -31470,7 +31460,7 @@
   },
   "KXLOWCLTFM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:30:27+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -31480,7 +31470,7 @@
   },
   "KXLOWCMMMX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:30:27+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -31490,7 +31480,7 @@
   },
   "KXLOWCRJTT": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:30:27+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -31500,7 +31490,7 @@
   },
   "KXLOWCRKSI": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:30:27+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -31510,7 +31500,7 @@
   },
   "KXLOWCSBGR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:30:27+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -31520,7 +31510,7 @@
   },
   "KXLOWCVHHH": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:30:27+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -35208,7 +35198,7 @@
   },
   "KXSNOWBASINSNOW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:00:33+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:00:38+00:00",
    "frequency": "annual",
@@ -35340,7 +35330,7 @@
   },
   "KXSUGARBUSHSNOW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-09T23:00:33+00:00",
+   "checked": "2026-12-10T00:30:29+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:00:38+00:00",
    "frequency": "annual",
