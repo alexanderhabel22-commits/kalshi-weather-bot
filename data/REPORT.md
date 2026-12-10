@@ -1,6 +1,6 @@
 # Weather bot report
 
-Updated Tue Dec 08, 09:00 PM · bankroll $49.71 · risk level normal · EDGE alerts off
+Updated Wed Dec 09, 09:00 PM · bankroll $49.71 · risk level normal · EDGE alerts off
 
 ## Alerts sent to your phone
 
@@ -25,13 +25,13 @@ By type: LOCK 0-2 (-$4.47).
 
 | Day | Locks seen | Cheap enough to alert | Priced ≥98¢ when first seen |
 |---|---|---|---|
-| 2026-12-02 | 112 | 0 | 112 |
 | 2026-12-03 | 104 | 0 | 104 |
 | 2026-12-04 | 107 | 0 | 107 |
 | 2026-12-05 | 111 | 0 | 111 |
 | 2026-12-06 | 118 | 0 | 118 |
 | 2026-12-07 | 112 | 0 | 112 |
-| 2026-12-08 | 113 | 0 | 113 |
+| 2026-12-08 | 114 | 0 | 114 |
+| 2026-12-09 | 117 | 0 | 117 |
 
 Over these days, 0% of decided brackets were ever cheap enough to be worth buying. The rest were already priced in by other traders.
 
@@ -41,12 +41,12 @@ None logged. Add a line per trade you place: `ticker,side,contracts,price,note` 
 
 ## Silent near-lock test (late-day calls the model rates 95%+, not yet certain)
 
-**Record: 136-22**, -$16.30 if you had taken them (-5.0%). Pending: 2.
-Accuracy (Brier, lower is better): model 0.131 vs market 0.117 → **market ahead**.
+**Record: 138-22**, -$16.06 if you had taken them (-4.8%). Pending: 2.
+Accuracy (Brier, lower is better): model 0.129 vs market 0.116 → **market ahead**.
 
 | Model said | Calls | Market said (avg) | Actually won |
 |---|---|---|---|
-| 90-99% | 158 | 87% | 86% |
+| 90-99% | 160 | 87% | 86% |
 
 Verdict: keep near-lock alerts silent. Needs 50+ settled calls, a profit, and the model beating the market.
 
@@ -54,14 +54,14 @@ Verdict: keep near-lock alerts silent. Needs 50+ settled calls, a profit, and th
 
 | Lead time | City-days | Model bias | Model avg miss | 80% range held | NWS avg miss |
 |---|---|---|---|---|---|
-| More than 24h out | 4969 | +0.4°F | 2.0°F | 93% (target 80%) | 2.2°F |
-| 12–24h out | 2771 | +0.5°F | 1.5°F | 91% (target 80%) | 2.0°F |
-| 6–12h out | 1390 | +0.3°F | 0.8°F | 93% (target 80%) | 1.8°F |
-| Last 6h | 953 | +0.1°F | 0.5°F | 92% (target 80%) | 1.6°F |
+| More than 24h out | 5137 | +0.4°F | 2.1°F | 93% (target 80%) | 2.1°F |
+| 12–24h out | 2863 | +0.5°F | 1.5°F | 91% (target 80%) | 2.0°F |
+| 6–12h out | 1436 | +0.3°F | 0.8°F | 93% (target 80%) | 1.8°F |
+| Last 6h | 983 | +0.1°F | 0.5°F | 92% (target 80%) | 1.6°F |
 
 Bias is actual minus model median (positive = model too cold). If the 80% range holds far more than 80% of the time, the model is too unsure; far less, too sure.
 
-Biggest city biases (12h+ out): Austin low -2.8°F (n=201); Denver low -2.5°F (n=201); Oklahoma City low -2.4°F (n=148); Dallas high +2.3°F (n=201); Newark high +2.1°F (n=123).
+Biggest city biases (12h+ out): Austin low -2.8°F (n=207); Denver low -2.5°F (n=207); Dallas high +2.4°F (n=207); Oklahoma City low -2.4°F (n=154); Newark high +2.1°F (n=128).
 
 ## Rain census (silent test): monthly rain thresholds already passed
 
@@ -90,14 +90,13 @@ Provisional = NWS report plus hourly station rain since; official = NWS climate 
 
 Orders the bot would rest 1¢ inside the spread about 36 hours before close (no money). Filled = a real trade printed at our price or better.
 
-Placed 1250 · open 79 · graded 1171 · filled 969 (82%)
+Placed 1282 · open 71 · graded 1211 · filled 1001 (82%)
 
-- All fills (1 contract each): 969 contracts, 409 won, P&L $-27.36 on $436.36 (-6.3%)
-- Certain fills only (traded through our price): 952 contracts, 392 won, P&L $-32.00 on $424.00 (-7.5%)
+- All fills (1 contract each): 1001 contracts, 427 won, P&L $-24.10 on $451.10 (-5.3%)
+- Certain fills only (traded through our price): 983 contracts, 409 won, P&L $-28.89 on $437.89 (-6.6%)
 
 | Day | Fills | Won | P&L |
 |---|---|---|---|
-| 2026-11-28 | 35 | 17 | $+1.45 |
 | 2026-11-29 | 28 | 12 | $-0.62 |
 | 2026-11-30 | 30 | 13 | $+0.57 |
 | 2026-12-01 | 47 | 18 | $-2.77 |
@@ -107,19 +106,20 @@ Placed 1250 · open 79 · graded 1171 · filled 969 (82%)
 | 2026-12-05 | 29 | 8 | $-3.20 |
 | 2026-12-06 | 38 | 17 | $-0.25 |
 | 2026-12-07 | 32 | 16 | $+1.86 |
+| 2026-12-08 | 32 | 18 | $+3.26 |
 
 ## Paper test: late-day weather orders
 
 No money. From midday on, the rule sells the brackets that still need the temperature to pass today's low/high so far (kind need, buys NO) and buys the bracket that holds it (kind holds). Filled = a real trade printed at our price or better. Backtest for lows, need: +3.7c per contract in Sep-Nov 2026. The lows, need orders also trade real money (strategy weather_late).
 
-Written 2087 · open 60 · graded 2027 · filled 1764
+Written 2154 · open 71 · graded 2083 · filled 1806
 
 | Group | Fills | Won | P&L | Per contract (± 1 se) |
 |---|---|---|---|---|
-| lows, need | 436 | 300 | $+1.20 on $298.80 | +0.3c ±1.1 |
-| lows, holds | 193 | 103 | $-0.44 on $103.44 | -0.2c ±2.5 |
-| highs, need | 823 | 422 | $-13.38 on $435.39 | -1.6c ±0.7 |
-| highs, holds | 312 | 177 | $+7.60 on $169.41 | +2.4c ±2.2 |
+| lows, need | 440 | 303 | $+1.67 on $301.33 | +0.4c ±1.1 |
+| lows, holds | 197 | 106 | $-0.06 on $106.06 | -0.0c ±2.5 |
+| highs, need | 849 | 434 | $-13.54 on $447.55 | -1.6c ±0.7 |
+| highs, holds | 320 | 184 | $+9.53 on $174.48 | +3.0c ±2.2 |
 
 ## Automatic trading
 
@@ -194,29 +194,29 @@ Trust = how much the grade follows the strategy's own record instead of the hurd
 
 ## New Kalshi markets (launch watcher)
 
-Watching 17567 series since 2026-11-05; 376 new series have opened markets, 1193 waiting for their first market.
+Watching 17773 series since 2026-11-05; 376 new series have opened markets, 1387 waiting for their first market.
 
 
 | Opened | Series | Category | Freq | Markets | Spread | Test |
 |---|---|---|---|---|---|---|
+| 2026-12-10T01:30 | New York City’s first snow (KXFIRSTSNOWNYC) | Climate and Weather | custom | 12 | 98c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (98c), so makers haven't arrived yet. |
+| 2026-12-10T01:00 | North Dakota drought level (KXDROUGHTND) | Climate and Weather | custom | 6 | 10c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet. |
+| 2026-12-10T01:00 | Iowa drought level (KXDROUGHTIA) | Climate and Weather | custom | 6 | 10c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet. |
+| 2026-12-10T01:00 | Georgia drought level (KXDROUGHTGA) | Climate and Weather | custom | 6 | 10c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet. |
+| 2026-12-10T01:00 | Austin, TX drought level (KXDROUGHTAUS) | Climate and Weather | custom | 6 | 10c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet. |
+| 2026-12-10T00:30 | Kansas drought level (KXDROUGHTKS) | Climate and Weather | custom | 6 | 10c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet. |
+| 2026-12-09T23:00 | Plains drought (KXDROUGHTPLAINS) | Climate and Weather | custom | 2 | 10c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet. |
+| 2026-12-09T23:00 | Upper Midwest drought (KXDROUGHTMIDWEST) | Climate and Weather | custom | 3 | 10c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet. |
+| 2026-12-09T23:00 | Urban area drought (KXDROUGHTURBAN) | Climate and Weather | custom | 3 | 10c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet. |
+| 2026-12-09T23:00 | Corn Belt drought (KXDROUGHTCORN) | Climate and Weather | custom | 3 | 10c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet. |
+| 2026-12-09T19:30 | Minneapolis’ first snow (KXFIRSTSNOWMSP) | Climate and Weather | custom | 14 | 9c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (9c), so makers haven't arrived yet. |
+| 2026-12-09T19:30 | Cleveland’s first snow (KXFIRSTSNOWCLE) | Climate and Weather | custom | 14 | 98c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (98c), so makers haven't arrived yet. |
 | 2026-12-08T22:30 | Minneapolis single-day snowfall (KXMSPDAILYSNOW) | Climate and Weather | custom | 1 | 98c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (98c), so makers haven't arrived yet. |
 | 2026-12-08T01:30 | Chicago’s first snow (KXFIRSTSNOWCHI) | Climate and Weather | custom | 12 | 10c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet. |
 | 2026-12-02T21:00 | Strongest earthquake worldwide each year (KXBIGGESTQUAKEY) | Climate and Weather | annual | 15 | 99c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (99c), so makers haven't arrived yet. |
-| 2026-12-02T17:30 | Rain in Orlando (KXRAINORLM) | Climate and Weather | monthly | 7 | 98c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (98c), so makers haven't arrived yet. |
-| 2026-12-02T01:30 | Rainy days in Los Angeles (KXRAINDAYSLAX) | Climate and Weather | custom | 4 | 99c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (99c), so makers haven't arrived yet. |
-| 2026-11-30T23:30 | Windspeed in San Francisco (KXWINDSPEEDSFO) | Climate and Weather | weekly | 5 | 10c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet. |
-| 2026-11-30T23:30 | Windspeed in Chicago (KXWINDSPEEDCHI) | Climate and Weather | weekly | 5 | 10c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet. |
-| 2026-11-30T23:30 | Windspeed in Boston (KXWINDSPEEDBOS) | Climate and Weather | weekly | 5 | 99c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (99c), so makers haven't arrived yet. |
-| 2026-11-26T16:30 | Snow on New Year's Eve (KXSNOWNYE) | Climate and Weather | annual | 23 | 98c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (98c), so makers haven't arrived yet. |
-| 2026-11-26T16:30 | Rain on New Year's Eve (KXRAINNYE) | Climate and Weather | custom | 51 | 98c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (98c), so makers haven't arrived yet. |
-| 2026-11-26T03:00 | Weekend evenings with precipitation (KXPRECIPNIGHTSWEEKENDS) | Climate and Weather | custom | 33 |  | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. |
-| 2026-11-26T03:00 | Weekdays with precipitation (KXPRECIPDAYSWEEKDAYS) | Climate and Weather | custom | 33 |  | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. |
-| 2026-11-26T01:00 | Snow on Christmas (KXSNOWCHRISTMAS) | Climate and Weather | annual | 23 | 99c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (99c), so makers haven't arrived yet. |
-| 2026-11-26T00:30 | Rain on Christmas (KXRAINCHRISTMAS) | Climate and Weather | custom | 51 |  | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. |
-| 2026-11-24T17:30 | Macy’s parade weather postponement (KXMACYSPARADEWX) | Climate and Weather | annual | 1 | 9c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (9c), so makers haven't arrived yet. |
 
 ## Bot health
 
-Scans per day: 12-02: 288, 12-03: 286, 12-04: 290, 12-05: 291, 12-06: 291, 12-07: 287, 12-08: 254
+Scans per day: 12-03: 286, 12-04: 290, 12-05: 291, 12-06: 291, 12-07: 287, 12-08: 290, 12-09: 254
 
 - 2026-11-17: could not reach NWS observations
