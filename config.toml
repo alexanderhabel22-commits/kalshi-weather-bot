@@ -16,7 +16,7 @@ auto_discover = true             # pick up new/renamed weather series from Kalsh
 rain_census = false              # silent test Nov 4-11, 2026: all 14 passed thresholds were already $1.00; off
 paper_daybefore = true           # paper-trade day-before limit orders (no money, no alerts)
 paper_late = true                # paper test: late-day orders on today's lows/highs (no money; wxbot/latepaper.py)
-paper_late_cool = true           # paper twin Nov 21: highs "need" Oct-Feb, start 9h before close (no money; wxbot/latecool.py)
+paper_late_cool = false          # paper twin Nov 21-Dec 10 (highs "need" Oct-Feb, 9h start): STOPPED Dec 10, -2.8c ±3.2 on 76 fills vs main -0.6c (wxbot/latecool.py)
 launch_watch = true              # watch for brand-new Kalshi series/categories (data/launches.json)
 
 [strategy]
