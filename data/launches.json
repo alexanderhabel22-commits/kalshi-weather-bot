@@ -8416,6 +8416,8 @@
   "KXAMZNCC",
   "KXAMZNCCD",
   "KXAMZNEPS",
+  "KXAMZNGUIDCAPEX",
+  "KXAMZNGUIDCAPEXA",
   "KXAMZNREV",
   "KXANCHORAGEMAYOR",
   "KXANDORRAPARLI",
@@ -9518,6 +9520,7 @@
   "KXBRENTLOWM",
   "KXBRENTLOWY",
   "KXBRENTMON",
+  "KXBRENTTHRESHOLD",
   "KXBRENTW",
   "KXBRENTWEX",
   "KXBREPOCITINIB",
@@ -13131,6 +13134,7 @@
   "KXGOLDPRICE",
   "KXGOLDSILVER",
   "KXGOLDTENDERSTATES",
+  "KXGOLDTHRESHOLD",
   "KXGOLDVSSILVER",
   "KXGOLDVSSILVERD",
   "KXGOLDW",
@@ -13164,6 +13168,8 @@
   "KXGOOGLESEARCH",
   "KXGOOGLESHARE",
   "KXGOOGLEUS",
+  "KXGOOGLGUIDCAPEX",
+  "KXGOOGLGUIDCAPEXA",
   "KXGOOGLMENTION",
   "KXGOOGLMILLENNIUM",
   "KXGOOGLREV",
@@ -15961,6 +15967,8 @@
   "KXMETACRITICSTALKER2",
   "KXMETADAP",
   "KXMETAEPS",
+  "KXMETAGUIDCAPEX",
+  "KXMETAGUIDCAPEXA",
   "KXMETAHEADCOUNT",
   "KXMETAKIDSCASE",
   "KXMETAKIDSWIN",
@@ -18374,6 +18382,8 @@
   "KXNVDACHARGE",
   "KXNVDADELAY",
   "KXNVDAEPS",
+  "KXNVDAGUIDREV",
+  "KXNVDAGUIDREVA",
   "KXNVDAMENTION",
   "KXNVDAREV",
   "KXNVDASUBPOENA",
@@ -20675,6 +20685,7 @@
   "KXSILVERLOWY",
   "KXSILVERMON",
   "KXSILVERSTATES",
+  "KXSILVERTHRESHOLD",
   "KXSILVERW",
   "KXSILVERYEAR",
   "KXSIMIAMI",
@@ -20892,6 +20903,7 @@
   "KXSOLSTABLESUPP",
   "KXSOLTPS",
   "KXSOLTXCOUNT",
+  "KXSOMALILANDHOUSE",
   "KXSOMALILANDPARLI",
   "KXSONGCHART",
   "KXSONGCHARTDRA",
@@ -24180,6 +24192,7 @@
   "KXWTIMIN",
   "KXWTIMINM",
   "KXWTIMONTHLY",
+  "KXWTITHRESHOLD",
   "KXWTIVSBRENT",
   "KXWTIW",
   "KXWTIWHEN",
@@ -24989,7 +25002,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-14T18:00:34+00:00",
+ "last_check": "2026-12-14T18:30:28+00:00",
  "pending": {
   "KX20YRRATED": {
    "category": "Financials",
@@ -25928,6 +25941,24 @@
    "new_category": false,
    "series": "KXAMZNEPS",
    "title": "Amazon GAAP diluted EPS"
+  },
+  "KXAMZNGUIDCAPEX": {
+   "category": "Companies",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T18:30:28+00:00",
+   "frequency": "quarterly",
+   "new_category": false,
+   "series": "KXAMZNGUIDCAPEX",
+   "title": "Amazon CAPEX guidance"
+  },
+  "KXAMZNGUIDCAPEXA": {
+   "category": "Companies",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T18:30:28+00:00",
+   "frequency": "annual",
+   "new_category": false,
+   "series": "KXAMZNGUIDCAPEXA",
+   "title": "Amazon annual CAPEX guidance"
   },
   "KXAMZNREV": {
    "category": "Financials",
@@ -26954,6 +26985,15 @@
    "series": "KXBRENTLOWY",
    "title": "Brent crude annual low"
   },
+  "KXBRENTTHRESHOLD": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T18:30:28+00:00",
+   "frequency": "daily",
+   "new_category": false,
+   "series": "KXBRENTTHRESHOLD",
+   "title": "Brent daily thresholds"
+  },
   "KXBRFISCALPEC": {
    "category": "Politics",
    "fee_multiplier": 1,
@@ -27439,7 +27479,7 @@
   },
   "KXCDDATL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27449,7 +27489,7 @@
   },
   "KXCDDBOS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27459,7 +27499,7 @@
   },
   "KXCDDBUR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27469,7 +27509,7 @@
   },
   "KXCDDCVG": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27499,7 +27539,7 @@
   },
   "KXCDDLAS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27509,7 +27549,7 @@
   },
   "KXCDDLGA": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27519,7 +27559,7 @@
   },
   "KXCDDMSP": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27549,7 +27589,7 @@
   },
   "KXCDDPHL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29642,6 +29682,15 @@
    "series": "KXGOLDLOWY",
    "title": "Gold annual low"
   },
+  "KXGOLDTHRESHOLD": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T18:30:28+00:00",
+   "frequency": "daily",
+   "new_category": false,
+   "series": "KXGOLDTHRESHOLD",
+   "title": "Gold daily thresholds"
+  },
   "KXGOODHOPEWEEKLY": {
    "category": "Politics",
    "fee_multiplier": 1,
@@ -29678,6 +29727,24 @@
    "new_category": false,
    "series": "KXGOOGLEPS",
    "title": "Alphabet GAAP diluted EPS"
+  },
+  "KXGOOGLGUIDCAPEX": {
+   "category": "Companies",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T18:30:28+00:00",
+   "frequency": "quarterly",
+   "new_category": false,
+   "series": "KXGOOGLGUIDCAPEX",
+   "title": "Alphabet CAPEX guidance"
+  },
+  "KXGOOGLGUIDCAPEXA": {
+   "category": "Companies",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T18:30:28+00:00",
+   "frequency": "annual",
+   "new_category": false,
+   "series": "KXGOOGLGUIDCAPEXA",
+   "title": "Alphabet annual CAPEX guidance"
   },
   "KXGOOGLREV": {
    "category": "Financials",
@@ -29858,7 +29925,7 @@
   },
   "KXHDDBOS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29868,7 +29935,7 @@
   },
   "KXHDDBUR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29938,7 +30005,7 @@
   },
   "KXHDDPDX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:00:33+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29948,7 +30015,7 @@
   },
   "KXHDDPHL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:00:33+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29958,7 +30025,7 @@
   },
   "KXHDDSAC": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:00:33+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -30051,7 +30118,7 @@
   },
   "KXHIGHCEBBR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30061,7 +30128,7 @@
   },
   "KXHIGHCEDDB": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30071,7 +30138,7 @@
   },
   "KXHIGHCEGLL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30081,7 +30148,7 @@
   },
   "KXHIGHCEHAM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30091,7 +30158,7 @@
   },
   "KXHIGHCLSGG": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30101,7 +30168,7 @@
   },
   "KXHIGHCLTFM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30111,7 +30178,7 @@
   },
   "KXHIGHCMMMX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30121,7 +30188,7 @@
   },
   "KXHIGHCRJTT": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30131,7 +30198,7 @@
   },
   "KXHIGHCRKSI": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30141,7 +30208,7 @@
   },
   "KXHIGHCSBGR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30151,7 +30218,7 @@
   },
   "KXHIGHCVHHH": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30470,7 +30537,7 @@
   },
   "KXHURRLANDTX4": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T17:30:31+00:00",
+   "checked": "2026-12-14T18:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-23T20:30:29+00:00",
    "frequency": "custom",
@@ -32723,6 +32790,24 @@
    "series": "KXMETAEPS",
    "title": "Meta Platforms GAAP diluted EPS"
   },
+  "KXMETAGUIDCAPEX": {
+   "category": "Companies",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T18:30:28+00:00",
+   "frequency": "quarterly",
+   "new_category": false,
+   "series": "KXMETAGUIDCAPEX",
+   "title": "Meta Platforms CAPEX guidance"
+  },
+  "KXMETAGUIDCAPEXA": {
+   "category": "Companies",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T18:30:28+00:00",
+   "frequency": "annual",
+   "new_category": false,
+   "series": "KXMETAGUIDCAPEXA",
+   "title": "Meta Platforms annual CAPEX guidance"
+  },
   "KXMETAREV": {
    "category": "Financials",
    "fee_multiplier": 1,
@@ -34577,6 +34662,24 @@
    "series": "KXNVDAEPS",
    "title": "NVIDIA GAAP diluted EPS"
   },
+  "KXNVDAGUIDREV": {
+   "category": "Companies",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T18:30:28+00:00",
+   "frequency": "quarterly",
+   "new_category": false,
+   "series": "KXNVDAGUIDREV",
+   "title": "NVIDIA revenue guidance"
+  },
+  "KXNVDAGUIDREVA": {
+   "category": "Companies",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T18:30:28+00:00",
+   "frequency": "annual",
+   "new_category": false,
+   "series": "KXNVDAGUIDREVA",
+   "title": "NVIDIA annual revenue guidance"
+  },
   "KXNVDAREV": {
    "category": "Financials",
    "fee_multiplier": 1,
@@ -36329,6 +36432,15 @@
    "series": "KXSILVERLOWY",
    "title": "Silver annual low"
   },
+  "KXSILVERTHRESHOLD": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T18:30:28+00:00",
+   "frequency": "daily",
+   "new_category": false,
+   "series": "KXSILVERTHRESHOLD",
+   "title": "Silver daily thresholds"
+  },
   "KXSIMSEKOUT": {
    "category": "Politics",
    "fee_multiplier": 1,
@@ -36485,6 +36597,15 @@
    "new_category": false,
    "series": "KXSOL55VS60",
    "title": "Will SOL hit $55 before $60?"
+  },
+  "KXSOMALILANDHOUSE": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T18:30:28+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXSOMALILANDHOUSE",
+   "title": "Somaliland House of Representatives election"
   },
   "KXSOMALILANDPARLI": {
    "category": "Elections",
@@ -39198,6 +39319,15 @@
    "new_category": false,
    "series": "KXWTILOWY",
    "title": "WTI crude annual low"
+  },
+  "KXWTITHRESHOLD": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T18:30:28+00:00",
+   "frequency": "daily",
+   "new_category": false,
+   "series": "KXWTITHRESHOLD",
+   "title": "WTI daily thresholds"
   },
   "KXWTTTEAMMATCH": {
    "category": "Sports",
