@@ -9087,6 +9087,9 @@
   "KXBCHD",
   "KXBCHMAXY",
   "KXBCHMINY",
+  "KXBCLGAME",
+  "KXBCLSPREAD",
+  "KXBCLTOTAL",
   "KXBCNDPLEAD",
   "KXBCNDPSEATS",
   "KXBCPREMIER",
@@ -9346,6 +9349,7 @@
   "KXBNB",
   "KXBNB15M",
   "KXBNBD",
+  "KXBNBLGAME",
   "KXBNBMAXMON",
   "KXBNBMAXY",
   "KXBNBMINMON",
@@ -9505,6 +9509,7 @@
   "KXBRENTD",
   "KXBRENTHIGHM",
   "KXBRENTHIGHY",
+  "KXBRENTHIT",
   "KXBRENTLOWM",
   "KXBRENTLOWY",
   "KXBRENTMON",
@@ -17642,6 +17647,7 @@
   "KXNEXTPREMIERQUEBEC",
   "KXNEXTPRESSEC",
   "KXNEXTPRESSECPERM",
+  "KXNEXTRACINGHEAD",
   "KXNEXTROMANIAPM",
   "KXNEXTSCSENATOR",
   "KXNEXTSEAPDCHIEF",
@@ -20640,6 +20646,7 @@
   "KXSILVERH",
   "KXSILVERHIGHM",
   "KXSILVERHIGHY",
+  "KXSILVERHIT",
   "KXSILVERLOWM",
   "KXSILVERLOWY",
   "KXSILVERMON",
@@ -24135,6 +24142,7 @@
   "KXWTIH",
   "KXWTIHIGHM",
   "KXWTIHIGHY",
+  "KXWTIHIT",
   "KXWTILOWM",
   "KXWTILOWY",
   "KXWTIMAX",
@@ -24951,7 +24959,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-14T16:00:32+00:00",
+ "last_check": "2026-12-14T16:30:36+00:00",
  "pending": {
   "KX20YRRATED": {
    "category": "Financials",
@@ -26468,6 +26476,33 @@
    "series": "KXBCEA",
    "title": "BCE Annual KPI"
   },
+  "KXBCLGAME": {
+   "category": "Sports",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T16:30:36+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXBCLGAME",
+   "title": "BCL Americas Game"
+  },
+  "KXBCLSPREAD": {
+   "category": "Sports",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T16:30:36+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXBCLSPREAD",
+   "title": "BCL Americas Spread"
+  },
+  "KXBCLTOTAL": {
+   "category": "Sports",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T16:30:36+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXBCLTOTAL",
+   "title": "BCL Americas Total"
+  },
   "KXBE10QK": {
    "category": "Companies",
    "fee_multiplier": 1,
@@ -26685,6 +26720,15 @@
    "series": "KXBMW",
    "title": "BMW Group quarterly metrics"
   },
+  "KXBNBLGAME": {
+   "category": "Sports",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T16:30:36+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXBNBLGAME",
+   "title": "Bulgaria NBL Game"
+  },
   "KXBOARDNVDA": {
    "category": "Companies",
    "fee_multiplier": 1,
@@ -26807,6 +26851,15 @@
    "new_category": false,
    "series": "KXBRENTHIGHY",
    "title": "Brent crude annual high"
+  },
+  "KXBRENTHIT": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T16:30:36+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXBRENTHIT",
+   "title": "Which Brent oil price will be hit first?"
   },
   "KXBRENTLOWM": {
    "category": "Commodities",
@@ -27311,7 +27364,7 @@
   },
   "KXCDDATL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27321,7 +27374,7 @@
   },
   "KXCDDBOS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27331,7 +27384,7 @@
   },
   "KXCDDBUR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27341,7 +27394,7 @@
   },
   "KXCDDCVG": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27371,7 +27424,7 @@
   },
   "KXCDDLAS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27381,7 +27434,7 @@
   },
   "KXCDDLGA": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27391,7 +27444,7 @@
   },
   "KXCDDMSP": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27421,7 +27474,7 @@
   },
   "KXCDDPHL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29658,7 +29711,7 @@
   },
   "KXHDDBOS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29668,7 +29721,7 @@
   },
   "KXHDDBUR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29708,7 +29761,7 @@
   },
   "KXHDDLGA": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:00:36+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29718,7 +29771,7 @@
   },
   "KXHDDMSP": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:00:36+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29728,7 +29781,7 @@
   },
   "KXHDDORD": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:00:36+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29851,7 +29904,7 @@
   },
   "KXHIGHCEBBR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29861,7 +29914,7 @@
   },
   "KXHIGHCEDDB": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29871,7 +29924,7 @@
   },
   "KXHIGHCEGLL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29881,7 +29934,7 @@
   },
   "KXHIGHCEHAM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29891,7 +29944,7 @@
   },
   "KXHIGHCLSGG": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29901,7 +29954,7 @@
   },
   "KXHIGHCLTFM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29911,7 +29964,7 @@
   },
   "KXHIGHCMMMX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29921,7 +29974,7 @@
   },
   "KXHIGHCRJTT": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29931,7 +29984,7 @@
   },
   "KXHIGHCRKSI": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29941,7 +29994,7 @@
   },
   "KXHIGHCSBGR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29951,7 +30004,7 @@
   },
   "KXHIGHCVHHH": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30225,7 +30278,7 @@
   },
   "KXHURRLANDTX4": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T15:30:32+00:00",
+   "checked": "2026-12-14T16:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-23T20:30:29+00:00",
    "frequency": "custom",
@@ -33764,6 +33817,15 @@
    "series": "KXNEXTOUTWM",
    "title": "First of Burnham, Carney, Albanese or Luxon to leave office"
   },
+  "KXNEXTRACINGHEAD": {
+   "category": "Sports",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T16:30:36+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXNEXTRACINGHEAD",
+   "title": "Next Head of Racing"
+  },
   "KXNEXTSEAPDCHIEF": {
    "category": "Politics",
    "fee_multiplier": 1,
@@ -35993,6 +36055,15 @@
    "new_category": false,
    "series": "KXSILVERHIGHY",
    "title": "Silver annual high"
+  },
+  "KXSILVERHIT": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T16:30:36+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXSILVERHIT",
+   "title": "Which silver price will be hit first?"
   },
   "KXSILVERLOWM": {
    "category": "Commodities",
@@ -38800,6 +38871,15 @@
    "new_category": false,
    "series": "KXWTIHIGHY",
    "title": "WTI crude annual high"
+  },
+  "KXWTIHIT": {
+   "category": "Commodities",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T16:30:36+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXWTIHIT",
+   "title": "Which WTI oil price will be hit first?"
   },
   "KXWTILOWM": {
    "category": "Commodities",
