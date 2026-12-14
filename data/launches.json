@@ -8176,6 +8176,7 @@
   "KXAIPACLOSEPRIMARY",
   "KXAIPARETO",
   "KXAIPAUSE",
+  "KXAIPREAPPROVAL",
   "KXAIRCANADASTRIKE",
   "KXAIRDROPHYPE",
   "KXAIRDROPMEGA",
@@ -9132,6 +9133,7 @@
   "KXBELGIANPLSPREAD",
   "KXBELGIANPLTOTAL",
   "KXBELGIUMBUDGET",
+  "KXBELGIUMPMNEXT",
   "KXBELGRADEMAYOR",
   "KXBELICHICK",
   "KXBELICHICKUNC",
@@ -12817,7 +12819,9 @@
   "KXFRPMLEAVE",
   "KXFRPRES1R1ST",
   "KXFRPRES1R2ND",
+  "KXFRPRES1R2NDVOTE",
   "KXFRPRES1R3RD",
+  "KXFRPRES1RDEPTMAJ",
   "KXFRPRES1RREGIONS",
   "KXFRPRESADVANCE",
   "KXFRPRESBALLOT",
@@ -12871,6 +12875,7 @@
   "KXFXUSDIRRMON",
   "KXFYREFESTPRICE",
   "KXG20DECLARATION",
+  "KXG20EXPAND",
   "KXG20LEADEROUT",
   "KXG7LEADERNEXT",
   "KXG7LEADEROUT",
@@ -13222,8 +13227,10 @@
   "KXGOVFALLSWE",
   "KXGOVFLNOMD",
   "KXGOVFLNOMR",
+  "KXGOVFORMBEL",
   "KXGOVFORMNZ",
   "KXGOVFORMPL",
+  "KXGOVFORMSERBIA",
   "KXGOVGANOMD",
   "KXGOVGANOMR",
   "KXGOVHEADJPHOC",
@@ -13753,6 +13760,8 @@
   "KXHKCECANDCOUNT",
   "KXHKHOUSINGSEC",
   "KXHKLEERUN",
+  "KXHKRIDELOTTERY",
+  "KXHKSALARIESTAX",
   "KXHKSAMESEX",
   "KXHKSOCIALAGE",
   "KXHKSTABLECOIN",
@@ -14309,6 +14318,8 @@
   "KXISRAELKNESSET",
   "KXISRAELPM",
   "KXISRAELPMNEXT",
+  "KXISRAELPOLICE",
+  "KXISRAELPOSTELECTIONPM",
   "KXISRAELPRES",
   "KXISRAELRESIGN",
   "KXISRAELTHRESH",
@@ -16351,6 +16362,7 @@
   "KXMOONVSPEND",
   "KXMOORERUN",
   "KXMOOREUS",
+  "KXMOPRESPRIMARYLAW",
   "KXMOPRIMARY",
   "KXMOPROPA",
   "KXMORAESLEAVE",
@@ -17454,6 +17466,7 @@
   "KXNETANYAHULIKUDOUT",
   "KXNETANYAHUMENTION",
   "KXNETANYAHUNYC",
+  "KXNETANYAHUOPPANNOUNCEOUT",
   "KXNETANYAHUOUT",
   "KXNETANYAHUPARDON",
   "KXNETANYAHURETIRE",
@@ -22232,6 +22245,7 @@
   "KXTRUMPCRYPTOCONF",
   "KXTRUMPDCGOLFDAYS",
   "KXTRUMPDCTAKEOVER",
+  "KXTRUMPDEALCOUNTRIES",
   "KXTRUMPDEFCOUNT",
   "KXTRUMPDELETE",
   "KXTRUMPDEMDISTRICTS",
@@ -24975,7 +24989,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-14T17:00:33+00:00",
+ "last_check": "2026-12-14T17:30:31+00:00",
  "pending": {
   "KX20YRRATED": {
    "category": "Financials",
@@ -25632,6 +25646,15 @@
    "new_category": false,
    "series": "KXAILIABILITY",
    "title": "Federal AI developer civil liability law"
+  },
+  "KXAIPREAPPROVAL": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T17:30:31+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXAIPREAPPROVAL",
+   "title": "Will the U.S. require approval to release advanced AI?"
   },
   "KXAIRELEASEBLOCK": {
    "category": "Politics",
@@ -26614,6 +26637,15 @@
    "series": "KXBELGIUMBUDGET",
    "title": "Belgium 2027 federal budget deal"
   },
+  "KXBELGIUMPMNEXT": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T17:30:31+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXBELGIUMPMNEXT",
+   "title": "Who will lead Belgium's next government?"
+  },
   "KXBELGRADEMAYOR": {
    "category": "Elections",
    "fee_multiplier": 1,
@@ -27407,7 +27439,7 @@
   },
   "KXCDDATL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27417,7 +27449,7 @@
   },
   "KXCDDBOS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27427,7 +27459,7 @@
   },
   "KXCDDBUR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27437,7 +27469,7 @@
   },
   "KXCDDCVG": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27467,7 +27499,7 @@
   },
   "KXCDDLAS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27477,7 +27509,7 @@
   },
   "KXCDDLGA": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27487,7 +27519,7 @@
   },
   "KXCDDMSP": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27517,7 +27549,7 @@
   },
   "KXCDDPHL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29329,6 +29361,24 @@
    "series": "KXFRANCEPRESMOVE",
    "title": "France presidential election date"
   },
+  "KXFRPRES1R2NDVOTE": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T17:30:31+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXFRPRES1R2NDVOTE",
+   "title": "French presidential election first-round runner-up vote share"
+  },
+  "KXFRPRES1RDEPTMAJ": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T17:30:31+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXFRPRES1RDEPTMAJ",
+   "title": "French presidential first round: mainland department majorities"
+  },
   "KXFRPRES1RREGIONS": {
    "category": "Elections",
    "fee_multiplier": 1,
@@ -29355,6 +29405,15 @@
    "new_category": false,
    "series": "KXG20DECLARATION",
    "title": "Will the G20 issue a joint declaration?"
+  },
+  "KXG20EXPAND": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T17:30:31+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXG20EXPAND",
+   "title": "Will the G20 agree to admit a new member?"
   },
   "KXGAMARIJUANA": {
    "category": "Politics",
@@ -29656,6 +29715,15 @@
    "series": "KXGOVFALLSWE",
    "title": "Sweden government collapse"
   },
+  "KXGOVFORMBEL": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T17:30:31+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXGOVFORMBEL",
+   "title": "Belgium government formation"
+  },
   "KXGOVFORMNZ": {
    "category": "Elections",
    "fee_multiplier": 1,
@@ -29664,6 +29732,15 @@
    "new_category": false,
    "series": "KXGOVFORMNZ",
    "title": "Government formed New Zealand"
+  },
+  "KXGOVFORMSERBIA": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T17:30:31+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXGOVFORMSERBIA",
+   "title": "Serbian government approval"
   },
   "KXGOVTSHUTDAYS": {
    "category": "Politics",
@@ -29781,7 +29858,7 @@
   },
   "KXHDDBOS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29791,7 +29868,7 @@
   },
   "KXHDDBUR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29801,7 +29878,7 @@
   },
   "KXHDDDFW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:00:32+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29811,7 +29888,7 @@
   },
   "KXHDDIAH": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:00:32+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29821,7 +29898,7 @@
   },
   "KXHDDLAS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:00:32+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -29974,7 +30051,7 @@
   },
   "KXHIGHCEBBR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29984,7 +30061,7 @@
   },
   "KXHIGHCEDDB": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -29994,7 +30071,7 @@
   },
   "KXHIGHCEGLL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30004,7 +30081,7 @@
   },
   "KXHIGHCEHAM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30014,7 +30091,7 @@
   },
   "KXHIGHCLSGG": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30024,7 +30101,7 @@
   },
   "KXHIGHCLTFM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30034,7 +30111,7 @@
   },
   "KXHIGHCMMMX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30044,7 +30121,7 @@
   },
   "KXHIGHCRJTT": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30054,7 +30131,7 @@
   },
   "KXHIGHCRKSI": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30064,7 +30141,7 @@
   },
   "KXHIGHCSBGR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30074,7 +30151,7 @@
   },
   "KXHIGHCVHHH": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -30155,6 +30232,24 @@
    "new_category": false,
    "series": "KXHKLEERUN",
    "title": "Will John Lee run for Hong Kong Chief Executive?"
+  },
+  "KXHKRIDELOTTERY": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T17:30:31+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXHKRIDELOTTERY",
+   "title": "Will Hong Kong hold a lottery for ride-hailing permits?"
+  },
+  "KXHKSALARIESTAX": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T17:30:31+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXHKSALARIESTAX",
+   "title": "Hong Kong salaries tax rebate"
   },
   "KXHKSAMESEX": {
    "category": "Politics",
@@ -30375,7 +30470,7 @@
   },
   "KXHURRLANDTX4": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T16:30:36+00:00",
+   "checked": "2026-12-14T17:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-23T20:30:29+00:00",
    "frequency": "custom",
@@ -30785,6 +30880,24 @@
    "new_category": false,
    "series": "KXISRAELPMNEXT",
    "title": "Next Prime Minister of Israel"
+  },
+  "KXISRAELPOLICE": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T17:30:31+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXISRAELPOLICE",
+   "title": "Next Police Commissioner of Israel"
+  },
+  "KXISRAELPOSTELECTIONPM": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T17:30:31+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXISRAELPOSTELECTIONPM",
+   "title": "Prime Minister of Israel after the next election"
   },
   "KXISRAELPRES": {
    "category": "Elections",
@@ -32824,6 +32937,15 @@
    "series": "KXMNSTATEHOME",
    "title": "Minnesota home values"
   },
+  "KXMOPRESPRIMARYLAW": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T17:30:31+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXMOPRESPRIMARYLAW",
+   "title": "Missouri presidential primary restoration"
+  },
   "KXMORRISCONF": {
    "category": "Politics",
    "fee_multiplier": 1,
@@ -33741,6 +33863,15 @@
    "new_category": false,
    "series": "KXNETANYAHULIKUDOUT",
    "title": "Benjamin Netanyahu out as Likud leader"
+  },
+  "KXNETANYAHUOPPANNOUNCEOUT": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T17:30:31+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXNETANYAHUOPPANNOUNCEOUT",
+   "title": "Benjamin Netanyahu out as Israel's Leader of the Opposition?"
   },
   "KXNETANYAHURETURN": {
    "category": "Elections",
@@ -36987,6 +37118,15 @@
    "new_category": false,
    "series": "KXTRUMPDCGOLFDAYS",
    "title": "How many days will Trump be at his D.C. golf club?"
+  },
+  "KXTRUMPDEALCOUNTRIES": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-14T17:30:31+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXTRUMPDEALCOUNTRIES",
+   "title": "Which countries will Trump announce new trade deals with?"
   },
   "KXTRUMPEISENKOTMEET": {
    "category": "Politics",
