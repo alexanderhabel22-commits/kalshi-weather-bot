@@ -9351,8 +9351,10 @@
   "KXBNB15M",
   "KXBNBD",
   "KXBNBLGAME",
+  "KXBNBMAXH",
   "KXBNBMAXMON",
   "KXBNBMAXY",
+  "KXBNBMINH",
   "KXBNBMINMON",
   "KXBNBMINY",
   "KXBNBY",
@@ -9632,6 +9634,7 @@
   "KXBTCMAX150",
   "KXBTCMAX90",
   "KXBTCMAXD",
+  "KXBTCMAXH",
   "KXBTCMAXM",
   "KXBTCMAXMON",
   "KXBTCMAXQ",
@@ -9640,6 +9643,7 @@
   "KXBTCMAXY",
   "KXBTCMENTIONULBRICHT",
   "KXBTCMENTIONVANCE",
+  "KXBTCMINH",
   "KXBTCMINMAXY",
   "KXBTCMINMON",
   "KXBTCMINY",
@@ -11307,10 +11311,12 @@
   "KXDOGEDONE",
   "KXDOGEMAX1",
   "KXDOGEMAX69",
+  "KXDOGEMAXH",
   "KXDOGEMAXM",
   "KXDOGEMAXMON",
   "KXDOGEMAXW",
   "KXDOGEMAXY",
+  "KXDOGEMINH",
   "KXDOGEMINMON",
   "KXDOGEMINY",
   "KXDOGESAVINGS",
@@ -12170,9 +12176,11 @@
   "KXETHEVENT",
   "KXETHFLIP",
   "KXETHFORK",
+  "KXETHMAXH",
   "KXETHMAXM",
   "KXETHMAXMON",
   "KXETHMAXY",
+  "KXETHMINH",
   "KXETHMINMON",
   "KXETHMINY",
   "KXETHTHRESHOLD",
@@ -13982,8 +13990,10 @@
   "KXHYPE15M",
   "KXHYPED",
   "KXHYPEEVENT",
+  "KXHYPEMAXH",
   "KXHYPEMAXMON",
   "KXHYPEMAXY",
+  "KXHYPEMINH",
   "KXHYPEMINMON",
   "KXHYPEMINY",
   "KXHYPEY",
@@ -17441,8 +17451,10 @@
   "KXNEAR15M",
   "KXNEARD",
   "KXNEARH",
+  "KXNEARMAXH",
   "KXNEARMAXMON",
   "KXNEARMAXY",
+  "KXNEARMINH",
   "KXNEARMINMON",
   "KXNEARMINY",
   "KXNEARW",
@@ -20892,9 +20904,11 @@
   "KXSOLFLIPETH",
   "KXSOLICITORGENERAL",
   "KXSOLICITORINTERIOR",
+  "KXSOLMAXH",
   "KXSOLMAXM",
   "KXSOLMAXMON",
   "KXSOLMAXY",
+  "KXSOLMINH",
   "KXSOLMINMON",
   "KXSOLMINY",
   "KXSOLNASDAQ",
@@ -21911,7 +21925,9 @@
   "KXTON15M",
   "KXTOND",
   "KXTONH",
+  "KXTONMAXH",
   "KXTONMAXMON",
+  "KXTONMINH",
   "KXTONMINMON",
   "KXTONW",
   "KXTONYAWARDS",
@@ -23641,6 +23657,17 @@
   "KXWAUSEDF",
   "KXWAUSEDHMC",
   "KXWAUSEDTM",
+  "KXWAVE41025",
+  "KXWAVE41115",
+  "KXWAVE41117",
+  "KXWAVE42099",
+  "KXWAVE44065",
+  "KXWAVE44091",
+  "KXWAVE44097",
+  "KXWAVE46029",
+  "KXWAVE46237",
+  "KXWAVE46254",
+  "KXWAVE51201",
   "KXWAYMO",
   "KXWAYMOCITIES",
   "KXWAYMOCITY",
@@ -24249,9 +24276,11 @@
   "KXXRPATH",
   "KXXRPD",
   "KXXRPMAXATH",
+  "KXXRPMAXH",
   "KXXRPMAXM",
   "KXXRPMAXMON",
   "KXXRPMAXY",
+  "KXXRPMINH",
   "KXXRPMINMON",
   "KXXRPMINY",
   "KXXRPY",
@@ -24331,8 +24360,10 @@
   "KXZECD",
   "KXZECH",
   "KXZECHW",
+  "KXZECMAXH",
   "KXZECMAXMON",
   "KXZECMAXY",
+  "KXZECMINH",
   "KXZECMINMON",
   "KXZECMINY",
   "KXZECY",
@@ -25003,7 +25034,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-14T23:30:40+00:00",
+ "last_check": "2026-12-15T00:00:34+00:00",
  "pending": {
   "KX20YRRATED": {
    "category": "Financials",
@@ -26520,7 +26551,7 @@
   },
   "KXBALDYSNOW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T23:00:42+00:00",
+   "checked": "2026-12-15T00:00:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:00:38+00:00",
    "frequency": "annual",
@@ -26844,6 +26875,24 @@
    "new_category": false,
    "series": "KXBNBLGAME",
    "title": "Bulgaria NBL Game"
+  },
+  "KXBNBMAXH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXBNBMAXH",
+   "title": "How high will BNB get this hour?"
+  },
+  "KXBNBMINH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXBNBMINH",
+   "title": "How low will BNB get this hour?"
   },
   "KXBOARDNVDA": {
    "category": "Companies",
@@ -27189,6 +27238,15 @@
    "series": "KXBTCHIT60K",
    "title": "Bitcoin above $60,000 by a date"
   },
+  "KXBTCMAXH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXBTCMAXH",
+   "title": "How high will BTC get this hour?"
+  },
   "KXBTCMAXWEEK": {
    "category": "Crypto",
    "fee_multiplier": 1,
@@ -27197,6 +27255,15 @@
    "new_category": false,
    "series": "KXBTCMAXWEEK",
    "title": "KXBTCMAXW"
+  },
+  "KXBTCMINH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXBTCMINH",
+   "title": "How low will BTC get this hour?"
   },
   "KXBTCRALLY10": {
    "category": "Crypto",
@@ -28640,6 +28707,24 @@
    "series": "KXDNCDEBATEBAR",
    "title": "DNC bars a 2028 debater over outside spending"
   },
+  "KXDOGEMAXH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXDOGEMAXH",
+   "title": "How high will DOGE get this hour?"
+  },
+  "KXDOGEMINH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXDOGEMINH",
+   "title": "How low will DOGE get this hour?"
+  },
   "KXDOJSUBWAY": {
    "category": "Politics",
    "fee_multiplier": 1,
@@ -29071,6 +29156,24 @@
    "new_category": false,
    "series": "KXETH1400VS1500",
    "title": "Will ETH hit $1,400 before $1,500?"
+  },
+  "KXETHMAXH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXETHMAXH",
+   "title": "How high will ETH get this hour?"
+  },
+  "KXETHMINH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXETHMINH",
+   "title": "How low will ETH get this hour?"
   },
   "KXETHTHRESHOLD": {
    "category": "Crypto",
@@ -30005,7 +30108,7 @@
   },
   "KXHDDORD": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T22:30:38+00:00",
+   "checked": "2026-12-15T00:00:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -30015,7 +30118,7 @@
   },
   "KXHDDPDX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T22:30:38+00:00",
+   "checked": "2026-12-15T00:00:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -30554,6 +30657,24 @@
    "new_category": false,
    "series": "KXHWAYSMEANSCHAIR",
    "title": "House Ways and Means chair"
+  },
+  "KXHYPEMAXH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXHYPEMAXH",
+   "title": "How high will HYPE get this hour?"
+  },
+  "KXHYPEMINH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXHYPEMINH",
+   "title": "How low will HYPE get this hour?"
   },
   "KXIAMEDICAID": {
    "category": "Politics",
@@ -32334,7 +32455,7 @@
   },
   "KXLOWCEBBR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T23:00:42+00:00",
+   "checked": "2026-12-15T00:00:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32344,7 +32465,7 @@
   },
   "KXLOWCEDDB": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T23:00:42+00:00",
+   "checked": "2026-12-15T00:00:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32354,7 +32475,7 @@
   },
   "KXLOWCEGLL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T23:00:42+00:00",
+   "checked": "2026-12-15T00:00:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32364,7 +32485,7 @@
   },
   "KXLOWCEHAM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T23:00:42+00:00",
+   "checked": "2026-12-15T00:00:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32374,7 +32495,7 @@
   },
   "KXLOWCLSGG": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T23:00:42+00:00",
+   "checked": "2026-12-15T00:00:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32384,7 +32505,7 @@
   },
   "KXLOWCLTFM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T23:00:42+00:00",
+   "checked": "2026-12-15T00:00:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32394,7 +32515,7 @@
   },
   "KXLOWCMMMX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T23:00:42+00:00",
+   "checked": "2026-12-15T00:00:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32404,7 +32525,7 @@
   },
   "KXLOWCRJTT": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T23:00:42+00:00",
+   "checked": "2026-12-15T00:00:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32414,7 +32535,7 @@
   },
   "KXLOWCRKSI": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T23:00:42+00:00",
+   "checked": "2026-12-15T00:00:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32424,7 +32545,7 @@
   },
   "KXLOWCSBGR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T23:00:42+00:00",
+   "checked": "2026-12-15T00:00:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32434,7 +32555,7 @@
   },
   "KXLOWCVHHH": {
    "category": "Climate and Weather",
-   "checked": "2026-12-14T23:00:42+00:00",
+   "checked": "2026-12-15T00:00:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -33910,6 +34031,24 @@
    "new_category": false,
    "series": "KXNDSTATEHOME",
    "title": "North Dakota home values"
+  },
+  "KXNEARMAXH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXNEARMAXH",
+   "title": "How high will NEAR get this hour?"
+  },
+  "KXNEARMINH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXNEARMINH",
+   "title": "How low will NEAR get this hour?"
   },
   "KXNEEEPS": {
    "category": "Financials",
@@ -36634,6 +36773,24 @@
    "series": "KXSOL55VS60",
    "title": "Will SOL hit $55 before $60?"
   },
+  "KXSOLMAXH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXSOLMAXH",
+   "title": "How high will SOL get this hour?"
+  },
+  "KXSOLMINH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXSOLMINH",
+   "title": "How low will SOL get this hour?"
+  },
   "KXSOMALILANDHOUSE": {
    "category": "Elections",
    "fee_multiplier": 1,
@@ -37212,6 +37369,24 @@
    "new_category": false,
    "series": "KXTNSTATEHOME",
    "title": "Tennessee home values"
+  },
+  "KXTONMAXH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXTONMAXH",
+   "title": "How high will TON get this hour?"
+  },
+  "KXTONMINH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXTONMINH",
+   "title": "How low will TON get this hour?"
   },
   "KXTOPTAXPARTYCOMBO": {
    "category": "Elections",
@@ -39021,6 +39196,116 @@
    "series": "KXWAUSEDTM",
    "title": "Toyota title transfers in Washington"
   },
+  "KXWAVE41025": {
+   "category": "Climate and Weather",
+   "checked": "2026-12-15T00:00:34+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXWAVE41025",
+   "title": "Wave height at Diamond Shoals, NC"
+  },
+  "KXWAVE41115": {
+   "category": "Climate and Weather",
+   "checked": "2026-12-15T00:00:34+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXWAVE41115",
+   "title": "Wave height at Rinc\u00f3n, PR"
+  },
+  "KXWAVE41117": {
+   "category": "Climate and Weather",
+   "checked": "2026-12-15T00:00:34+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXWAVE41117",
+   "title": "Wave height at St. Augustine, FL"
+  },
+  "KXWAVE42099": {
+   "category": "Climate and Weather",
+   "checked": "2026-12-15T00:00:34+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXWAVE42099",
+   "title": "Wave height off St. Petersburg, FL"
+  },
+  "KXWAVE44065": {
+   "category": "Climate and Weather",
+   "checked": "2026-12-15T00:00:34+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXWAVE44065",
+   "title": "Wave height at NY Harbor Entrance, NY"
+  },
+  "KXWAVE44091": {
+   "category": "Climate and Weather",
+   "checked": "2026-12-15T00:00:34+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXWAVE44091",
+   "title": "Wave height at Barnegat, NJ"
+  },
+  "KXWAVE44097": {
+   "category": "Climate and Weather",
+   "checked": "2026-12-15T00:00:34+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXWAVE44097",
+   "title": "Wave height at Block Island, RI"
+  },
+  "KXWAVE46029": {
+   "category": "Climate and Weather",
+   "checked": "2026-12-15T00:00:34+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXWAVE46029",
+   "title": "Wave height at Columbia River Bar, OR/WA"
+  },
+  "KXWAVE46237": {
+   "category": "Climate and Weather",
+   "checked": "2026-12-15T00:00:34+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXWAVE46237",
+   "title": "Wave height at San Francisco Bar, CA"
+  },
+  "KXWAVE46254": {
+   "category": "Climate and Weather",
+   "checked": "2026-12-15T00:00:34+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXWAVE46254",
+   "title": "Wave height at Scripps Nearshore, CA"
+  },
+  "KXWAVE51201": {
+   "category": "Climate and Weather",
+   "checked": "2026-12-15T00:00:34+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXWAVE51201",
+   "title": "Wave height at Waimea Bay, HI"
+  },
   "KXWAYMOFREEWAYSTATE": {
    "category": "Politics",
    "fee_multiplier": 1,
@@ -39456,6 +39741,42 @@
    "new_category": false,
    "series": "KXXOMREV",
    "title": "ExxonMobil total revenue"
+  },
+  "KXXRPMAXH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXXRPMAXH",
+   "title": "How high will XRP get this hour?"
+  },
+  "KXXRPMINH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXXRPMINH",
+   "title": "How low will XRP get this hour?"
+  },
+  "KXZECMAXH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXZECMAXH",
+   "title": "How high will ZEC get this hour?"
+  },
+  "KXZECMINH": {
+   "category": "Crypto",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T00:00:34+00:00",
+   "frequency": "hourly",
+   "new_category": false,
+   "series": "KXZECMINH",
+   "title": "How low will ZEC get this hour?"
   },
   "KXZINIANNOUNCEOUT": {
    "category": "Politics",
