@@ -12827,6 +12827,8 @@
   "KXFRPRES1R2ND",
   "KXFRPRES1R2NDVOTE",
   "KXFRPRES1R3RD",
+  "KXFRPRES1R4TH",
+  "KXFRPRES1R5TH",
   "KXFRPRES1RDEPTMAJ",
   "KXFRPRES1RREGIONS",
   "KXFRPRESADVANCE",
@@ -14330,6 +14332,7 @@
   "KXISRAELGOVT",
   "KXISRAELJOINTLIST",
   "KXISRAELKNESSET",
+  "KXISRAELOPPNEXT",
   "KXISRAELPM",
   "KXISRAELPMNEXT",
   "KXISRAELPOLICE",
@@ -14819,11 +14822,13 @@
   "KXLA1",
   "KXLA13",
   "KXLA6D",
+  "KXLAAFFORDABLE",
   "KXLABORANNOUNCE",
   "KXLABOROKNOMR",
   "KXLABORSECCONF",
   "KXLABOURPOLL",
   "KXLABSPEND",
+  "KXLABUILDPERMITS",
   "KXLACASADELOSFAMOSOS",
   "KXLACITYATTY",
   "KXLAFIRECHIEF",
@@ -14833,6 +14838,7 @@
   "KXLAGOVISITCOUNT",
   "KXLAGOVRUN",
   "KXLAHOME",
+  "KXLAHOMELESS",
   "KXLAHOUSE1R",
   "KXLAIOUT",
   "KXLAIVISITUSA",
@@ -19578,6 +19584,7 @@
   "KXRAINWPBM",
   "KXRAINXMASEVE",
   "KXRALINEPAG",
+  "KXRAMAN60",
   "KXRAMANPRATTDIFF",
   "KXRAMANTALARICO",
   "KXRAMBO",
@@ -22333,6 +22340,7 @@
   "KXTRUMPKIMMEET",
   "KXTRUMPLAGODAYS",
   "KXTRUMPLATE",
+  "KXTRUMPLEPENENDORSE",
   "KXTRUMPLULA",
   "KXTRUMPMAMDANI",
   "KXTRUMPMAMDANISHAKE",
@@ -23009,6 +23017,7 @@
   "KXUSCHINAAIPAUSE",
   "KXUSCHINAAISAFETY",
   "KXUSCHINAAISUMMIT",
+  "KXUSCHINAOILDEAL",
   "KXUSCHINATRUCE",
   "KXUSCLIMATE",
   "KXUSCOLOMBIAFTA",
@@ -25054,7 +25063,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-15T16:00:46+00:00",
+ "last_check": "2026-12-15T16:30:33+00:00",
  "pending": {
   "KX20YRRATED": {
    "category": "Financials",
@@ -26580,7 +26589,7 @@
   },
   "KXBALDYSNOW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:00:38+00:00",
    "frequency": "annual",
@@ -29552,6 +29561,24 @@
    "series": "KXFRPRES1R2NDVOTE",
    "title": "French presidential election first-round runner-up vote share"
   },
+  "KXFRPRES1R4TH": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T16:30:33+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXFRPRES1R4TH",
+   "title": "French presidential election: 4th place (1st round)"
+  },
+  "KXFRPRES1R5TH": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T16:30:33+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXFRPRES1R5TH",
+   "title": "French presidential election: 5th place (1st round)"
+  },
   "KXFRPRES1RDEPTMAJ": {
    "category": "Elections",
    "fee_multiplier": 1,
@@ -30126,7 +30153,7 @@
   },
   "KXHDDLGA": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -30136,7 +30163,7 @@
   },
   "KXHDDMSP": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -30146,7 +30173,7 @@
   },
   "KXHDDORD": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -30156,7 +30183,7 @@
   },
   "KXHDDPDX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -31107,6 +31134,15 @@
    "series": "KXISRAELEARLYELECTION",
    "title": "Israel snap election"
   },
+  "KXISRAELOPPNEXT": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T16:30:33+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXISRAELOPPNEXT",
+   "title": "Next Leader of the Opposition in Israel"
+  },
   "KXISRAELPMNEXT": {
    "category": "Elections",
    "fee_multiplier": 1,
@@ -31725,6 +31761,24 @@
    "series": "KXKYSTATEHOME",
    "title": "Kentucky home values"
   },
+  "KXLAAFFORDABLE": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T16:30:33+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXLAAFFORDABLE",
+   "title": "Will LA fast-track affordable apartments in single-family zones?"
+  },
+  "KXLABUILDPERMITS": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T16:30:33+00:00",
+   "frequency": "weekly",
+   "new_category": false,
+   "series": "KXLABUILDPERMITS",
+   "title": "Los Angeles housing permits"
+  },
   "KXLAGOVADVANCE": {
    "category": "Elections",
    "fee_multiplier": 1,
@@ -31733,6 +31787,15 @@
    "new_category": false,
    "series": "KXLAGOVADVANCE",
    "title": "Louisiana governor primary: who will advance?"
+  },
+  "KXLAHOMELESS": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T16:30:33+00:00",
+   "frequency": "weekly",
+   "new_category": false,
+   "series": "KXLAHOMELESS",
+   "title": "Los Angeles unsheltered homelessness"
   },
   "KXLALTGOVADVANCE": {
    "category": "Elections",
@@ -32521,7 +32584,7 @@
   },
   "KXLOWCEDDB": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32531,7 +32594,7 @@
   },
   "KXLOWCEGLL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32541,7 +32604,7 @@
   },
   "KXLOWCEHAM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32551,7 +32614,7 @@
   },
   "KXLOWCLSGG": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32561,7 +32624,7 @@
   },
   "KXLOWCLTFM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32571,7 +32634,7 @@
   },
   "KXLOWCMMMX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32581,7 +32644,7 @@
   },
   "KXLOWCRJTT": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32591,7 +32654,7 @@
   },
   "KXLOWCRKSI": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32601,7 +32664,7 @@
   },
   "KXLOWCSBGR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -32611,7 +32674,7 @@
   },
   "KXLOWCVHHH": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T00:00:32+00:00",
    "frequency": "daily",
@@ -36109,6 +36172,15 @@
    "series": "KXRAFMOV",
    "title": "RAF Win Method"
   },
+  "KXRAMAN60": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T16:30:33+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXRAMAN60",
+   "title": "Raman's 60-day housing approval deadline"
+  },
   "KXRCPDEMLEAD": {
    "category": "Elections",
    "fee_multiplier": 1,
@@ -37612,6 +37684,15 @@
    "series": "KXTRUMPINTERVIEWD",
    "title": "Will Trump give an interview?"
   },
+  "KXTRUMPLEPENENDORSE": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T16:30:33+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXTRUMPLEPENENDORSE",
+   "title": "Will Trump endorse Marine Le Pen for French president?"
+  },
   "KXTRUMPMASSPARDON": {
    "category": "Politics",
    "fee_multiplier": 1,
@@ -38148,6 +38229,15 @@
    "new_category": false,
    "series": "KXUSCHINAAISUMMIT",
    "title": "U.S.-China AI summit"
+  },
+  "KXUSCHINAOILDEAL": {
+   "category": "Politics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T16:30:33+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXUSCHINAOILDEAL",
+   "title": "U.S.-China oil refining deal"
   },
   "KXUSDCADUD": {
    "category": "Financials",
@@ -39273,7 +39363,7 @@
   },
   "KXWAVE41025": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -39283,7 +39373,7 @@
   },
   "KXWAVE41115": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -39293,7 +39383,7 @@
   },
   "KXWAVE41117": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -39303,7 +39393,7 @@
   },
   "KXWAVE42099": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -39313,7 +39403,7 @@
   },
   "KXWAVE44065": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -39323,7 +39413,7 @@
   },
   "KXWAVE44091": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -39333,7 +39423,7 @@
   },
   "KXWAVE44097": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -39343,7 +39433,7 @@
   },
   "KXWAVE46029": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T15:00:38+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -39473,7 +39563,7 @@
   },
   "KXWAVESTPETE": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T14:30:31+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:30:27+00:00",
    "frequency": "custom",
@@ -39483,7 +39573,7 @@
   },
   "KXWAVEWAIMEA": {
    "category": "Climate and Weather",
-   "checked": "2026-12-15T14:30:31+00:00",
+   "checked": "2026-12-15T16:30:33+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:30:27+00:00",
    "frequency": "custom",
