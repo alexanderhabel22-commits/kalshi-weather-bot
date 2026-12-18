@@ -25,96 +25,6 @@
  "found": [
   {
    "alert_worthy": false,
-   "category": "Sports",
-   "checked": "2026-11-12T01:00:32+00:00",
-   "example": "KXLIGAMXWSPREAD-26NOV11PACMTY-PAC3",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-11T19:30:28+00:00",
-   "frequency": "custom",
-   "markets_seen": "2026-11-12T01:00:32+00:00",
-   "median_spread": 0.94,
-   "n_open": 8,
-   "new_category": false,
-   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (94c), so makers haven't arrived yet.",
-   "series": "KXLIGAMXWSPREAD",
-   "status": "live",
-   "title": "Spread",
-   "volume": 205.52
-  },
-  {
-   "alert_worthy": false,
-   "category": "Sports",
-   "checked": "2026-11-12T01:00:32+00:00",
-   "example": "KXLIGAMXWTOTAL-26NOV11PACMTY-6",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-11T19:30:28+00:00",
-   "frequency": "custom",
-   "markets_seen": "2026-11-12T01:00:32+00:00",
-   "median_spread": 0.47,
-   "n_open": 12,
-   "new_category": false,
-   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (47c), so makers haven't arrived yet.",
-   "series": "KXLIGAMXWTOTAL",
-   "status": "live",
-   "title": "Point Total",
-   "volume": 6414.8
-  },
-  {
-   "alert_worthy": false,
-   "category": "Sports",
-   "checked": "2026-11-12T01:30:27+00:00",
-   "example": "KXUECWBTTS-26NOV12TORSPA-BTTS",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-11T19:30:28+00:00",
-   "frequency": "custom",
-   "markets_seen": "2026-11-12T01:30:27+00:00",
-   "median_spread": 0.06,
-   "n_open": 1,
-   "new_category": false,
-   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (6c), so makers haven't arrived yet.",
-   "series": "KXUECWBTTS",
-   "status": "live",
-   "title": "BTTS",
-   "volume": 0.0
-  },
-  {
-   "alert_worthy": false,
-   "category": "Sports",
-   "checked": "2026-11-12T01:30:27+00:00",
-   "example": "KXUSLSLWBTTS-26NOV11DCBKN-BTTS",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-11T19:30:28+00:00",
-   "frequency": "custom",
-   "markets_seen": "2026-11-12T01:30:27+00:00",
-   "median_spread": 0.1,
-   "n_open": 1,
-   "new_category": false,
-   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (10c), so makers haven't arrived yet.",
-   "series": "KXUSLSLWBTTS",
-   "status": "live",
-   "title": "BTTS",
-   "volume": 7809.52
-  },
-  {
-   "alert_worthy": false,
-   "category": "Sports",
-   "checked": "2026-11-12T02:00:28+00:00",
-   "example": "KXUSLSLWSPREAD-26NOV11DCBKN-DC4",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-11T19:30:28+00:00",
-   "frequency": "custom",
-   "markets_seen": "2026-11-12T02:00:28+00:00",
-   "median_spread": 0.01,
-   "n_open": 5,
-   "new_category": false,
-   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads already tight (1c): probably already efficient.",
-   "series": "KXUSLSLWSPREAD",
-   "status": "live",
-   "title": "Spread",
-   "volume": 12385.35
-  },
-  {
-   "alert_worthy": false,
    "category": "Financials",
    "checked": "2026-11-12T02:00:28+00:00",
    "example": "KXHOUHOME-31DEC27-LT127000",
@@ -7046,6 +6956,96 @@
    "series": "KXWILDCATCLOSE",
    "status": "live",
    "title": "Wildcat Mountain Closing",
+   "volume": 0.0
+  },
+  {
+   "alert_worthy": true,
+   "category": "Climate and Weather",
+   "checked": "2026-12-18T18:30:30+00:00",
+   "example": "KXSTEAMBOATCLOSE-27-29MAR27",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-17T22:00:39+00:00",
+   "frequency": "annual",
+   "markets_seen": "2026-12-18T18:30:30+00:00",
+   "median_spread": 0.1,
+   "n_open": 6,
+   "new_category": false,
+   "recommendation": "Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet.",
+   "series": "KXSTEAMBOATCLOSE",
+   "status": "live",
+   "title": "Steamboat Closing",
+   "volume": 0.0
+  },
+  {
+   "alert_worthy": true,
+   "category": "Climate and Weather",
+   "checked": "2026-12-18T18:30:30+00:00",
+   "example": "KXSTRATTONCLOSE-27-29MAR27",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-17T22:00:39+00:00",
+   "frequency": "annual",
+   "markets_seen": "2026-12-18T18:30:30+00:00",
+   "median_spread": 0.1,
+   "n_open": 6,
+   "new_category": false,
+   "recommendation": "Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet.",
+   "series": "KXSTRATTONCLOSE",
+   "status": "live",
+   "title": "Stratton Closing",
+   "volume": 0.0
+  },
+  {
+   "alert_worthy": true,
+   "category": "Climate and Weather",
+   "checked": "2026-12-18T18:30:30+00:00",
+   "example": "KXBIGBEARCLOSE-27-29MAR27",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-17T22:00:39+00:00",
+   "frequency": "annual",
+   "markets_seen": "2026-12-18T18:30:30+00:00",
+   "median_spread": 0.1,
+   "n_open": 6,
+   "new_category": false,
+   "recommendation": "Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet.",
+   "series": "KXBIGBEARCLOSE",
+   "status": "live",
+   "title": "Big Bear Mountain Resort Closing",
+   "volume": 0.0
+  },
+  {
+   "alert_worthy": true,
+   "category": "Climate and Weather",
+   "checked": "2026-12-18T18:30:30+00:00",
+   "example": "KXDEERVALLEYCLOSE-27-29MAR27",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-17T22:00:39+00:00",
+   "frequency": "annual",
+   "markets_seen": "2026-12-18T18:30:30+00:00",
+   "median_spread": 0.1,
+   "n_open": 6,
+   "new_category": false,
+   "recommendation": "Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet.",
+   "series": "KXDEERVALLEYCLOSE",
+   "status": "live",
+   "title": "Deer Valley Closing",
+   "volume": 0.0
+  },
+  {
+   "alert_worthy": true,
+   "category": "Climate and Weather",
+   "checked": "2026-12-18T18:30:30+00:00",
+   "example": "KXMAMMOTHCLOSE-27-31MAY27",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-17T22:00:39+00:00",
+   "frequency": "annual",
+   "markets_seen": "2026-12-18T18:30:30+00:00",
+   "median_spread": 0.1,
+   "n_open": 8,
+   "new_category": false,
+   "recommendation": "Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet.",
+   "series": "KXMAMMOTHCLOSE",
+   "status": "live",
+   "title": "Mammoth Mountain Closing",
    "volume": 0.0
   }
  ],
@@ -25219,7 +25219,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-18T18:00:42+00:00",
+ "last_check": "2026-12-18T18:30:30+00:00",
  "pending": {
   "KX00066M": {
    "category": "Financials",
@@ -27085,16 +27085,6 @@
    "series": "KXBIDENCENTER",
    "title": "Will the Biden center pick a site other than Rodney Square?"
   },
-  "KXBIGBEARCLOSE": {
-   "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-17T22:00:39+00:00",
-   "frequency": "annual",
-   "new_category": false,
-   "series": "KXBIGBEARCLOSE",
-   "title": "Big Bear Mountain Resort Closing"
-  },
   "KXBIGFOURFIRST": {
    "category": "Politics",
    "fee_multiplier": 1,
@@ -27904,7 +27894,7 @@
   },
   "KXCDDATL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27914,7 +27904,7 @@
   },
   "KXCDDBOS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27924,7 +27914,7 @@
   },
   "KXCDDBUR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27944,7 +27934,7 @@
   },
   "KXCDDDFW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27954,7 +27944,7 @@
   },
   "KXCDDIAH": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27984,7 +27974,7 @@
   },
   "KXCDDMSP": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27994,7 +27984,7 @@
   },
   "KXCDDORD": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -28004,7 +27994,7 @@
   },
   "KXCDDPDX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -28014,7 +28004,7 @@
   },
   "KXCDDPHL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -28024,7 +28014,7 @@
   },
   "KXCDDSAC": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -28988,16 +28978,6 @@
    "new_category": false,
    "series": "KXDEEPS",
    "title": "Deere GAAP diluted EPS"
-  },
-  "KXDEERVALLEYCLOSE": {
-   "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-17T22:00:39+00:00",
-   "frequency": "annual",
-   "new_category": false,
-   "series": "KXDEERVALLEYCLOSE",
-   "title": "Deer Valley Closing"
   },
   "KXDELIVERYPROTECT": {
    "category": "Politics",
@@ -30737,7 +30717,7 @@
   },
   "KXHDDPDX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -30747,7 +30727,7 @@
   },
   "KXHDDPHL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -33520,16 +33500,6 @@
    "new_category": false,
    "series": "KXMALACCAWEEKLY",
    "title": "Traffic through the Malacca Strait"
-  },
-  "KXMAMMOTHCLOSE": {
-   "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-17T22:00:39+00:00",
-   "frequency": "annual",
-   "new_category": false,
-   "series": "KXMAMMOTHCLOSE",
-   "title": "Mammoth Mountain Closing"
   },
   "KXMAPRIORAUTH": {
    "category": "Politics",
@@ -38163,26 +38133,6 @@
    "series": "KXSTATELEGMS",
    "title": "Mississippi Legislature race winner?"
   },
-  "KXSTEAMBOATCLOSE": {
-   "category": "Climate and Weather",
-   "checked": "2026-12-18T17:00:40+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-17T22:00:39+00:00",
-   "frequency": "annual",
-   "new_category": false,
-   "series": "KXSTEAMBOATCLOSE",
-   "title": "Steamboat Closing"
-  },
-  "KXSTRATTONCLOSE": {
-   "category": "Climate and Weather",
-   "checked": "2026-12-18T17:00:40+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-17T22:00:39+00:00",
-   "frequency": "annual",
-   "new_category": false,
-   "series": "KXSTRATTONCLOSE",
-   "title": "Stratton Closing"
-  },
   "KXSUGARBUSHCLOSE": {
    "category": "Climate and Weather",
    "checked": "2026-12-18T17:30:40+00:00",
@@ -40580,7 +40530,7 @@
   },
   "KXWAVE42099": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -40590,7 +40540,7 @@
   },
   "KXWAVE44065": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -40600,7 +40550,7 @@
   },
   "KXWAVE44091": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -40610,7 +40560,7 @@
   },
   "KXWAVE44097": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -40620,7 +40570,7 @@
   },
   "KXWAVE46029": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -40630,7 +40580,7 @@
   },
   "KXWAVE46237": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -40640,7 +40590,7 @@
   },
   "KXWAVE46254": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -40650,7 +40600,7 @@
   },
   "KXWAVE51201": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T17:30:40+00:00",
+   "checked": "2026-12-18T18:30:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
