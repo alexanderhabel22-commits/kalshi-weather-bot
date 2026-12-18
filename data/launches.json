@@ -12870,7 +12870,9 @@
   "KXFRPRES1R3RD",
   "KXFRPRES1R4TH",
   "KXFRPRES1R5TH",
+  "KXFRPRES1RDEPT1ST",
   "KXFRPRES1RDEPTMAJ",
+  "KXFRPRES1RDEPTS",
   "KXFRPRES1RREGIONS",
   "KXFRPRESADVANCE",
   "KXFRPRESBALLOT",
@@ -25207,7 +25209,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-18T16:00:50+00:00",
+ "last_check": "2026-12-18T16:30:35+00:00",
  "pending": {
   "KX00066M": {
    "category": "Financials",
@@ -27075,7 +27077,7 @@
   },
   "KXBIGBEARCLOSE": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T22:00:39+00:00",
    "frequency": "annual",
@@ -27892,7 +27894,7 @@
   },
   "KXCDDATL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27902,7 +27904,7 @@
   },
   "KXCDDBOS": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27912,7 +27914,7 @@
   },
   "KXCDDBUR": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27932,7 +27934,7 @@
   },
   "KXCDDDFW": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27942,7 +27944,7 @@
   },
   "KXCDDIAH": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27972,7 +27974,7 @@
   },
   "KXCDDMSP": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27982,7 +27984,7 @@
   },
   "KXCDDORD": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -27992,7 +27994,7 @@
   },
   "KXCDDPDX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -28002,7 +28004,7 @@
   },
   "KXCDDPHL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -28012,7 +28014,7 @@
   },
   "KXCDDSAC": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -28961,7 +28963,7 @@
   },
   "KXDEERVALLEYCLOSE": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T22:00:39+00:00",
    "frequency": "annual",
@@ -30049,6 +30051,15 @@
    "series": "KXFRPRES1R5TH",
    "title": "French presidential election: 5th place (1st round)"
   },
+  "KXFRPRES1RDEPT1ST": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-18T16:30:35+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXFRPRES1RDEPT1ST",
+   "title": "French presidential first round: department winners"
+  },
   "KXFRPRES1RDEPTMAJ": {
    "category": "Elections",
    "fee_multiplier": 1,
@@ -30057,6 +30068,15 @@
    "new_category": false,
    "series": "KXFRPRES1RDEPTMAJ",
    "title": "French presidential first round: mainland department majorities"
+  },
+  "KXFRPRES1RDEPTS": {
+   "category": "Elections",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-18T16:30:35+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXFRPRES1RDEPTS",
+   "title": "French presidential first round: departments won"
   },
   "KXFRPRES1RREGIONS": {
    "category": "Elections",
@@ -30671,7 +30691,7 @@
   },
   "KXHDDPDX": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -30681,7 +30701,7 @@
   },
   "KXHDDPHL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T20:30:27+00:00",
    "frequency": "custom",
@@ -30803,7 +30823,7 @@
   },
   "KXHIGHTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:00:39+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -33252,7 +33272,7 @@
   },
   "KXLOWTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:00:39+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -33448,7 +33468,7 @@
   },
   "KXMAMMOTHCLOSE": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T22:00:39+00:00",
    "frequency": "annual",
@@ -40469,7 +40489,7 @@
   },
   "KXWAVE42099": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -40479,7 +40499,7 @@
   },
   "KXWAVE44065": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -40489,7 +40509,7 @@
   },
   "KXWAVE44091": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -40499,7 +40519,7 @@
   },
   "KXWAVE44097": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -40509,7 +40529,7 @@
   },
   "KXWAVE46029": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -40519,7 +40539,7 @@
   },
   "KXWAVE46237": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -40529,7 +40549,7 @@
   },
   "KXWAVE46254": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -40539,7 +40559,7 @@
   },
   "KXWAVE51201": {
    "category": "Climate and Weather",
-   "checked": "2026-12-18T15:30:58+00:00",
+   "checked": "2026-12-18T16:30:35+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
