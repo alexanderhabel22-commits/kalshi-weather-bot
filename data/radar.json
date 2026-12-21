@@ -235,8 +235,16 @@
    "series": []
   }
  },
- "last_new": [],
- "last_run": "2026-12-20T22:53:20+00:00",
+ "last_new": [
+  "KXMXAUTOSALES",
+  "KXMXCONCONF",
+  "KXMXDEBTGDP",
+  "KXMXFDI",
+  "KXMXGFIYOY",
+  "KXMXINFORMALEMP",
+  "KXMXMORTGAGE"
+ ],
+ "last_run": "2026-12-21T02:06:21+00:00",
  "listings": {
   "KX10YRRATE15M": {
    "category": "Financials",
@@ -10519,6 +10527,30 @@
    "series": "KXMXAUTOEXP",
    "title": "Mexico auto exports in December"
   },
+  "KXMXAUTOSALES": {
+   "category": "Economics",
+   "events": 1,
+   "example": "KXMXAUTOSALES-27JAN06-T170000",
+   "example_event": "KXMXAUTOSALES-27JAN06",
+   "exchange_index": 0,
+   "first_markets": "2026-12-21T02:06:21+00:00",
+   "first_seen": "2026-12-21T02:06:21+00:00",
+   "n_markets": 7,
+   "series": "KXMXAUTOSALES",
+   "title": "Mexico new vehicle sales in December"
+  },
+  "KXMXCONCONF": {
+   "category": "Economics",
+   "events": 1,
+   "example": "KXMXCONCONF-27JAN07-T46.5",
+   "example_event": "KXMXCONCONF-27JAN07",
+   "exchange_index": 0,
+   "first_markets": "2026-12-21T02:06:21+00:00",
+   "first_seen": "2026-12-21T02:06:21+00:00",
+   "n_markets": 9,
+   "series": "KXMXCONCONF",
+   "title": "Mexico consumer confidence in December"
+  },
   "KXMXCPICOREYOY": {
    "category": "Economics",
    "events": 1,
@@ -10542,6 +10574,30 @@
    "n_markets": 7,
    "series": "KXMXCPIYOY",
    "title": "Mexico inflation rate YoY for November"
+  },
+  "KXMXDEBTGDP": {
+   "category": "Economics",
+   "events": 1,
+   "example": "KXMXDEBTGDP-27JAN29-T55.5",
+   "example_event": "KXMXDEBTGDP-27JAN29",
+   "exchange_index": 0,
+   "first_markets": "2026-12-21T02:06:21+00:00",
+   "first_seen": "2026-12-21T02:06:21+00:00",
+   "n_markets": 7,
+   "series": "KXMXDEBTGDP",
+   "title": "Mexico public debt-to-GDP ratio at the end of 2026"
+  },
+  "KXMXFDI": {
+   "category": "Economics",
+   "events": 1,
+   "example": "KXMXFDI-27FEB25-T-6",
+   "example_event": "KXMXFDI-27FEB25",
+   "exchange_index": 0,
+   "first_markets": "2026-12-21T02:06:21+00:00",
+   "first_seen": "2026-12-21T02:06:21+00:00",
+   "n_markets": 7,
+   "series": "KXMXFDI",
+   "title": "Mexico foreign direct investment in Q4 2026"
   },
   "KXMXGDPQOQ": {
    "category": "Economics",
@@ -10567,6 +10623,30 @@
    "series": "KXMXGDPYEAR",
    "title": "Mexico real GDP growth in 2026"
   },
+  "KXMXGFIYOY": {
+   "category": "Economics",
+   "events": 1,
+   "example": "KXMXGFIYOY-27JAN14-T9",
+   "example_event": "KXMXGFIYOY-27JAN14",
+   "exchange_index": 0,
+   "first_markets": "2026-12-21T02:06:21+00:00",
+   "first_seen": "2026-12-21T02:06:21+00:00",
+   "n_markets": 9,
+   "series": "KXMXGFIYOY",
+   "title": "Mexico gross fixed investment growth YoY in October"
+  },
+  "KXMXINFORMALEMP": {
+   "category": "Economics",
+   "events": 1,
+   "example": "KXMXINFORMALEMP-27JAN21-T56.5",
+   "example_event": "KXMXINFORMALEMP-27JAN21",
+   "exchange_index": 0,
+   "first_markets": "2026-12-21T02:06:21+00:00",
+   "first_seen": "2026-12-21T02:06:21+00:00",
+   "n_markets": 7,
+   "series": "KXMXINFORMALEMP",
+   "title": "Mexico informal employment rate in December"
+  },
   "KXMXIPMOM": {
    "category": "Economics",
    "events": 1,
@@ -10578,6 +10658,18 @@
    "n_markets": 7,
    "series": "KXMXIPMOM",
    "title": "Mexico industrial production MoM in November"
+  },
+  "KXMXMORTGAGE": {
+   "category": "Economics",
+   "events": 1,
+   "example": "KXMXMORTGAGE-26DEC31-T11.32",
+   "example_event": "KXMXMORTGAGE-26DEC31",
+   "exchange_index": 0,
+   "first_markets": "2026-12-21T02:06:21+00:00",
+   "first_seen": "2026-12-21T02:06:21+00:00",
+   "n_markets": 5,
+   "series": "KXMXMORTGAGE",
+   "title": "Mexico average mortgage rate for November"
   },
   "KXMXRETAILMOM": {
    "category": "Economics",
@@ -18275,10 +18367,16 @@
    "new": 0,
    "placed": 0,
    "t": "2026-12-20T22:53:20+00:00"
+  },
+  {
+   "events": 15969,
+   "new": 7,
+   "placed": 1,
+   "t": "2026-12-21T02:06:21+00:00"
   }
  ],
- "open_events": 16368,
- "open_series": 5245,
+ "open_events": 15969,
+ "open_series": 5288,
  "paper": [
   {
    "cents": 3.0,
@@ -21982,7 +22080,7 @@
    "title": "Will the maximum temperature be >62\u00b0 on Dec 16, 2026? 63\u00b0 or above"
   },
   {
-   "checked_at": "2026-12-20T22:53:20+00:00",
+   "checked_at": "2026-12-21T02:06:21+00:00",
    "close": "2026-12-21T08:29:00Z",
    "event": "KXHKCPIYOY-26DEC21",
    "placed_at": "2026-12-16T01:12:47+00:00",
@@ -22109,7 +22207,7 @@
    "title": "Will it snow in Philadelphia on Dec 17, 2026? Philadelphia"
   },
   {
-   "checked_at": "2026-12-20T22:53:20+00:00",
+   "checked_at": "2026-12-21T02:06:21+00:00",
    "close": "2026-12-28T00:14:00Z",
    "event": "KXHKHOMEPRICE-26DEC27",
    "placed_at": "2026-12-18T00:42:21+00:00",
@@ -22123,7 +22221,7 @@
    "title": "Will Hong Kong's private home resale price index for November 2026 be above 322.0? Above 322.0"
   },
   {
-   "checked_at": "2026-12-20T22:53:20+00:00",
+   "checked_at": "2026-12-21T02:06:21+00:00",
    "close": "2026-12-28T00:14:00Z",
    "event": "KXHKHOMEPRICE-26DEC27",
    "placed_at": "2026-12-18T00:42:21+00:00",
@@ -22137,7 +22235,7 @@
    "title": "Will Hong Kong's private home resale price index for November 2026 be above 321.0? Above 321.0"
   },
   {
-   "checked_at": "2026-12-20T22:53:20+00:00",
+   "checked_at": "2026-12-21T02:06:21+00:00",
    "close": "2026-12-28T00:14:00Z",
    "event": "KXHKHOMEPRICE-26DEC27",
    "placed_at": "2026-12-18T00:42:21+00:00",
@@ -22213,6 +22311,20 @@
    "taker": false,
    "ticker": "KXINXTHRESHOLD-18DEC26-BETWEEN",
    "title": "Where will the S&P 500 close on Dec 18? 7,150 to 7,250 (inclusive)"
+  },
+  {
+   "checked_at": "2026-12-21T02:06:21+00:00",
+   "close": "2026-12-31T14:59:00Z",
+   "event": "KXMXMORTGAGE-26DEC31",
+   "placed_at": "2026-12-21T02:06:21+00:00",
+   "price": 0.89,
+   "rule": "longshot_no",
+   "series": "KXMXMORTGAGE",
+   "side": "no",
+   "status": "resting",
+   "taker": false,
+   "ticker": "KXMXMORTGAGE-26DEC31-T11.32",
+   "title": "Will Mexico\u2019s average fixed mortgage interest rate for November 2026 be above 11.32%? Above 11.32%"
   }
  ],
  "pushed": {
@@ -25923,11 +26035,18 @@
   "KXMUSKTRUMPACCT",
   "KXMUSKWEALTH",
   "KXMXAUTOEXP",
+  "KXMXAUTOSALES",
+  "KXMXCONCONF",
   "KXMXCPICOREYOY",
   "KXMXCPIYOY",
+  "KXMXDEBTGDP",
+  "KXMXFDI",
   "KXMXGDPQOQ",
   "KXMXGDPYEAR",
+  "KXMXGFIYOY",
+  "KXMXINFORMALEMP",
   "KXMXIPMOM",
+  "KXMXMORTGAGE",
   "KXMXRETAILMOM",
   "KXMXTOURISTS",
   "KXMYSLBTTS",
@@ -29257,6 +29376,13 @@
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 10,
+    "quoted": 10,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
    }
   ],
   "KXAAPLREV": [
@@ -30118,6 +30244,13 @@
     "spread": 0.01,
     "t": "2026-12-20T22:53:20+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 6,
+    "quoted": 6,
+    "spread": 0.01,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
    }
   ],
   "KXALYCLOSE": [
@@ -30260,6 +30393,13 @@
     "spread": 0.01,
     "t": "2026-12-20T22:53:20+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 7,
+    "quoted": 7,
+    "spread": 0.01,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
    }
   ],
   "KXAMDDCREV": [
@@ -30275,6 +30415,13 @@
     "quoted": 10,
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 10,
+    "quoted": 10,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
     "vol": 0.0
    }
   ],
@@ -32459,6 +32606,13 @@
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 10,
+    "quoted": 10,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
    }
   ],
   "KXAZSTATEHOME": [
@@ -32623,6 +32777,13 @@
     "quoted": 9,
     "spread": 0.01,
     "t": "2026-12-20T22:53:20+00:00",
+    "vol": 1179.1
+   },
+   {
+    "n": 9,
+    "quoted": 9,
+    "spread": 0.01,
+    "t": "2026-12-21T02:06:21+00:00",
     "vol": 1179.1
    }
   ],
@@ -32825,6 +32986,13 @@
     "quoted": 6,
     "spread": 0.01,
     "t": "2026-12-20T22:53:20+00:00",
+    "vol": 768.0
+   },
+   {
+    "n": 6,
+    "quoted": 6,
+    "spread": 0.01,
+    "t": "2026-12-21T02:06:21+00:00",
     "vol": 768.0
    }
   ],
@@ -33907,6 +34075,13 @@
     "quoted": 6,
     "spread": 0.01,
     "t": "2026-12-20T22:53:20+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 6,
+    "quoted": 6,
+    "spread": 0.01,
+    "t": "2026-12-21T02:06:21+00:00",
     "vol": 0.0
    }
   ],
@@ -37234,6 +37409,13 @@
     "spread": 0.01,
     "t": "2026-12-20T22:53:20+00:00",
     "vol": 4162.5
+   },
+   {
+    "n": 6,
+    "quoted": 6,
+    "spread": 0.01,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 4162.5
    }
   ],
   "KXCOPPERHIGHM": [
@@ -38508,6 +38690,13 @@
     "quoted": 10,
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 10,
+    "quoted": 10,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
     "vol": 0.0
    }
   ],
@@ -44080,6 +44269,13 @@
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 10,
+    "quoted": 10,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
    }
   ],
   "KXGOOGLGUIDCAPEXA": [
@@ -44112,6 +44308,13 @@
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 10,
+    "quoted": 10,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
    }
   ],
   "KXGOOGLYTADSREV": [
@@ -44127,6 +44330,13 @@
     "quoted": 10,
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 10,
+    "quoted": 10,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
     "vol": 0.0
    }
   ],
@@ -45862,6 +46072,13 @@
     "spread": 0.02,
     "t": "2026-12-20T22:53:20+00:00",
     "vol": 9794.2
+   },
+   {
+    "n": 7,
+    "quoted": 7,
+    "spread": 0.02,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 9818.3
    }
   ],
   "KXHKHOUSINGSEC": [
@@ -46064,6 +46281,13 @@
     "spread": 0.09,
     "t": "2026-12-20T22:53:20+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 1,
+    "quoted": 1,
+    "spread": 0.09,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
    }
   ],
   "KXHKNEGMORT": [
@@ -46205,6 +46429,13 @@
     "quoted": 8,
     "spread": 0.06,
     "t": "2026-12-20T22:53:20+00:00",
+    "vol": 3050.0
+   },
+   {
+    "n": 8,
+    "quoted": 8,
+    "spread": 0.01,
+    "t": "2026-12-21T02:06:21+00:00",
     "vol": 3050.0
    }
   ],
@@ -50752,6 +50983,13 @@
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 10,
+    "quoted": 10,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
    }
   ],
   "KXLOCALIN": [
@@ -55174,6 +55412,13 @@
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 5,
+    "quoted": 5,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
    }
   ],
   "KXMEXREMITM": [
@@ -55238,6 +55483,13 @@
     "quoted": 7,
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 7,
+    "quoted": 7,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
     "vol": 0.0
    }
   ],
@@ -56385,6 +56637,13 @@
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 10,
+    "quoted": 10,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
    }
   ],
   "KXMSFTEARN": [
@@ -56828,6 +57087,13 @@
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 10,
+    "quoted": 10,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
    }
   ],
   "KXMXAUTOEXP": [
@@ -56893,6 +57159,31 @@
     "spread": 0.18,
     "t": "2026-12-20T22:53:20+00:00",
     "vol": 290.0
+   },
+   {
+    "n": 7,
+    "quoted": 7,
+    "spread": 0.2,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 290.0
+   }
+  ],
+  "KXMXAUTOSALES": [
+   {
+    "n": 7,
+    "quoted": 7,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
+   }
+  ],
+  "KXMXCONCONF": [
+   {
+    "n": 9,
+    "quoted": 9,
+    "spread": 0.2,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
    }
   ],
   "KXMXCPICOREYOY": [
@@ -56957,6 +57248,13 @@
     "quoted": 8,
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
+    "vol": 100.0
+   },
+   {
+    "n": 8,
+    "quoted": 8,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
     "vol": 100.0
    }
   ],
@@ -57088,6 +57386,24 @@
     "vol": 0.0
    }
   ],
+  "KXMXDEBTGDP": [
+   {
+    "n": 7,
+    "quoted": 7,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
+   }
+  ],
+  "KXMXFDI": [
+   {
+    "n": 7,
+    "quoted": 7,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
+   }
+  ],
   "KXMXGDPQOQ": [
    {
     "n": 7,
@@ -57150,6 +57466,13 @@
     "quoted": 7,
     "spread": 0.2,
     "t": "2026-12-20T22:53:20+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 7,
+    "quoted": 7,
+    "spread": 0.2,
+    "t": "2026-12-21T02:06:21+00:00",
     "vol": 0.0
    }
   ],
@@ -57216,6 +57539,31 @@
     "spread": 0.2,
     "t": "2026-12-20T22:53:20+00:00",
     "vol": 195.7
+   },
+   {
+    "n": 7,
+    "quoted": 7,
+    "spread": 0.2,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 195.7
+   }
+  ],
+  "KXMXGFIYOY": [
+   {
+    "n": 9,
+    "quoted": 9,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
+   }
+  ],
+  "KXMXINFORMALEMP": [
+   {
+    "n": 7,
+    "quoted": 7,
+    "spread": 0.2,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
    }
   ],
   "KXMXIPMOM": [
@@ -57280,6 +57628,22 @@
     "quoted": 7,
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 7,
+    "quoted": 7,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
+   }
+  ],
+  "KXMXMORTGAGE": [
+   {
+    "n": 5,
+    "quoted": 5,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
     "vol": 0.0
    }
   ],
@@ -57346,6 +57710,13 @@
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 9,
+    "quoted": 9,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
    }
   ],
   "KXMXTOURISTS": [
@@ -57410,6 +57781,13 @@
     "quoted": 7,
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
+    "vol": 607.0
+   },
+   {
+    "n": 7,
+    "quoted": 7,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
     "vol": 607.0
    }
   ],
@@ -59299,6 +59677,13 @@
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 10,
+    "quoted": 10,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
    }
   ],
   "KXNOLADATACENTER": [
@@ -60319,6 +60704,13 @@
     "quoted": 10,
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 10,
+    "quoted": 10,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
     "vol": 0.0
    }
   ],
@@ -64418,6 +64810,13 @@
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
     "vol": 0.0
+   },
+   {
+    "n": 10,
+    "quoted": 10,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
+    "vol": 0.0
    }
   ],
   "KXTSLAEARN": [
@@ -64456,6 +64855,13 @@
     "quoted": 10,
     "spread": 0.1,
     "t": "2026-12-20T22:53:20+00:00",
+    "vol": 0.0
+   },
+   {
+    "n": 10,
+    "quoted": 10,
+    "spread": 0.1,
+    "t": "2026-12-21T02:06:21+00:00",
     "vol": 0.0
    }
   ],
@@ -65406,6 +65812,13 @@
     "quoted": 4,
     "spread": 0.05,
     "t": "2026-12-20T22:53:20+00:00",
+    "vol": 129.8
+   },
+   {
+    "n": 4,
+    "quoted": 4,
+    "spread": 0.05,
+    "t": "2026-12-21T02:06:21+00:00",
     "vol": 129.8
    }
   ],
