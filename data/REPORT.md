@@ -1,6 +1,6 @@
 # Weather bot report
 
-Updated Sun Dec 20, 09:05 PM · bankroll $49.71 · risk level normal · EDGE alerts off
+Updated Mon Dec 21, 09:00 PM · bankroll $49.71 · risk level normal · EDGE alerts off
 
 ## Alerts sent to your phone
 
@@ -26,13 +26,13 @@ By type: LOCK 1-2 (-$3.67).
 
 | Day | Locks seen | Cheap enough to alert | Priced ≥98¢ when first seen |
 |---|---|---|---|
-| 2026-12-14 | 104 | 0 | 104 |
 | 2026-12-15 | 119 | 0 | 119 |
 | 2026-12-16 | 126 | 1 | 125 |
 | 2026-12-17 | 121 | 1 | 121 |
 | 2026-12-18 | 139 | 0 | 139 |
 | 2026-12-19 | 133 | 0 | 133 |
 | 2026-12-20 | 122 | 0 | 122 |
+| 2026-12-21 | 118 | 0 | 118 |
 
 Over these days, 0% of decided brackets were ever cheap enough to be worth buying. The rest were already priced in by other traders.
 
@@ -42,12 +42,12 @@ None logged. Add a line per trade you place: `ticker,side,contracts,price,note` 
 
 ## Silent near-lock test (late-day calls the model rates 95%+, not yet certain)
 
-**Record: 187-28**, -$16.20 if you had taken them (-3.7%). Pending: 2.
-Accuracy (Brier, lower is better): model 0.123 vs market 0.110 → **market ahead**.
+**Record: 189-28**, -$15.76 if you had taken them (-3.6%). Pending: 0.
+Accuracy (Brier, lower is better): model 0.121 vs market 0.110 → **market ahead**.
 
 | Model said | Calls | Market said (avg) | Actually won |
 |---|---|---|---|
-| 90-99% | 215 | 87% | 87% |
+| 90-99% | 217 | 87% | 87% |
 
 Verdict: keep near-lock alerts silent. Needs 50+ settled calls, a profit, and the model beating the market.
 
@@ -55,14 +55,14 @@ Verdict: keep near-lock alerts silent. Needs 50+ settled calls, a profit, and th
 
 | Lead time | City-days | Model bias | Model avg miss | 80% range held | NWS avg miss |
 |---|---|---|---|---|---|
-| More than 24h out | 6863 | +0.3°F | 2.1°F | 94% (target 80%) | 2.2°F |
-| 12–24h out | 3778 | +0.4°F | 1.5°F | 91% (target 80%) | 2.0°F |
-| 6–12h out | 1889 | +0.2°F | 0.8°F | 93% (target 80%) | 1.8°F |
-| Last 6h | 1252 | +0.1°F | 0.5°F | 92% (target 80%) | 1.6°F |
+| More than 24h out | 6932 | +0.3°F | 2.1°F | 93% (target 80%) | 2.2°F |
+| 12–24h out | 3816 | +0.4°F | 1.5°F | 91% (target 80%) | 2.0°F |
+| 6–12h out | 1908 | +0.2°F | 0.8°F | 93% (target 80%) | 1.8°F |
+| Last 6h | 1265 | +0.1°F | 0.5°F | 92% (target 80%) | 1.6°F |
 
 Bias is actual minus model median (positive = model too cold). If the 80% range holds far more than 80% of the time, the model is too unsure; far less, too sure.
 
-Biggest city biases (12h+ out): Austin low -3.5°F (n=264); Denver low -2.7°F (n=264); Dallas high +2.5°F (n=264); San Antonio low -2.3°F (n=220); Oklahoma City low -2.2°F (n=220).
+Biggest city biases (12h+ out): Austin low -3.5°F (n=264); Denver low -2.7°F (n=264); Dallas high +2.4°F (n=264); Oklahoma City low -2.4°F (n=226); San Antonio low -2.2°F (n=226).
 
 ## Rain census (silent test): monthly rain thresholds already passed
 
@@ -91,14 +91,13 @@ Provisional = NWS report plus hourly station rain since; official = NWS climate 
 
 Orders the bot would rest 1¢ inside the spread about 36 hours before close (no money). Filled = a real trade printed at our price or better.
 
-Placed 1748 · open 95 · graded 1653 · filled 1349 (81%)
+Placed 1794 · open 85 · graded 1709 · filled 1391 (81%)
 
-- All fills (1 contract each): 1349 contracts, 576 won, P&L $-23.29 on $599.29 (-3.9%)
-- Certain fills only (traded through our price): 1319 contracts, 546 won, P&L $-33.67 on $579.67 (-5.8%)
+- All fills (1 contract each): 1391 contracts, 592 won, P&L $-25.10 on $617.10 (-4.1%)
+- Certain fills only (traded through our price): 1360 contracts, 561 won, P&L $-35.99 on $596.99 (-6.0%)
 
 | Day | Fills | Won | P&L |
 |---|---|---|---|
-| 2026-12-10 | 30 | 14 | $-0.95 |
 | 2026-12-11 | 32 | 10 | $-0.08 |
 | 2026-12-12 | 38 | 13 | $+2.81 |
 | 2026-12-13 | 36 | 13 | $-3.10 |
@@ -108,19 +107,20 @@ Placed 1748 · open 95 · graded 1653 · filled 1349 (81%)
 | 2026-12-17 | 27 | 16 | $+1.98 |
 | 2026-12-18 | 35 | 15 | $-0.36 |
 | 2026-12-19 | 29 | 13 | $+0.40 |
+| 2026-12-20 | 42 | 16 | $-1.81 |
 
 ## Paper test: late-day weather orders
 
 No money. From midday on, the rule sells the brackets that still need the temperature to pass today's low/high so far (kind need, buys NO) and buys the bracket that holds it (kind holds). Filled = a real trade printed at our price or better. Backtest for lows, need: +3.7c per contract in Sep-Nov 2026. The lows, need orders also trade real money (strategy weather_late).
 
-Written 3034 · open 79 · graded 2955 · filled 2537
+Written 3124 · open 90 · graded 3034 · filled 2601
 
 | Group | Fills | Won | P&L | Per contract (± 1 se) |
 |---|---|---|---|---|
-| lows, need | 578 | 394 | $+1.96 on $392.04 | +0.3c ±1.0 |
-| lows, holds | 266 | 137 | $-1.68 on $138.68 | -0.6c ±2.3 |
-| highs, need | 1263 | 654 | $-15.53 on $669.54 | -1.2c ±0.5 |
-| highs, holds | 430 | 233 | $+10.75 on $222.26 | +2.5c ±1.9 |
+| lows, need | 582 | 396 | $+1.50 on $394.50 | +0.3c ±1.0 |
+| lows, holds | 268 | 138 | $-1.92 on $139.92 | -0.7c ±2.3 |
+| highs, need | 1309 | 679 | $-15.69 on $694.70 | -1.2c ±0.5 |
+| highs, holds | 442 | 238 | $+9.33 on $228.68 | +2.1c ±1.9 |
 
 ## Automatic trading
 
@@ -195,11 +195,14 @@ Trust = how much the grade follows the strategy's own record instead of the hurd
 
 ## New Kalshi markets (launch watcher)
 
-Watching 18233 series since 2026-11-05; 375 new series have opened markets, 1774 waiting for their first market.
+Watching 18275 series since 2026-11-05; 375 new series have opened markets, 1813 waiting for their first market.
 
 
 | Opened | Series | Category | Freq | Markets | Spread | Test |
 |---|---|---|---|---|---|---|
+| 2026-12-21T19:30 | Hurricane crossings in Mexico (KXHURCROSSMEX) | Climate and Weather | annual | 2 | 98c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (98c), so makers haven't arrived yet. |
+| 2026-12-21T18:00 | Mexico's strongest earthquake each month (KXQUAKEMEXMONTH) | Climate and Weather | monthly | 4 | 98c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (98c), so makers haven't arrived yet. |
+| 2026-12-21T18:00 | Earthquake in Mexico (KXEARTHQUAKEMEX) | Climate and Weather | annual | 1 | 98c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (98c), so makers haven't arrived yet. |
 | 2026-12-19T01:00 | Big Sky Closing (KXBIGSKYCLOSE) | Climate and Weather | annual | 6 | 7c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (7c), so makers haven't arrived yet. |
 | 2026-12-19T01:00 | Bald Mountain Closing (KXBALDYCLOSE) | Climate and Weather | annual | 6 | 8c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (8c), so makers haven't arrived yet. |
 | 2026-12-19T01:00 | Mt. Bachelor Closing (KXBACHELORCLOSE) | Climate and Weather | annual | 9 | 10c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet. |
@@ -212,14 +215,11 @@ Watching 18233 series since 2026-11-05; 375 new series have opened markets, 1774
 | 2026-12-19T00:00 | Jackson Hole Mountain Resort Closing (KXJACKSONCLOSE) | Climate and Weather | annual | 6 | 6c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (6c), so makers haven't arrived yet. |
 | 2026-12-19T00:00 | Copper Mountain Closing (KXCOPPERCLOSE) | Climate and Weather | annual | 6 | 10c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet. |
 | 2026-12-18T19:00 | Winter Park Closing (KXWINTERPARKCLOSE) | Climate and Weather | annual | 8 | 10c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet. |
-| 2026-12-18T19:00 | Sugarbush Closing (KXSUGARBUSHCLOSE) | Climate and Weather | annual | 6 | 10c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet. |
-| 2026-12-18T18:30 | Mammoth Mountain Closing (KXMAMMOTHCLOSE) | Climate and Weather | annual | 8 | 10c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet. |
-| 2026-12-18T18:30 | Deer Valley Closing (KXDEERVALLEYCLOSE) | Climate and Weather | annual | 6 | 10c | Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet. |
 
 ## Bot health
 
-Scans per day: 12-14: 289, 12-15: 288, 12-16: 289, 12-17: 293, 12-18: 293, 12-19: 294, 12-20: 257
+Scans per day: 12-15: 288, 12-16: 289, 12-17: 293, 12-18: 293, 12-19: 294, 12-20: 291, 12-21: 256
 
-- 2026-11-17: could not reach NWS observations
 - 2026-12-16: could not reach NWS observations
 - 2026-12-18: could not reach Kalshi
+- 2026-12-21: could not reach Kalshi
