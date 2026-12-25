@@ -29,66 +29,6 @@
    "first_seen": "2026-11-25T19:30:30+00:00",
    "frequency": "quarterly",
    "new_category": false,
-   "series": "KXAMGNEPS",
-   "status": "no markets",
-   "title": "Amgen GAAP diluted EPS"
-  },
-  {
-   "category": "Financials",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-25T19:30:30+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
-   "series": "KXAMGNREV",
-   "status": "no markets",
-   "title": "Amgen total revenue"
-  },
-  {
-   "category": "Financials",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-25T19:30:30+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
-   "series": "KXAMZNEPS",
-   "status": "no markets",
-   "title": "Amazon GAAP diluted EPS"
-  },
-  {
-   "category": "Financials",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-25T19:30:30+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
-   "series": "KXAMZNREV",
-   "status": "no markets",
-   "title": "Amazon total revenue"
-  },
-  {
-   "category": "Financials",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-25T19:30:30+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
-   "series": "KXANETEPS",
-   "status": "no markets",
-   "title": "Arista Networks GAAP diluted EPS"
-  },
-  {
-   "category": "Financials",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-25T19:30:30+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
-   "series": "KXANTEPS",
-   "status": "no markets",
-   "title": "Anthropic GAAP diluted EPS"
-  },
-  {
-   "category": "Financials",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-25T19:30:30+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
    "series": "KXANTREV",
    "status": "no markets",
    "title": "Anthropic total revenue"
@@ -4134,6 +4074,114 @@
    "status": "live",
    "title": "LA export price for No. 12 DSOCC",
    "volume": 0.01
+  },
+  {
+   "alert_worthy": false,
+   "category": "Science and Technology",
+   "checked": "2026-12-25T19:00:36+00:00",
+   "example": "KXPBQPDIR-28-NONE",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-05T00:00:42+00:00",
+   "frequency": "one_off",
+   "markets_seen": "2026-12-25T19:00:36+00:00",
+   "median_spread": 0.03,
+   "n_open": 3,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads already tight (3c): probably already efficient.",
+   "series": "KXPBQPDIR",
+   "status": "live",
+   "title": "P vs BQP resolution direction",
+   "volume": 4383.58
+  },
+  {
+   "alert_worthy": false,
+   "category": "Elections",
+   "checked": "2026-12-25T19:00:36+00:00",
+   "example": "KXMNSENRUN-27-27JUN02-MYOR",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-06T18:00:42+00:00",
+   "frequency": "one_off",
+   "markets_seen": "2026-12-25T19:00:36+00:00",
+   "median_spread": 0.07,
+   "n_open": 14,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (7c), so makers haven't arrived yet.",
+   "series": "KXMNSENRUN",
+   "status": "live",
+   "title": "Minnesota Senate special election: who will run?",
+   "volume": 1205.0
+  },
+  {
+   "alert_worthy": false,
+   "category": "Elections",
+   "checked": "2026-12-25T19:00:36+00:00",
+   "example": "KXNYSENRUN-28-28APR06-NLAL",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-06T18:00:42+00:00",
+   "frequency": "one_off",
+   "markets_seen": "2026-12-25T19:00:36+00:00",
+   "median_spread": 0.06,
+   "n_open": 16,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (6c), so makers haven't arrived yet.",
+   "series": "KXNYSENRUN",
+   "status": "live",
+   "title": "New York Senate 2028: who will run?",
+   "volume": 14203.94
+  },
+  {
+   "alert_worthy": false,
+   "category": "Sports",
+   "checked": "2026-12-25T19:00:36+00:00",
+   "example": "KXNCAAFMATCHUP-27NC-WAKEUTAH",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-06T20:00:28+00:00",
+   "frequency": "custom",
+   "markets_seen": "2026-12-25T19:00:36+00:00",
+   "median_spread": 0.01,
+   "n_open": 16,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads already tight (1c): probably already efficient.",
+   "series": "KXNCAAFMATCHUP",
+   "status": "live",
+   "title": "College Football Playoff Championship Game Matchup",
+   "volume": 161471.76
+  },
+  {
+   "alert_worthy": false,
+   "category": "Sports",
+   "checked": "2026-12-25T19:00:36+00:00",
+   "example": "KXNCAAFCFPOUTCOME-27-WAKEUTAH",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-06T20:30:26+00:00",
+   "frequency": "custom",
+   "markets_seen": "2026-12-25T19:00:36+00:00",
+   "median_spread": 0.01,
+   "n_open": 32,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads already tight (1c): probably already efficient.",
+   "series": "KXNCAAFCFPOUTCOME",
+   "status": "live",
+   "title": "College Football National Championship Outcome",
+   "volume": 455173.3
+  },
+  {
+   "alert_worthy": false,
+   "category": "Politics",
+   "checked": "2026-12-25T19:00:36+00:00",
+   "example": "KXTRUMPVISITBEDMINSTER-26DEC-JAN01",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-06T20:30:26+00:00",
+   "frequency": "monthly",
+   "markets_seen": "2026-12-25T19:00:36+00:00",
+   "median_spread": 0.02,
+   "n_open": 1,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads already tight (2c): probably already efficient.",
+   "series": "KXTRUMPVISITBEDMINSTER",
+   "status": "live",
+   "title": "Will Trump visit Trump Bedminster this month?",
+   "volume": 1334.14
   }
  ],
  "known": [
@@ -22494,7 +22542,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-25T18:30:38+00:00",
+ "last_check": "2026-12-25T19:00:36+00:00",
  "pending": {
   "KX00066M": {
    "category": "Financials",
@@ -24674,7 +24722,7 @@
   },
   "KXCDDCUB": {
    "category": "Climate and Weather",
-   "checked": "2026-12-25T18:30:38+00:00",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-25T05:00:37+00:00",
    "frequency": "monthly",
@@ -25971,6 +26019,7 @@
   },
   "KXF1CHIP": {
    "category": "Sports",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-06T21:00:40+00:00",
    "frequency": "custom",
@@ -26543,7 +26592,7 @@
   },
   "KXHDDCUB": {
    "category": "Climate and Weather",
-   "checked": "2026-12-25T18:30:38+00:00",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-25T05:00:37+00:00",
    "frequency": "monthly",
@@ -26617,7 +26666,7 @@
   },
   "KXHIGHTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-25T18:30:38+00:00",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -28562,7 +28611,7 @@
   },
   "KXLOWTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-25T18:30:38+00:00",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -28960,15 +29009,6 @@
    "new_category": false,
    "series": "KXMNERA",
    "title": "Minnesota Equal Rights Amendment"
-  },
-  "KXMNSENRUN": {
-   "category": "Elections",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-06T18:00:42+00:00",
-   "frequency": "one_off",
-   "new_category": false,
-   "series": "KXMNSENRUN",
-   "title": "Minnesota Senate special election: who will run?"
   },
   "KXMNSTATEHOME": {
    "category": "Financials",
@@ -29722,15 +29762,6 @@
    "series": "KXNCAAFCFPODDEVEN",
    "title": "CFP National Championship Winner to Have Odd/Even Seed"
   },
-  "KXNCAAFCFPOUTCOME": {
-   "category": "Sports",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-06T20:30:26+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXNCAAFCFPOUTCOME",
-   "title": "College Football National Championship Outcome"
-  },
   "KXNCAAFCOACHDATE": {
    "category": "Sports",
    "fee_multiplier": 1,
@@ -29776,15 +29807,6 @@
    "new_category": false,
    "series": "KXNCAAFGO",
    "title": "College football games taking place"
-  },
-  "KXNCAAFMATCHUP": {
-   "category": "Sports",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-06T20:00:28+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXNCAAFMATCHUP",
-   "title": "College Football Playoff Championship Game Matchup"
   },
   "KXNCAAFOCCUR": {
    "category": "Sports",
@@ -30520,15 +30542,6 @@
    "series": "KXNYCHILDCARETAX",
    "title": "Will New York enact Hochul's child care tax hikes?"
   },
-  "KXNYSENRUN": {
-   "category": "Elections",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-06T18:00:42+00:00",
-   "frequency": "one_off",
-   "new_category": false,
-   "series": "KXNYSENRUN",
-   "title": "New York Senate 2028: who will run?"
-  },
   "KXNYSTATEHOME": {
    "category": "Financials",
    "fee_multiplier": 1,
@@ -30849,15 +30862,6 @@
    "new_category": false,
    "series": "KXPATELBLANCHEFIRST",
    "title": "Who will leave first: Patel or Blanche?"
-  },
-  "KXPBQPDIR": {
-   "category": "Science and Technology",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-05T00:00:42+00:00",
-   "frequency": "one_off",
-   "new_category": false,
-   "series": "KXPBQPDIR",
-   "title": "P vs BQP resolution direction"
   },
   "KXPCEHEADYOY": {
    "category": "Economics",
@@ -31288,7 +31292,7 @@
   },
   "KXRAINCLTM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-25T18:30:38+00:00",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-22T21:00:38+00:00",
    "frequency": "monthly",
@@ -31298,7 +31302,7 @@
   },
   "KXRAINMCIM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-25T18:30:38+00:00",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-23T22:30:33+00:00",
    "frequency": "monthly",
@@ -31308,7 +31312,7 @@
   },
   "KXRAINSLCM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-25T18:30:38+00:00",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-23T22:30:33+00:00",
    "frequency": "monthly",
@@ -32601,15 +32605,6 @@
    "series": "KXTRUMPOFFICIALFIRST",
    "title": "Which prominent Trump official will leave first?"
   },
-  "KXTRUMPVISITBEDMINSTER": {
-   "category": "Politics",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-06T20:30:26+00:00",
-   "frequency": "monthly",
-   "new_category": false,
-   "series": "KXTRUMPVISITBEDMINSTER",
-   "title": "Will Trump visit Trump Bedminster this month?"
-  },
   "KXTRUNEMP": {
    "category": "Economics",
    "fee_multiplier": 1,
@@ -33325,7 +33320,7 @@
   },
   "KXWAVE41025": {
    "category": "Climate and Weather",
-   "checked": "2026-12-25T18:30:38+00:00",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33335,7 +33330,7 @@
   },
   "KXWAVE41115": {
    "category": "Climate and Weather",
-   "checked": "2026-12-25T18:30:38+00:00",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33345,7 +33340,7 @@
   },
   "KXWAVE41117": {
    "category": "Climate and Weather",
-   "checked": "2026-12-25T18:30:38+00:00",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33355,7 +33350,7 @@
   },
   "KXWAVE42099": {
    "category": "Climate and Weather",
-   "checked": "2026-12-25T18:30:38+00:00",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33365,7 +33360,7 @@
   },
   "KXWAVE44065": {
    "category": "Climate and Weather",
-   "checked": "2026-12-25T18:30:38+00:00",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33375,7 +33370,7 @@
   },
   "KXWAVE44091": {
    "category": "Climate and Weather",
-   "checked": "2026-12-25T18:30:38+00:00",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33385,7 +33380,7 @@
   },
   "KXWAVE44097": {
    "category": "Climate and Weather",
-   "checked": "2026-12-25T18:30:38+00:00",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33395,7 +33390,7 @@
   },
   "KXWAVE46029": {
    "category": "Climate and Weather",
-   "checked": "2026-12-25T18:30:38+00:00",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33405,7 +33400,7 @@
   },
   "KXWAVE46237": {
    "category": "Climate and Weather",
-   "checked": "2026-12-25T18:30:38+00:00",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33415,7 +33410,7 @@
   },
   "KXWAVE46254": {
    "category": "Climate and Weather",
-   "checked": "2026-12-25T18:30:38+00:00",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33425,7 +33420,7 @@
   },
   "KXWAVE51201": {
    "category": "Climate and Weather",
-   "checked": "2026-12-25T18:30:38+00:00",
+   "checked": "2026-12-25T19:00:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
