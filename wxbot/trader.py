@@ -980,6 +980,12 @@ def _stops(mode: str, rows, state, t, now, midnight, today, client, cfg, http, d
     halts = state.setdefault("halted", {})
     if cfg.raw.get("trading", {}).get("reset_halt"):
         halts.pop(mode, None)
+    if mode == "paper" and t.get("real_off"):
+        # Real money off (Nov 28): paper runs only to collect data, so no loss stop blocks
+        # it. Bug fix Dec 26: after the account was emptied the stop was sized off a $0.93
+        # balance (25% = -$0.23) and halted all paper orders from Dec 1 to Dec 26.
+        halts.pop(mode, None)
+        return False
     total = realized(rows, mode=mode) + archived_realized(mode)   # all-time, incl. archived orders
     day = realized(rows, since=midnight, mode=mode)
     if total <= float(t["total_loss_stop"]) and mode not in halts:

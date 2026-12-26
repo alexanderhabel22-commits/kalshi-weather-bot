@@ -168,6 +168,18 @@ def test_total_stop_halts_and_cancels():
     assert not out["placed"]
 
 
+def test_paper_never_halts_with_real_money_off():
+    trader.save([{"id": "x", "mode": "paper", "strategy": "mentions", "ticker": "T1", "event": "E",
+                  "side": "no", "price": "0.85", "count": 3, "filled": 3, "status": "settled",
+                  "pnl": "-11.00", "settled_at": NOW.isoformat(), "close": CLOSE}])
+    trader.write_json(trader.STATE, {"halted": {"paper": {"at": NOW.isoformat(), "pnl": -2.45}}})
+    c = cfg(bankroll=40)
+    c.raw["trading"]["real_money"] = False
+    out = trader.run(c, now=NOW, http=Http([mkt("z", 0.12, 0.16)]))
+    assert not any("STOP" in s for s in out["stops"])
+    assert "paper" not in trader.read_json(trader.STATE)["halted"]
+
+
 def test_daily_stop_pauses_new_orders():
     trader.save([{"id": "x", "mode": "paper", "strategy": "mentions", "ticker": "T1", "event": "E",
                   "side": "no", "price": "0.85", "count": 2, "filled": 2, "status": "settled",
