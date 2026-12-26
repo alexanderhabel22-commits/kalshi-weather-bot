@@ -24,26 +24,6 @@
  ],
  "found": [
   {
-   "category": "Sports",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-30T20:30:34+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXNLL",
-   "status": "no markets",
-   "title": "National Lacrosse League Champion"
-  },
-  {
-   "category": "Sports",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-30T20:30:34+00:00",
-   "frequency": "one_off",
-   "new_category": false,
-   "series": "KXNLLL",
-   "status": "no markets",
-   "title": "BLLLL"
-  },
-  {
    "category": "Elections",
    "fee_multiplier": 1,
    "first_seen": "2026-11-30T21:00:31+00:00",
@@ -6230,6 +6210,42 @@
    "status": "live",
    "title": "Will the Eddie Aikau Invitational run?",
    "volume": 554.02
+  },
+  {
+   "alert_worthy": false,
+   "category": "Sports",
+   "checked": "2026-12-26T18:30:36+00:00",
+   "example": "KXOLYMPICSDATE-28OC-28JUL17",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-11T18:00:31+00:00",
+   "frequency": "custom",
+   "markets_seen": "2026-12-26T18:30:36+00:00",
+   "median_spread": 0.07,
+   "n_open": 3,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (7c), so makers haven't arrived yet.",
+   "series": "KXOLYMPICSDATE",
+   "status": "live",
+   "title": "Olympics Event to Start Before Date",
+   "volume": 0.0
+  },
+  {
+   "alert_worthy": false,
+   "category": "Entertainment",
+   "checked": "2026-12-26T18:30:36+00:00",
+   "example": "KXOSCARNOMSCOUNT-21JAN27PRO-GT9",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-11T20:30:27+00:00",
+   "frequency": "annual",
+   "markets_seen": "2026-12-26T18:30:36+00:00",
+   "median_spread": 0.08,
+   "n_open": 40,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (8c), so makers haven't arrived yet.",
+   "series": "KXOSCARNOMSCOUNT",
+   "status": "live",
+   "title": "Oscar nominations by film",
+   "volume": 70698.5
   }
  ],
  "known": [
@@ -17553,7 +17569,9 @@
   "KXNGCPIYOY",
   "KXNGDP",
   "KXNGDPQ",
+  "KXNGGDPYOY",
   "KXNGOTAX",
+  "KXNGPMI",
   "KXNGPRES1R2ND",
   "KXNGTURNOUT",
   "KXNGUARDAIR",
@@ -24591,7 +24609,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-26T18:00:37+00:00",
+ "last_check": "2026-12-26T18:30:36+00:00",
  "pending": {
   "KX00066M": {
    "category": "Financials",
@@ -27933,7 +27951,7 @@
   },
   "KXHIGHTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T18:00:37+00:00",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -29553,7 +29571,7 @@
   },
   "KXLOWTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T18:00:37+00:00",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -30872,6 +30890,24 @@
    "series": "KXNGCPIYOY",
    "title": "Nigeria inflation rate YoY"
   },
+  "KXNGGDPYOY": {
+   "category": "Economics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-26T18:30:36+00:00",
+   "frequency": "quarterly",
+   "new_category": false,
+   "series": "KXNGGDPYOY",
+   "title": "Nigeria real GDP growth YoY"
+  },
+  "KXNGPMI": {
+   "category": "Economics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-26T18:30:36+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXNGPMI",
+   "title": "Nigeria private sector PMI"
+  },
   "KXNHDELSEATED": {
    "category": "Elections",
    "checked": "2026-11-15T12:30:28+00:00",
@@ -31134,6 +31170,7 @@
   },
   "KXOKLO10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -31159,15 +31196,6 @@
    "series": "KXOLINIADELIVERY",
    "title": "Olinia electric vehicle delivery"
   },
-  "KXOLYMPICSDATE": {
-   "category": "Sports",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-11T18:00:31+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXOLYMPICSDATE",
-   "title": "Olympics Event to Start Before Date"
-  },
   "KXORCL": {
    "category": "Financials",
    "checked": "2026-11-21T03:30:37+00:00",
@@ -31180,6 +31208,7 @@
   },
   "KXORCL10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -31213,15 +31242,6 @@
    "new_category": false,
    "series": "KXORHEALTHBALLOT",
    "title": "Oregon universal health care ballot measure"
-  },
-  "KXOSCARNOMSCOUNT": {
-   "category": "Entertainment",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-11T20:30:27+00:00",
-   "frequency": "annual",
-   "new_category": false,
-   "series": "KXOSCARNOMSCOUNT",
-   "title": "Oscar nominations by film"
   },
   "KXOSCARS": {
    "category": "Entertainment",
@@ -31284,6 +31304,7 @@
   },
   "KXPANW10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -31534,6 +31555,7 @@
   },
   "KXPLTR10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -31715,6 +31737,7 @@
   },
   "KXRDDT10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -31772,6 +31795,7 @@
   },
   "KXRGTI10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -31810,6 +31834,7 @@
   },
   "KXRIOT10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -31828,6 +31853,7 @@
   },
   "KXRKLB10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -32048,6 +32074,7 @@
   },
   "KXSMCI10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -32785,6 +32812,7 @@
   },
   "KXTSLA10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -33313,7 +33341,7 @@
   },
   "KXWAVE41025": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T18:00:37+00:00",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33323,7 +33351,7 @@
   },
   "KXWAVE41115": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T18:00:37+00:00",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33333,7 +33361,7 @@
   },
   "KXWAVE41117": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T18:00:37+00:00",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33343,7 +33371,7 @@
   },
   "KXWAVE42099": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T18:00:37+00:00",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33353,7 +33381,7 @@
   },
   "KXWAVE44065": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T18:00:37+00:00",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33363,7 +33391,7 @@
   },
   "KXWAVE44091": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T18:00:37+00:00",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33373,7 +33401,7 @@
   },
   "KXWAVE44097": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T18:00:37+00:00",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33383,7 +33411,7 @@
   },
   "KXWAVE46029": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T18:00:37+00:00",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33393,7 +33421,7 @@
   },
   "KXWAVE46237": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T18:00:37+00:00",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33403,7 +33431,7 @@
   },
   "KXWAVE46254": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T18:00:37+00:00",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33413,7 +33441,7 @@
   },
   "KXWAVE51201": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T18:00:37+00:00",
+   "checked": "2026-12-26T18:30:36+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
