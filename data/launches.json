@@ -29,56 +29,6 @@
    "first_seen": "2026-11-25T19:30:30+00:00",
    "frequency": "quarterly",
    "new_category": false,
-   "series": "KXRTXREV",
-   "status": "no markets",
-   "title": "RTX total revenue"
-  },
-  {
-   "category": "Financials",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-25T19:30:30+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
-   "series": "KXSBUXEPS",
-   "status": "no markets",
-   "title": "Starbucks GAAP diluted EPS"
-  },
-  {
-   "category": "Financials",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-25T19:30:30+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
-   "series": "KXSBUXREV",
-   "status": "no markets",
-   "title": "Starbucks total revenue"
-  },
-  {
-   "category": "Financials",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-25T19:30:30+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
-   "series": "KXSCHWEPS",
-   "status": "no markets",
-   "title": "Charles Schwab GAAP diluted EPS"
-  },
-  {
-   "category": "Financials",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-25T19:30:30+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
-   "series": "KXSCHWREV",
-   "status": "no markets",
-   "title": "Charles Schwab total revenue"
-  },
-  {
-   "category": "Financials",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-25T19:30:30+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
    "series": "KXSNDKEPS",
    "status": "no markets",
    "title": "Sandisk GAAP diluted EPS"
@@ -5030,6 +4980,96 @@
    "status": "live",
    "title": "Oklahoma local election winner?",
    "volume": 7312.74
+  },
+  {
+   "alert_worthy": false,
+   "category": "Elections",
+   "checked": "2026-12-26T06:30:44+00:00",
+   "example": "KXLOCALPA-27PHILADELPHIAMAYOR-R",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "one_off",
+   "markets_seen": "2026-12-26T06:30:44+00:00",
+   "median_spread": 0.04,
+   "n_open": 2,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads already tight (4c): probably already efficient.",
+   "series": "KXLOCALPA",
+   "status": "live",
+   "title": "Pennsylvania local election winner?",
+   "volume": 5.36
+  },
+  {
+   "alert_worthy": false,
+   "category": "Commodities",
+   "checked": "2026-12-26T06:30:44+00:00",
+   "example": "KXNATGASHIGHM-31DEC26-T4P5",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "markets_seen": "2026-12-26T06:30:44+00:00",
+   "median_spread": 0.05,
+   "n_open": 8,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (5c), so makers haven't arrived yet.",
+   "series": "KXNATGASHIGHM",
+   "status": "live",
+   "title": "Natural gas monthly high",
+   "volume": 1213.25
+  },
+  {
+   "alert_worthy": false,
+   "category": "Commodities",
+   "checked": "2026-12-26T06:30:44+00:00",
+   "example": "KXNATGASLOWM-31DEC26-T3P4",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "markets_seen": "2026-12-26T06:30:44+00:00",
+   "median_spread": 0.09,
+   "n_open": 8,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (9c), so makers haven't arrived yet.",
+   "series": "KXNATGASLOWM",
+   "status": "live",
+   "title": "Natural gas monthly low",
+   "volume": 317.62
+  },
+  {
+   "alert_worthy": false,
+   "category": "Sports",
+   "checked": "2026-12-26T06:30:44+00:00",
+   "example": "KXNBATOPDRAFT-27T10-TYES",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "custom",
+   "markets_seen": "2026-12-26T06:30:44+00:00",
+   "median_spread": 0.09,
+   "n_open": 100,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (9c), so makers haven't arrived yet.",
+   "series": "KXNBATOPDRAFT",
+   "status": "live",
+   "title": "NBA Top Draft Pick",
+   "volume": 1412.11
+  },
+  {
+   "alert_worthy": false,
+   "category": "Commodities",
+   "checked": "2026-12-26T06:30:44+00:00",
+   "example": "KXPALLADIUMHIGHM-31DEC26-T975",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-09T17:30:29+00:00",
+   "frequency": "monthly",
+   "markets_seen": "2026-12-26T06:30:44+00:00",
+   "median_spread": 0.07,
+   "n_open": 8,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (7c), so makers haven't arrived yet.",
+   "series": "KXPALLADIUMHIGHM",
+   "status": "live",
+   "title": "Palladium monthly high",
+   "volume": 989.0
   }
  ],
  "known": [
@@ -23390,7 +23430,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-26T06:00:33+00:00",
+ "last_check": "2026-12-26T06:30:44+00:00",
  "pending": {
   "KX00066M": {
    "category": "Financials",
@@ -25361,7 +25401,7 @@
   },
   "KXCDDCUB": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T06:00:33+00:00",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-25T05:00:37+00:00",
    "frequency": "monthly",
@@ -27056,7 +27096,7 @@
   },
   "KXHDDCUB": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T06:00:33+00:00",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-25T05:00:37+00:00",
    "frequency": "monthly",
@@ -27130,7 +27170,7 @@
   },
   "KXHIGHTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T06:00:33+00:00",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -28776,6 +28816,7 @@
   },
   "KXLOCALOR": {
    "category": "Elections",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T17:30:29+00:00",
    "frequency": "one_off",
@@ -28783,17 +28824,9 @@
    "series": "KXLOCALOR",
    "title": "Oregon local election winner?"
   },
-  "KXLOCALPA": {
-   "category": "Elections",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-09T17:30:29+00:00",
-   "frequency": "one_off",
-   "new_category": false,
-   "series": "KXLOCALPA",
-   "title": "Pennsylvania local election winner?"
-  },
   "KXLOCALRI": {
    "category": "Elections",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T17:30:29+00:00",
    "frequency": "one_off",
@@ -28803,6 +28836,7 @@
   },
   "KXLOCALSC": {
    "category": "Elections",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T17:30:29+00:00",
    "frequency": "one_off",
@@ -28866,6 +28900,7 @@
   },
   "KXLOCALWA": {
    "category": "Elections",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T17:30:29+00:00",
    "frequency": "one_off",
@@ -28938,7 +28973,7 @@
   },
   "KXLOWTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T06:00:33+00:00",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -29749,15 +29784,6 @@
    "series": "KXNASHCOUNCILSIZE",
    "title": "How many Metro Council seats will be on Nashville's ballot?"
   },
-  "KXNATGASHIGHM": {
-   "category": "Commodities",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-09T17:30:29+00:00",
-   "frequency": "monthly",
-   "new_category": false,
-   "series": "KXNATGASHIGHM",
-   "title": "Natural gas monthly high"
-  },
   "KXNATGASHIGHY": {
    "category": "Commodities",
    "fee_multiplier": 1,
@@ -29766,15 +29792,6 @@
    "new_category": false,
    "series": "KXNATGASHIGHY",
    "title": "Natural gas annual high"
-  },
-  "KXNATGASLOWM": {
-   "category": "Commodities",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-09T17:30:29+00:00",
-   "frequency": "monthly",
-   "new_category": false,
-   "series": "KXNATGASLOWM",
-   "title": "Natural gas monthly low"
   },
   "KXNATGASLOWY": {
    "category": "Commodities",
@@ -29845,6 +29862,7 @@
   },
   "KXNBADRAFTPICKKK": {
    "category": "Sports",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T17:30:29+00:00",
    "frequency": "one_off",
@@ -30008,15 +30026,6 @@
    "new_category": false,
    "series": "KXNBATEAMNAME",
    "title": "NBA Team Name"
-  },
-  "KXNBATOPDRAFT": {
-   "category": "Sports",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-09T17:30:29+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXNBATOPDRAFT",
-   "title": "NBA Top Draft Pick"
   },
   "KXNBLMVP": {
    "category": "Sports",
@@ -30932,15 +30941,6 @@
    "new_category": false,
    "series": "KXOYOGOV",
    "title": "Oyo State gubernatorial election winner"
-  },
-  "KXPALLADIUMHIGHM": {
-   "category": "Commodities",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-09T17:30:29+00:00",
-   "frequency": "monthly",
-   "new_category": false,
-   "series": "KXPALLADIUMHIGHM",
-   "title": "Palladium monthly high"
   },
   "KXPALLADIUMHIGHY": {
    "category": "Commodities",
@@ -33304,7 +33304,7 @@
   },
   "KXWAVE41025": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T06:00:33+00:00",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33314,7 +33314,7 @@
   },
   "KXWAVE41115": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T06:00:33+00:00",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33324,7 +33324,7 @@
   },
   "KXWAVE41117": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T06:00:33+00:00",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33334,7 +33334,7 @@
   },
   "KXWAVE42099": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T06:00:33+00:00",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33344,7 +33344,7 @@
   },
   "KXWAVE44065": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T06:00:33+00:00",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33354,7 +33354,7 @@
   },
   "KXWAVE44091": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T06:00:33+00:00",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33364,7 +33364,7 @@
   },
   "KXWAVE44097": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T06:00:33+00:00",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33374,7 +33374,7 @@
   },
   "KXWAVE46029": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T06:00:33+00:00",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33384,7 +33384,7 @@
   },
   "KXWAVE46237": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T06:00:33+00:00",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33394,7 +33394,7 @@
   },
   "KXWAVE46254": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T06:00:33+00:00",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33404,7 +33404,7 @@
   },
   "KXWAVE51201": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T06:00:33+00:00",
+   "checked": "2026-12-26T06:30:44+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
