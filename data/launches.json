@@ -24,36 +24,6 @@
  ],
  "found": [
   {
-   "category": "Politics",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-30T18:30:29+00:00",
-   "frequency": "monthly",
-   "new_category": false,
-   "series": "KXTRUMPDCGOLFDAYS",
-   "status": "no markets",
-   "title": "How many days will Trump be at his D.C. golf club?"
-  },
-  {
-   "category": "Economics",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-30T19:00:49+00:00",
-   "frequency": "one_off",
-   "new_category": false,
-   "series": "KXTERAFABCOMPLETE",
-   "status": "no markets",
-   "title": "SpaceX Terafab Construction Completion"
-  },
-  {
-   "category": "Sports",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-30T19:30:31+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXEPLSTANDINGS",
-   "status": "no markets",
-   "title": "EPL Standings"
-  },
-  {
    "category": "Sports",
    "fee_multiplier": 1,
    "first_seen": "2026-11-30T20:30:34+00:00",
@@ -6206,6 +6176,60 @@
    "status": "live",
    "title": "Republican-backed candidate on Wisconsin's Supreme Court ballot",
    "volume": 766.53
+  },
+  {
+   "alert_worthy": true,
+   "category": "Climate and Weather",
+   "checked": "2026-12-26T18:00:37+00:00",
+   "example": "KXCDDCUB-01AUG27-31AUG27-G775",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-25T05:00:37+00:00",
+   "frequency": "monthly",
+   "markets_seen": "2026-12-26T18:00:37+00:00",
+   "median_spread": 0.1,
+   "n_open": 39,
+   "new_category": false,
+   "recommendation": "Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet.",
+   "series": "KXCDDCUB",
+   "status": "live",
+   "title": "Columbia, SC cooling degree days",
+   "volume": 0.0
+  },
+  {
+   "alert_worthy": true,
+   "category": "Climate and Weather",
+   "checked": "2026-12-26T18:00:37+00:00",
+   "example": "KXHDDCUB-01FEB27-28FEB27-G700",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-25T05:00:37+00:00",
+   "frequency": "monthly",
+   "markets_seen": "2026-12-26T18:00:37+00:00",
+   "median_spread": 0.1,
+   "n_open": 26,
+   "new_category": false,
+   "recommendation": "Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (10c), so makers haven't arrived yet.",
+   "series": "KXHDDCUB",
+   "status": "live",
+   "title": "Columbia, SC heating degree days",
+   "volume": 0.0
+  },
+  {
+   "alert_worthy": false,
+   "category": "Sports",
+   "checked": "2026-12-26T18:00:37+00:00",
+   "example": "KXEDDIEGO-04MAR27-RUN",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-11T18:00:31+00:00",
+   "frequency": "annual",
+   "markets_seen": "2026-12-26T18:00:37+00:00",
+   "median_spread": 0.11,
+   "n_open": 1,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (11c), so makers haven't arrived yet.",
+   "series": "KXEDDIEGO",
+   "status": "live",
+   "title": "Will the Eddie Aikau Invitational run?",
+   "volume": 554.02
   }
  ],
  "known": [
@@ -17526,6 +17550,7 @@
   "KXNGASMAX",
   "KXNGASMIN",
   "KXNGASW",
+  "KXNGCPIYOY",
   "KXNGDP",
   "KXNGDPQ",
   "KXNGOTAX",
@@ -24566,7 +24591,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-26T17:30:30+00:00",
+ "last_check": "2026-12-26T18:00:37+00:00",
  "pending": {
   "KX00066M": {
    "category": "Financials",
@@ -25330,6 +25355,7 @@
   },
   "KXAMZN10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -25442,6 +25468,7 @@
   },
   "KXAPLD10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -25567,6 +25594,7 @@
   },
   "KXASTS10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -25755,6 +25783,7 @@
   },
   "KXBE10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -26370,16 +26399,6 @@
    "series": "KXCDCTRAVELRMSF",
    "title": "CDC travel notice for RMSF in Mexico"
   },
-  "KXCDDCUB": {
-   "category": "Climate and Weather",
-   "checked": "2026-12-26T17:30:30+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-25T05:00:37+00:00",
-   "frequency": "monthly",
-   "new_category": false,
-   "series": "KXCDDCUB",
-   "title": "Columbia, SC cooling degree days"
-  },
   "KXCEOAMD": {
    "category": "Financials",
    "checked": "2026-11-12T16:00:32+00:00",
@@ -26543,6 +26562,7 @@
   },
   "KXCOIN10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -26797,6 +26817,7 @@
   },
   "KXCRWV10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -27043,15 +27064,6 @@
    "new_category": false,
    "series": "KXEASTPOTOMACBLOCK",
    "title": "Will a judge block the East Potomac closure?"
-  },
-  "KXEDDIEGO": {
-   "category": "Sports",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-11T18:00:31+00:00",
-   "frequency": "annual",
-   "new_category": false,
-   "series": "KXEDDIEGO",
-   "title": "Will the Eddie Aikau Invitational run?"
   },
   "KXEFLL2ADVANCE": {
    "category": "Sports",
@@ -27852,16 +27864,6 @@
    "series": "KXHARVRATE",
    "title": "Harvard Admissions Rate"
   },
-  "KXHDDCUB": {
-   "category": "Climate and Weather",
-   "checked": "2026-12-26T17:30:30+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-25T05:00:37+00:00",
-   "frequency": "monthly",
-   "new_category": false,
-   "series": "KXHDDCUB",
-   "title": "Columbia, SC heating degree days"
-  },
   "KXHEGLUTFIRST": {
    "category": "Politics",
    "fee_multiplier": 1,
@@ -27931,7 +27933,7 @@
   },
   "KXHIGHTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T17:30:30+00:00",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -28447,6 +28449,7 @@
   },
   "KXIONQ10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -29550,7 +29553,7 @@
   },
   "KXLOWTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T17:30:30+00:00",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -29665,6 +29668,7 @@
   },
   "KXMETA10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -29955,6 +29959,7 @@
   },
   "KXMSFT10QK": {
    "category": "Companies",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-11T18:00:31+00:00",
    "frequency": "quarterly",
@@ -30857,6 +30862,15 @@
    "new_category": false,
    "series": "KXNFPRODYOY",
    "title": "U.S. nonfarm labor productivity growth YoY"
+  },
+  "KXNGCPIYOY": {
+   "category": "Economics",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-26T18:00:37+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXNGCPIYOY",
+   "title": "Nigeria inflation rate YoY"
   },
   "KXNHDELSEATED": {
    "category": "Elections",
@@ -33299,7 +33313,7 @@
   },
   "KXWAVE41025": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T17:30:30+00:00",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33309,7 +33323,7 @@
   },
   "KXWAVE41115": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T17:30:30+00:00",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33319,7 +33333,7 @@
   },
   "KXWAVE41117": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T17:30:30+00:00",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33329,7 +33343,7 @@
   },
   "KXWAVE42099": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T17:30:30+00:00",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33339,7 +33353,7 @@
   },
   "KXWAVE44065": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T17:30:30+00:00",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33349,7 +33363,7 @@
   },
   "KXWAVE44091": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T17:30:30+00:00",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33359,7 +33373,7 @@
   },
   "KXWAVE44097": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T17:30:30+00:00",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33369,7 +33383,7 @@
   },
   "KXWAVE46029": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T17:30:30+00:00",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33379,7 +33393,7 @@
   },
   "KXWAVE46237": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T17:30:30+00:00",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33389,7 +33403,7 @@
   },
   "KXWAVE46254": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T17:30:30+00:00",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33399,7 +33413,7 @@
   },
   "KXWAVE51201": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T17:30:30+00:00",
+   "checked": "2026-12-26T18:00:37+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
