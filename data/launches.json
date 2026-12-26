@@ -29,36 +29,6 @@
    "first_seen": "2026-11-25T19:30:30+00:00",
    "frequency": "quarterly",
    "new_category": false,
-   "series": "KXPLTREPS",
-   "status": "no markets",
-   "title": "Palantir GAAP diluted EPS"
-  },
-  {
-   "category": "Financials",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-25T19:30:30+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
-   "series": "KXPMEPS",
-   "status": "no markets",
-   "title": "Philip Morris GAAP diluted EPS"
-  },
-  {
-   "category": "Financials",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-25T19:30:30+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
-   "series": "KXPMREV",
-   "status": "no markets",
-   "title": "Philip Morris total revenue"
-  },
-  {
-   "category": "Financials",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-25T19:30:30+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
    "series": "KXQCOMEPS",
    "status": "no markets",
    "title": "Qualcomm GAAP diluted EPS"
@@ -4982,6 +4952,60 @@
    "status": "live",
    "title": "Gold monthly low",
    "volume": 1081.48
+  },
+  {
+   "alert_worthy": true,
+   "category": "Climate and Weather",
+   "checked": "2026-12-26T05:00:39+00:00",
+   "example": "KXRAINCLTM-27JAN-7",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-22T21:00:38+00:00",
+   "frequency": "monthly",
+   "markets_seen": "2026-12-26T05:00:39+00:00",
+   "median_spread": 0.98,
+   "n_open": 7,
+   "new_category": false,
+   "recommendation": "Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (98c), so makers haven't arrived yet.",
+   "series": "KXRAINCLTM",
+   "status": "live",
+   "title": "Rain in Charlotte",
+   "volume": 0.0
+  },
+  {
+   "alert_worthy": true,
+   "category": "Climate and Weather",
+   "checked": "2026-12-26T05:00:39+00:00",
+   "example": "KXRAINMCIM-27JAN-7",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-23T22:30:33+00:00",
+   "frequency": "monthly",
+   "markets_seen": "2026-12-26T05:00:39+00:00",
+   "median_spread": 0.98,
+   "n_open": 7,
+   "new_category": false,
+   "recommendation": "Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (98c), so makers haven't arrived yet.",
+   "series": "KXRAINMCIM",
+   "status": "live",
+   "title": "Rain in Kansas City",
+   "volume": 0.0
+  },
+  {
+   "alert_worthy": true,
+   "category": "Climate and Weather",
+   "checked": "2026-12-26T05:00:39+00:00",
+   "example": "KXRAINSLCM-27JAN-7",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-23T22:30:33+00:00",
+   "frequency": "monthly",
+   "markets_seen": "2026-12-26T05:00:39+00:00",
+   "median_spread": 0.98,
+   "n_open": 7,
+   "new_category": false,
+   "recommendation": "Weather: check what it settles on and whether our forecasts/obs cover it; if yes, paper-test it like the day-before maker orders. Spreads are wide (98c), so makers haven't arrived yet.",
+   "series": "KXRAINSLCM",
+   "status": "live",
+   "title": "Rain in Salt Lake City",
+   "volume": 0.0
   }
  ],
  "known": [
@@ -23342,7 +23366,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-26T04:30:51+00:00",
+ "last_check": "2026-12-26T05:00:39+00:00",
  "pending": {
   "KX00066M": {
    "category": "Financials",
@@ -25313,7 +25337,7 @@
   },
   "KXCDDCUB": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T04:30:51+00:00",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-25T05:00:37+00:00",
    "frequency": "monthly",
@@ -27008,7 +27032,7 @@
   },
   "KXHDDCUB": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T04:30:51+00:00",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-25T05:00:37+00:00",
    "frequency": "monthly",
@@ -27082,7 +27106,7 @@
   },
   "KXHIGHTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T04:30:51+00:00",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -28461,6 +28485,7 @@
   },
   "KXLOCALDE": {
    "category": "Elections",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T17:30:29+00:00",
    "frequency": "one_off",
@@ -28479,6 +28504,7 @@
   },
   "KXLOCALFL": {
    "category": "Elections",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T17:30:29+00:00",
    "frequency": "one_off",
@@ -28488,6 +28514,7 @@
   },
   "KXLOCALGA": {
    "category": "Elections",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T17:30:29+00:00",
    "frequency": "one_off",
@@ -28497,6 +28524,7 @@
   },
   "KXLOCALHI": {
    "category": "Elections",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T17:30:29+00:00",
    "frequency": "one_off",
@@ -28506,6 +28534,7 @@
   },
   "KXLOCALIA": {
    "category": "Elections",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T17:30:29+00:00",
    "frequency": "one_off",
@@ -28515,6 +28544,7 @@
   },
   "KXLOCALID": {
    "category": "Elections",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T17:30:29+00:00",
    "frequency": "one_off",
@@ -28524,6 +28554,7 @@
   },
   "KXLOCALIL": {
    "category": "Elections",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T17:30:29+00:00",
    "frequency": "one_off",
@@ -28893,7 +28924,7 @@
   },
   "KXLOWTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T04:30:51+00:00",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -31390,36 +31421,6 @@
    "series": "KXRAFMOV",
    "title": "RAF Win Method"
   },
-  "KXRAINCLTM": {
-   "category": "Climate and Weather",
-   "checked": "2026-12-26T04:30:51+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-22T21:00:38+00:00",
-   "frequency": "monthly",
-   "new_category": false,
-   "series": "KXRAINCLTM",
-   "title": "Rain in Charlotte"
-  },
-  "KXRAINMCIM": {
-   "category": "Climate and Weather",
-   "checked": "2026-12-26T04:30:51+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-23T22:30:33+00:00",
-   "frequency": "monthly",
-   "new_category": false,
-   "series": "KXRAINMCIM",
-   "title": "Rain in Kansas City"
-  },
-  "KXRAINSLCM": {
-   "category": "Climate and Weather",
-   "checked": "2026-12-26T04:30:51+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-23T22:30:33+00:00",
-   "frequency": "monthly",
-   "new_category": false,
-   "series": "KXRAINSLCM",
-   "title": "Rain in Salt Lake City"
-  },
   "KXRAMAN60": {
    "category": "Politics",
    "fee_multiplier": 1,
@@ -33289,7 +33290,7 @@
   },
   "KXWAVE41025": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T04:30:51+00:00",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33299,7 +33300,7 @@
   },
   "KXWAVE41115": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T04:30:51+00:00",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33309,7 +33310,7 @@
   },
   "KXWAVE41117": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T04:30:51+00:00",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33319,7 +33320,7 @@
   },
   "KXWAVE42099": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T04:30:51+00:00",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33329,7 +33330,7 @@
   },
   "KXWAVE44065": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T04:30:51+00:00",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33339,7 +33340,7 @@
   },
   "KXWAVE44091": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T04:30:51+00:00",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33349,7 +33350,7 @@
   },
   "KXWAVE44097": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T04:30:51+00:00",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33359,7 +33360,7 @@
   },
   "KXWAVE46029": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T04:30:51+00:00",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33369,7 +33370,7 @@
   },
   "KXWAVE46237": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T04:30:51+00:00",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33379,7 +33380,7 @@
   },
   "KXWAVE46254": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T04:30:51+00:00",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33389,7 +33390,7 @@
   },
   "KXWAVE51201": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T04:30:51+00:00",
+   "checked": "2026-12-26T05:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
