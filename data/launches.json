@@ -24,76 +24,6 @@
  ],
  "found": [
   {
-   "category": "Financials",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-03T18:00:33+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXNASDAQ24H",
-   "status": "no markets",
-   "title": "Nasdaq 24-hour weekday trading"
-  },
-  {
-   "category": "Financials",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-03T18:00:33+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXNYSE24H",
-   "status": "no markets",
-   "title": "NYSE 24-hour weekday trading"
-  },
-  {
-   "category": "Financials",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-03T18:30:29+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
-   "series": "KXKMX",
-   "status": "no markets",
-   "title": "CarMax Quarterly KPIs"
-  },
-  {
-   "category": "Financials",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-03T18:30:29+00:00",
-   "frequency": "annual",
-   "new_category": false,
-   "series": "KXKMXA",
-   "status": "no markets",
-   "title": "CarMax Annual KPIs"
-  },
-  {
-   "category": "Entertainment",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-03T18:30:29+00:00",
-   "frequency": "one_off",
-   "new_category": false,
-   "series": "KXWEEKSNUM200",
-   "status": "no markets",
-   "title": "how many weeks will artist spend at #1 on the Billboard 200"
-  },
-  {
-   "category": "Politics",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-03T19:00:31+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXGOVFALLSWE",
-   "status": "no markets",
-   "title": "Sweden government collapse"
-  },
-  {
-   "category": "Sports",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-03T19:00:31+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXNBAPTSSSSS",
-   "status": "no markets",
-   "title": "Player Points Range"
-  },
-  {
    "category": "Sports",
    "fee_multiplier": 1,
    "first_seen": "2026-12-03T19:00:31+00:00",
@@ -6902,6 +6832,132 @@
    "status": "live",
    "title": "Summer Olympics Beach Volleyball Qualifiers",
    "volume": 215.0
+  },
+  {
+   "alert_worthy": false,
+   "category": "Sports",
+   "checked": "2026-12-27T00:00:39+00:00",
+   "example": "KXSOSOCCERQUAL-28W-ZAM",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T22:00:33+00:00",
+   "frequency": "custom",
+   "markets_seen": "2026-12-27T00:00:39+00:00",
+   "median_spread": 0.19,
+   "n_open": 100,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (19c), so makers haven't arrived yet.",
+   "series": "KXSOSOCCERQUAL",
+   "status": "live",
+   "title": "Summer Olympics Soccer Qualifiers",
+   "volume": 4.02
+  },
+  {
+   "alert_worthy": false,
+   "category": "Sports",
+   "checked": "2026-12-27T00:00:39+00:00",
+   "example": "KXSOSOFTBALLQUAL-28W-VEN",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T22:00:33+00:00",
+   "frequency": "custom",
+   "markets_seen": "2026-12-27T00:00:39+00:00",
+   "median_spread": 0.09,
+   "n_open": 26,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (9c), so makers haven't arrived yet.",
+   "series": "KXSOSOFTBALLQUAL",
+   "status": "live",
+   "title": "Summer Olympics Softball Qualifiers",
+   "volume": 2.34
+  },
+  {
+   "alert_worthy": false,
+   "category": "Sports",
+   "checked": "2026-12-27T00:00:39+00:00",
+   "example": "KXSOVBQUAL-28W-UKR",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T22:00:33+00:00",
+   "frequency": "custom",
+   "markets_seen": "2026-12-27T00:00:39+00:00",
+   "median_spread": 0.16,
+   "n_open": 52,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (16c), so makers haven't arrived yet.",
+   "series": "KXSOVBQUAL",
+   "status": "live",
+   "title": "Summer Olympics Indoor Volleyball Qualifiers",
+   "volume": 5.0
+  },
+  {
+   "alert_worthy": false,
+   "category": "Entertainment",
+   "checked": "2026-12-27T00:00:39+00:00",
+   "example": "KXSAGAWARD-SUPACTR27-AROB",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T22:30:25+00:00",
+   "frequency": "one_off",
+   "markets_seen": "2026-12-27T00:00:39+00:00",
+   "median_spread": 0.04,
+   "n_open": 100,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads already tight (4c): probably already efficient.",
+   "series": "KXSAGAWARD",
+   "status": "live",
+   "title": "who will win Sag Award",
+   "volume": 23597.24
+  },
+  {
+   "alert_worthy": false,
+   "category": "Companies",
+   "checked": "2026-12-27T00:00:39+00:00",
+   "example": "KXAMDGUIDREV-Q1FY27-T20P4B",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T23:00:32+00:00",
+   "frequency": "quarterly",
+   "markets_seen": "2026-12-27T00:00:39+00:00",
+   "median_spread": 0.1,
+   "n_open": 9,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (10c), so makers haven't arrived yet.",
+   "series": "KXAMDGUIDREV",
+   "status": "live",
+   "title": "AMD revenue guidance",
+   "volume": 451.22
+  },
+  {
+   "alert_worthy": false,
+   "category": "Companies",
+   "checked": "2026-12-27T00:00:39+00:00",
+   "example": "KXCRMGUIDREVA-FY28-T51P1B",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T23:00:32+00:00",
+   "frequency": "annual",
+   "markets_seen": "2026-12-27T00:00:39+00:00",
+   "median_spread": 0.1,
+   "n_open": 9,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (10c), so makers haven't arrived yet.",
+   "series": "KXCRMGUIDREVA",
+   "status": "live",
+   "title": "Salesforce annual revenue guidance",
+   "volume": 564.0
+  },
+  {
+   "alert_worthy": false,
+   "category": "Companies",
+   "checked": "2026-12-27T00:00:39+00:00",
+   "example": "KXDASHGUIDEBITDA-Q1FY27-T990M",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-15T23:00:32+00:00",
+   "frequency": "quarterly",
+   "markets_seen": "2026-12-27T00:00:39+00:00",
+   "median_spread": 0.1,
+   "n_open": 9,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (10c), so makers haven't arrived yet.",
+   "series": "KXDASHGUIDEBITDA",
+   "status": "live",
+   "title": "DoorDash EBITDA guidance",
+   "volume": 0.0
   }
  ],
  "known": [
@@ -25276,7 +25332,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-26T23:30:47+00:00",
+ "last_check": "2026-12-27T00:00:39+00:00",
  "pending": {
   "KX00066M": {
    "category": "Financials",
@@ -25972,15 +26028,6 @@
    "new_category": false,
    "series": "KXAMDDCREV",
    "title": "AMD Data Center revenue"
-  },
-  "KXAMDGUIDREV": {
-   "category": "Companies",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-15T23:00:32+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
-   "series": "KXAMDGUIDREV",
-   "title": "AMD revenue guidance"
   },
   "KXAMGN": {
    "category": "Financials",
@@ -27393,15 +27440,6 @@
    "series": "KXCRMA",
    "title": "Salesforce annual KPI"
   },
-  "KXCRMGUIDREVA": {
-   "category": "Companies",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-15T23:00:32+00:00",
-   "frequency": "annual",
-   "new_category": false,
-   "series": "KXCRMGUIDREVA",
-   "title": "Salesforce annual revenue guidance"
-  },
   "KXCRWV10QK": {
    "category": "Companies",
    "checked": "2026-12-26T18:00:37+00:00",
@@ -27489,15 +27527,6 @@
    "new_category": false,
    "series": "KXDARTMOUTHRATE",
    "title": "Dartmouth Admissions Rate"
-  },
-  "KXDASHGUIDEBITDA": {
-   "category": "Companies",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-15T23:00:32+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
-   "series": "KXDASHGUIDEBITDA",
-   "title": "DoorDash EBITDA guidance"
   },
   "KXDELLAISREV": {
    "category": "Companies",
@@ -28392,7 +28421,7 @@
   },
   "KXHIGHTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T23:30:47+00:00",
+   "checked": "2026-12-27T00:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -29834,7 +29863,7 @@
   },
   "KXLOWTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T23:30:47+00:00",
+   "checked": "2026-12-27T00:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -32049,15 +32078,6 @@
    "series": "KXRYTMCVR",
    "title": "Rhythm Pharmaceuticals $14 CVR milestone"
   },
-  "KXSAGAWARD": {
-   "category": "Entertainment",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-15T22:30:25+00:00",
-   "frequency": "one_off",
-   "new_category": false,
-   "series": "KXSAGAWARD",
-   "title": "who will win Sag Award"
-  },
   "KXSARMEDSERVICESCHAIR": {
    "category": "Politics",
    "checked": "2026-11-12T19:00:28+00:00",
@@ -32303,39 +32323,13 @@
   },
   "KXSOSBALLQUAL": {
    "category": "Sports",
+   "checked": "2026-12-27T00:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T22:00:33+00:00",
    "frequency": "one_off",
    "new_category": false,
    "series": "KXSOSBALLQUAL",
    "title": "aaaa"
-  },
-  "KXSOSOCCERQUAL": {
-   "category": "Sports",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-15T22:00:33+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXSOSOCCERQUAL",
-   "title": "Summer Olympics Soccer Qualifiers"
-  },
-  "KXSOSOFTBALLQUAL": {
-   "category": "Sports",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-15T22:00:33+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXSOSOFTBALLQUAL",
-   "title": "Summer Olympics Softball Qualifiers"
-  },
-  "KXSOVBQUAL": {
-   "category": "Sports",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-15T22:00:33+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXSOVBQUAL",
-   "title": "Summer Olympics Indoor Volleyball Qualifiers"
   },
   "KXSOYBEAND": {
    "category": "Commodities",
@@ -33397,7 +33391,7 @@
   },
   "KXWAVE41025": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T23:30:47+00:00",
+   "checked": "2026-12-27T00:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33407,7 +33401,7 @@
   },
   "KXWAVE41115": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T23:30:47+00:00",
+   "checked": "2026-12-27T00:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33417,7 +33411,7 @@
   },
   "KXWAVE41117": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T23:30:47+00:00",
+   "checked": "2026-12-27T00:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33427,7 +33421,7 @@
   },
   "KXWAVE42099": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T23:30:47+00:00",
+   "checked": "2026-12-27T00:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33437,7 +33431,7 @@
   },
   "KXWAVE44065": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T23:30:47+00:00",
+   "checked": "2026-12-27T00:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33447,7 +33441,7 @@
   },
   "KXWAVE44091": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T23:30:47+00:00",
+   "checked": "2026-12-27T00:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33457,7 +33451,7 @@
   },
   "KXWAVE44097": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T23:30:47+00:00",
+   "checked": "2026-12-27T00:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33467,7 +33461,7 @@
   },
   "KXWAVE46029": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T23:30:47+00:00",
+   "checked": "2026-12-27T00:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33477,7 +33471,7 @@
   },
   "KXWAVE46237": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T23:30:47+00:00",
+   "checked": "2026-12-27T00:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33487,7 +33481,7 @@
   },
   "KXWAVE46254": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T23:30:47+00:00",
+   "checked": "2026-12-27T00:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33497,7 +33491,7 @@
   },
   "KXWAVE51201": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T23:30:47+00:00",
+   "checked": "2026-12-27T00:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -33556,7 +33550,7 @@
   },
   "KXWINDSPEEDDAL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T23:30:47+00:00",
+   "checked": "2026-12-27T00:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-26T23:30:47+00:00",
    "frequency": "weekly",
@@ -33566,7 +33560,7 @@
   },
   "KXWINDSPEEDLV": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T23:30:47+00:00",
+   "checked": "2026-12-27T00:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-26T23:30:47+00:00",
    "frequency": "weekly",
@@ -33576,7 +33570,7 @@
   },
   "KXWINDSPEEDMIN": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T23:30:47+00:00",
+   "checked": "2026-12-27T00:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-26T23:30:47+00:00",
    "frequency": "weekly",
@@ -33586,7 +33580,7 @@
   },
   "KXWINDSPEEDSEA": {
    "category": "Climate and Weather",
-   "checked": "2026-12-26T23:30:47+00:00",
+   "checked": "2026-12-27T00:00:39+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-26T23:30:47+00:00",
    "frequency": "weekly",
