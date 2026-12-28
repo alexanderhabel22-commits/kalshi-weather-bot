@@ -9516,6 +9516,8 @@
   "KXELSAYEDOUTPERFORMRCP",
   "KXEMANUELRUN",
   "KXEMBASSY",
+  "KXEMBJ",
+  "KXEMBJA",
   "KXEMERCUTS",
   "KXEMERGENCYCOL",
   "KXEMERGENCYDES",
@@ -10315,6 +10317,7 @@
   "KXFLAVIOSTATES",
   "KXFLCC",
   "KXFLCFO",
+  "KXFLCOUNTYMERGER",
   "KXFLDATACENTERS",
   "KXFLDENGUE",
   "KXFLEARLYVOTE",
@@ -11115,6 +11118,7 @@
   "KXGRECUPSPREAD",
   "KXGRECUPTOTAL",
   "KXGREECEAMBNOM",
+  "KXGREECENOCONFVOTE",
   "KXGREECEPARLI",
   "KXGREECEPRES",
   "KXGREEKPM",
@@ -11724,6 +11728,7 @@
   "KXIDCPIYOY",
   "KXIDELECTIONLAW",
   "KXIDELECTLAW",
+  "KXIDGDPYOY",
   "KXIDGROUNDWATER",
   "KXIDHB932",
   "KXIDNSLADVANCE",
@@ -11737,6 +11742,8 @@
   "KXIDSTATEHOME",
   "KXIDSTATELEG",
   "KXIDTERMEXT",
+  "KXIDTRADE",
+  "KXIDUE",
   "KXIEAOIL",
   "KXIEMCHEN",
   "KXIFINATAMAB",
@@ -17379,6 +17386,7 @@
   "KXRAINNYC",
   "KXRAINNYCM",
   "KXRAINNYCW",
+  "KXRAINNYD",
   "KXRAINNYE",
   "KXRAINOKCM",
   "KXRAINONT",
@@ -18692,6 +18700,7 @@
   "KXSNOWMENTION",
   "KXSNOWNY",
   "KXSNOWNYC",
+  "KXSNOWNYD",
   "KXSNOWNYE",
   "KXSNOWNYM",
   "KXSNOWS",
@@ -22985,7 +22994,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-28T17:30:37+00:00",
+ "last_check": "2026-12-28T18:00:49+00:00",
  "pending": {
   "KX00066M": {
    "category": "Financials",
@@ -23497,6 +23506,26 @@
    "series": "KXEISENKOTVOTES",
    "title": "How many Knesset votes will Eisenkot's government get?"
   },
+  "KXEMBJ": {
+   "category": "Financials",
+   "checked": "2026-12-28T18:00:49+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-28T18:00:49+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXEMBJ",
+   "title": "Embraer KPI"
+  },
+  "KXEMBJA": {
+   "category": "Financials",
+   "checked": "2026-12-28T18:00:49+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-28T18:00:49+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXEMBJA",
+   "title": "Embraer Annual KPI"
+  },
   "KXESPORTSFUTUREHOLD": {
    "category": "Sports",
    "checked": "2026-12-28T13:00:44+00:00",
@@ -23627,6 +23656,16 @@
    "series": "KXFIVBWMATCH",
    "title": "FIVB Women's Club World Championship Match"
   },
+  "KXFLCOUNTYMERGER": {
+   "category": "Politics",
+   "checked": "2026-12-28T18:00:49+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-28T18:00:49+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXFLCOUNTYMERGER",
+   "title": "Will Florida approve a county merger?"
+  },
   "KXFRANCEPRESMOVE": {
    "category": "Politics",
    "checked": "2026-12-28T16:30:34+00:00",
@@ -23687,6 +23726,16 @@
    "series": "KXGOOGLGUIDCAPEX",
    "title": "Alphabet CAPEX guidance"
   },
+  "KXGREECENOCONFVOTE": {
+   "category": "Elections",
+   "checked": "2026-12-28T18:00:49+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-28T18:00:49+00:00",
+   "frequency": "one_off",
+   "new_category": false,
+   "series": "KXGREECENOCONFVOTE",
+   "title": "Greek Parliament no-confidence vote"
+  },
   "KXHEISMANEXACTFINISH": {
    "category": "Sports",
    "checked": "2026-12-28T08:30:48+00:00",
@@ -23729,7 +23778,7 @@
   },
   "KXHIGHTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T17:30:37+00:00",
+   "checked": "2026-12-28T18:00:49+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -23856,6 +23905,36 @@
    "new_category": false,
    "series": "KXIDCPIYOY",
    "title": "Indonesia annual inflation"
+  },
+  "KXIDGDPYOY": {
+   "category": "Economics",
+   "checked": "2026-12-28T18:00:49+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-28T18:00:49+00:00",
+   "frequency": "quarterly",
+   "new_category": false,
+   "series": "KXIDGDPYOY",
+   "title": "Indonesia real GDP growth YoY"
+  },
+  "KXIDTRADE": {
+   "category": "Economics",
+   "checked": "2026-12-28T18:00:49+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-28T18:00:49+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXIDTRADE",
+   "title": "Indonesia trade balance"
+  },
+  "KXIDUE": {
+   "category": "Economics",
+   "checked": "2026-12-28T18:00:49+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-28T18:00:49+00:00",
+   "frequency": "quarterly",
+   "new_category": false,
+   "series": "KXIDUE",
+   "title": "Indonesia unemployment rate"
   },
   "KXINTERCUP1H": {
    "category": "Sports",
@@ -24459,7 +24538,7 @@
   },
   "KXLOWTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T17:30:37+00:00",
+   "checked": "2026-12-28T18:00:49+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -24819,7 +24898,7 @@
   },
   "KXNEXTSEAPDCHIEF": {
    "category": "Politics",
-   "checked": "2026-12-28T07:30:47+00:00",
+   "checked": "2026-12-28T18:00:49+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T18:00:36+00:00",
    "frequency": "one_off",
@@ -25037,6 +25116,16 @@
    "series": "KXQUALHOLD",
    "title": "hold"
   },
+  "KXRAINNYD": {
+   "category": "Climate and Weather",
+   "checked": "2026-12-28T18:00:49+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-28T18:00:49+00:00",
+   "frequency": "custom",
+   "new_category": false,
+   "series": "KXRAINNYD",
+   "title": "Rain on New Year's Day"
+  },
   "KXRDDT10QK": {
    "category": "Companies",
    "checked": "2026-12-28T10:30:50+00:00",
@@ -25079,7 +25168,7 @@
   },
   "KXSAUDINUKE": {
    "category": "Politics",
-   "checked": "2026-12-28T07:30:47+00:00",
+   "checked": "2026-12-28T18:00:49+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T18:00:36+00:00",
    "frequency": "annual",
@@ -25116,6 +25205,16 @@
    "new_category": false,
    "series": "KXSMCI10QK",
    "title": "Super Micro Computer 10-Q/10-K filing date"
+  },
+  "KXSNOWNYD": {
+   "category": "Climate and Weather",
+   "checked": "2026-12-28T18:00:49+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-28T18:00:49+00:00",
+   "frequency": "annual",
+   "new_category": false,
+   "series": "KXSNOWNYD",
+   "title": "Snow on New Year's Day"
   },
   "KXSOL45VS75": {
    "category": "Crypto",
@@ -25299,7 +25398,7 @@
   },
   "KXTRUMPACCOUNTS": {
    "category": "Politics",
-   "checked": "2026-12-28T07:30:47+00:00",
+   "checked": "2026-12-28T18:00:49+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T18:00:36+00:00",
    "frequency": "one_off",
@@ -25399,7 +25498,7 @@
   },
   "KXWAVE41025": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T17:30:37+00:00",
+   "checked": "2026-12-28T18:00:49+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25409,7 +25508,7 @@
   },
   "KXWAVE41115": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T17:30:37+00:00",
+   "checked": "2026-12-28T18:00:49+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25419,7 +25518,7 @@
   },
   "KXWAVE41117": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T17:30:37+00:00",
+   "checked": "2026-12-28T18:00:49+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25429,7 +25528,7 @@
   },
   "KXWAVE42099": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T17:30:37+00:00",
+   "checked": "2026-12-28T18:00:49+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25439,7 +25538,7 @@
   },
   "KXWAVE44065": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T17:30:37+00:00",
+   "checked": "2026-12-28T18:00:49+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25449,7 +25548,7 @@
   },
   "KXWAVE44091": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T17:30:37+00:00",
+   "checked": "2026-12-28T18:00:49+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25459,7 +25558,7 @@
   },
   "KXWAVE44097": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T17:30:37+00:00",
+   "checked": "2026-12-28T18:00:49+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25469,7 +25568,7 @@
   },
   "KXWAVE46029": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T17:30:37+00:00",
+   "checked": "2026-12-28T18:00:49+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25479,7 +25578,7 @@
   },
   "KXWAVE46237": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T17:30:37+00:00",
+   "checked": "2026-12-28T18:00:49+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25489,7 +25588,7 @@
   },
   "KXWAVE46254": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T17:30:37+00:00",
+   "checked": "2026-12-28T18:00:49+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25499,7 +25598,7 @@
   },
   "KXWAVE51201": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T17:30:37+00:00",
+   "checked": "2026-12-28T18:00:49+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
