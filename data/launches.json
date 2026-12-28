@@ -27,28 +27,6 @@
    "category": "Sports",
    "checked": "2026-11-12T15:00:31+00:00",
    "fee_multiplier": 1,
-   "first_seen": "2026-11-10T23:00:31+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXLMPCHAMPION",
-   "status": "no markets",
-   "title": "Mexican Pacific League (LMP) Champion"
-  },
-  {
-   "category": "Sports",
-   "checked": "2026-11-12T15:00:31+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-10T23:00:31+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXLVBPCHAMPION",
-   "status": "no markets",
-   "title": "Venezuelan Winter League (LVBP) Champion"
-  },
-  {
-   "category": "Sports",
-   "checked": "2026-11-12T15:00:31+00:00",
-   "fee_multiplier": 1,
    "first_seen": "2026-11-11T17:00:31+00:00",
    "frequency": "one_off",
    "new_category": false,
@@ -4624,6 +4602,42 @@
    "series": "KXSEASNOWWIN",
    "status": "live",
    "title": "Seattle winter snowfall",
+   "volume": 0.0
+  },
+  {
+   "alert_worthy": false,
+   "category": "Sports",
+   "checked": "2026-12-28T22:30:31+00:00",
+   "example": "KXWJC-27-USA",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-28T20:00:39+00:00",
+   "frequency": "one_off",
+   "markets_seen": "2026-12-28T22:30:31+00:00",
+   "median_spread": 0.63,
+   "n_open": 10,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (63c), so makers haven't arrived yet.",
+   "series": "KXWJC",
+   "status": "live",
+   "title": "World Junior Hockey Championship Future",
+   "volume": 11.14
+  },
+  {
+   "alert_worthy": false,
+   "category": "Entertainment",
+   "checked": "2026-12-28T22:30:31+00:00",
+   "example": "KXTIMEWOTY-2027-ZEN",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-28T20:30:36+00:00",
+   "frequency": "annual",
+   "markets_seen": "2026-12-28T22:30:31+00:00",
+   "median_spread": 0.06,
+   "n_open": 26,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (6c), so makers haven't arrived yet.",
+   "series": "KXTIMEWOTY",
+   "status": "live",
+   "title": "TIME's Women of the Year",
    "volume": 0.0
   }
  ],
@@ -12355,6 +12369,7 @@
   "KXJPAULWALKOUT",
   "KXJPCONCONF",
   "KXJPCPIYOY",
+  "KXJPFXINT",
   "KXJPHOCSECOND",
   "KXJPKRVISIT",
   "KXJPM",
@@ -23125,7 +23140,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-28T22:00:46+00:00",
+ "last_check": "2026-12-28T22:30:31+00:00",
  "pending": {
   "KX00066M": {
    "category": "Financials",
@@ -24179,7 +24194,7 @@
   },
   "KXHIGHTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T22:00:46+00:00",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -24506,6 +24521,16 @@
    "new_category": false,
    "series": "KXJAPANBUDGET",
    "title": "When will Japan pass its budget?"
+  },
+  "KXJPFXINT": {
+   "category": "Financials",
+   "checked": "2026-12-28T22:30:31+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-28T22:30:31+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXJPFXINT",
+   "title": "Japan monthly FX intervention"
   },
   "KXKIDSDUTYCARE": {
    "category": "Politics",
@@ -25019,7 +25044,7 @@
   },
   "KXLOWTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T22:00:46+00:00",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -25987,15 +26012,6 @@
    "series": "KXTHYAOM",
    "title": "Turkish Airlines monthly load factor"
   },
-  "KXTIMEWOTY": {
-   "category": "Entertainment",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-28T20:30:36+00:00",
-   "frequency": "annual",
-   "new_category": false,
-   "series": "KXTIMEWOTY",
-   "title": "TIME's Women of the Year"
-  },
   "KXTKC": {
    "category": "Financials",
    "checked": "2026-12-28T15:30:35+00:00",
@@ -26048,6 +26064,7 @@
   },
   "KXTOLEARN": {
    "category": "Companies",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-28T19:30:34+00:00",
    "frequency": "quarterly",
@@ -26117,6 +26134,7 @@
   },
   "KXUALEARN": {
    "category": "Companies",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-28T19:30:34+00:00",
    "frequency": "quarterly",
@@ -26126,6 +26144,7 @@
   },
   "KXUBEREARN": {
    "category": "Companies",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-28T19:30:34+00:00",
    "frequency": "quarterly",
@@ -26165,6 +26184,7 @@
   },
   "KXURBNEARN": {
    "category": "Companies",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-28T19:30:34+00:00",
    "frequency": "quarterly",
@@ -26184,6 +26204,7 @@
   },
   "KXVENDBENCHSCORE": {
    "category": "Science and Technology",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-28T21:00:37+00:00",
    "frequency": "custom",
@@ -26243,6 +26264,7 @@
   },
   "KXVZEARN": {
    "category": "Companies",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-28T19:30:34+00:00",
    "frequency": "quarterly",
@@ -26252,7 +26274,7 @@
   },
   "KXWAVE41025": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T22:00:46+00:00",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26262,7 +26284,7 @@
   },
   "KXWAVE41115": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T22:00:46+00:00",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26272,7 +26294,7 @@
   },
   "KXWAVE41117": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T22:00:46+00:00",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26282,7 +26304,7 @@
   },
   "KXWAVE42099": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T22:00:46+00:00",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26292,7 +26314,7 @@
   },
   "KXWAVE44065": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T22:00:46+00:00",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26302,7 +26324,7 @@
   },
   "KXWAVE44091": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T22:00:46+00:00",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26312,7 +26334,7 @@
   },
   "KXWAVE44097": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T22:00:46+00:00",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26322,7 +26344,7 @@
   },
   "KXWAVE46029": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T22:00:46+00:00",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26332,7 +26354,7 @@
   },
   "KXWAVE46237": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T22:00:46+00:00",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26342,7 +26364,7 @@
   },
   "KXWAVE46254": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T22:00:46+00:00",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26352,7 +26374,7 @@
   },
   "KXWAVE51201": {
    "category": "Climate and Weather",
-   "checked": "2026-12-28T22:00:46+00:00",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26362,6 +26384,7 @@
   },
   "KXWENEARN": {
    "category": "Companies",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-28T19:30:34+00:00",
    "frequency": "quarterly",
@@ -26391,21 +26414,13 @@
   },
   "KXWINGEARN": {
    "category": "Companies",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-28T19:30:34+00:00",
    "frequency": "quarterly",
    "new_category": false,
    "series": "KXWINGEARN",
    "title": "Wingstop earnings release date"
-  },
-  "KXWJC": {
-   "category": "Sports",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-28T20:00:39+00:00",
-   "frequency": "one_off",
-   "new_category": false,
-   "series": "KXWJC",
-   "title": "World Junior Hockey Championship Future"
   },
   "KXWTIHIGHY": {
    "category": "Commodities",
@@ -26479,6 +26494,7 @@
   },
   "KXZMEARN": {
    "category": "Companies",
+   "checked": "2026-12-28T22:30:31+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-28T19:30:34+00:00",
    "frequency": "quarterly",
