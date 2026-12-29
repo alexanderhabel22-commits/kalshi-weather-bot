@@ -30,50 +30,6 @@
    "first_seen": "2026-11-11T19:30:28+00:00",
    "frequency": "custom",
    "new_category": false,
-   "series": "KXALEAGUEWBTTS",
-   "status": "no markets",
-   "title": "BTTS"
-  },
-  {
-   "category": "Sports",
-   "checked": "2026-11-12T15:30:33+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-11T19:30:28+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXALEAGUEWSPREAD",
-   "status": "no markets",
-   "title": "Spread"
-  },
-  {
-   "category": "Sports",
-   "checked": "2026-11-12T15:30:33+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-11T19:30:28+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXALEAGUEWTOTAL",
-   "status": "no markets",
-   "title": "Point Total"
-  },
-  {
-   "category": "Sports",
-   "checked": "2026-11-12T15:30:33+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-11T19:30:28+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXARGCUPADVANCE",
-   "status": "no markets",
-   "title": "To Advance"
-  },
-  {
-   "category": "Sports",
-   "checked": "2026-11-12T15:30:33+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-11T19:30:28+00:00",
-   "frequency": "custom",
-   "new_category": false,
    "series": "KXARGCUPBTTS",
    "status": "no markets",
    "title": "BTTS"
@@ -4709,6 +4665,78 @@
    "status": "live",
    "title": "When will the House vote on impeaching Trump?",
    "volume": 0.0
+  },
+  {
+   "alert_worthy": false,
+   "category": "Economics",
+   "checked": "2026-12-29T08:30:32+00:00",
+   "example": "KXCBDMALAYSIA-27JAN21-HOLD",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-28T16:30:34+00:00",
+   "frequency": "custom",
+   "markets_seen": "2026-12-29T08:30:32+00:00",
+   "median_spread": 0.09,
+   "n_open": 5,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (9c), so makers haven't arrived yet.",
+   "series": "KXCBDMALAYSIA",
+   "status": "live",
+   "title": "Bank Negara Malaysia rate decision",
+   "volume": 0.0
+  },
+  {
+   "alert_worthy": false,
+   "category": "Economics",
+   "checked": "2026-12-29T08:30:32+00:00",
+   "example": "KXMYGDPYOY-27JAN20-T5.4",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-28T16:30:34+00:00",
+   "frequency": "quarterly",
+   "markets_seen": "2026-12-29T08:30:32+00:00",
+   "median_spread": 0.1,
+   "n_open": 8,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (10c), so makers haven't arrived yet.",
+   "series": "KXMYGDPYOY",
+   "status": "live",
+   "title": "Malaysia real GDP growth YoY",
+   "volume": 0.0
+  },
+  {
+   "alert_worthy": false,
+   "category": "Crypto",
+   "checked": "2026-12-29T08:30:32+00:00",
+   "example": "KXBTC35VS65-BTC-27DEC31",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-28T17:00:45+00:00",
+   "frequency": "one_off",
+   "markets_seen": "2026-12-29T08:30:32+00:00",
+   "median_spread": 0.04,
+   "n_open": 1,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads already tight (4c): probably already efficient.",
+   "series": "KXBTC35VS65",
+   "status": "live",
+   "title": "Will BTC hit $35,000 before $65,000?",
+   "volume": 128.57
+  },
+  {
+   "alert_worthy": false,
+   "category": "Crypto",
+   "checked": "2026-12-29T08:30:32+00:00",
+   "example": "KXBTC40VS60-BTC-27DEC31",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-28T17:00:45+00:00",
+   "frequency": "one_off",
+   "markets_seen": "2026-12-29T08:30:32+00:00",
+   "median_spread": 0.02,
+   "n_open": 1,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads already tight (2c): probably already efficient.",
+   "series": "KXBTC40VS60",
+   "status": "live",
+   "title": "Will BTC hit $40,000 before $60,000?",
+   "volume": 18709.16
   }
  ],
  "known": [
@@ -23212,7 +23240,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-29T08:00:54+00:00",
+ "last_check": "2026-12-29T08:30:32+00:00",
  "pending": {
   "KX00066M": {
    "category": "Financials",
@@ -23514,26 +23542,6 @@
    "series": "KXBRENTLOWY",
    "title": "Brent crude annual low"
   },
-  "KXBTC35VS65": {
-   "category": "Crypto",
-   "checked": "2026-12-28T17:00:45+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-28T17:00:45+00:00",
-   "frequency": "one_off",
-   "new_category": false,
-   "series": "KXBTC35VS65",
-   "title": "Will BTC hit $35,000 before $65,000?"
-  },
-  "KXBTC40VS60": {
-   "category": "Crypto",
-   "checked": "2026-12-28T17:00:45+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-28T17:00:45+00:00",
-   "frequency": "one_off",
-   "new_category": false,
-   "series": "KXBTC40VS60",
-   "title": "Will BTC hit $40,000 before $60,000?"
-  },
   "KXBTC45VS55": {
    "category": "Crypto",
    "checked": "2026-12-28T17:00:45+00:00",
@@ -23613,16 +23621,6 @@
    "new_category": false,
    "series": "KXCAVAEARN",
    "title": "CAVA earnings release date"
-  },
-  "KXCBDMALAYSIA": {
-   "category": "Economics",
-   "checked": "2026-12-28T16:30:34+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-28T16:30:34+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXCBDMALAYSIA",
-   "title": "Bank Negara Malaysia rate decision"
   },
   "KXCBRLEARN": {
    "category": "Companies",
@@ -23826,7 +23824,7 @@
   },
   "KXDROUGHTCOV": {
    "category": "Climate and Weather",
-   "checked": "2026-12-29T08:00:54+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-28T23:00:41+00:00",
    "frequency": "monthly",
@@ -24216,7 +24214,7 @@
   },
   "KXHIGHTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-29T08:00:54+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -24606,7 +24604,7 @@
   },
   "KXLOCALAL": {
    "category": "Elections",
-   "checked": "2026-12-28T16:30:34+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T18:00:36+00:00",
    "frequency": "one_off",
@@ -24756,7 +24754,7 @@
   },
   "KXLOCALMD": {
    "category": "Elections",
-   "checked": "2026-12-28T16:30:34+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T18:00:36+00:00",
    "frequency": "one_off",
@@ -24846,7 +24844,7 @@
   },
   "KXLOCALNE": {
    "category": "Elections",
-   "checked": "2026-12-28T16:30:34+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T18:00:36+00:00",
    "frequency": "one_off",
@@ -24946,7 +24944,7 @@
   },
   "KXLOCALSD": {
    "category": "Elections",
-   "checked": "2026-12-28T16:30:34+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T18:00:36+00:00",
    "frequency": "one_off",
@@ -24956,7 +24954,7 @@
   },
   "KXLOCALTN": {
    "category": "Elections",
-   "checked": "2026-12-28T16:30:34+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T18:00:36+00:00",
    "frequency": "one_off",
@@ -24966,7 +24964,7 @@
   },
   "KXLOCALTX": {
    "category": "Elections",
-   "checked": "2026-12-28T16:30:34+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T18:00:36+00:00",
    "frequency": "one_off",
@@ -24976,7 +24974,7 @@
   },
   "KXLOCALVA": {
    "category": "Elections",
-   "checked": "2026-12-28T17:00:45+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-09T18:00:36+00:00",
    "frequency": "one_off",
@@ -25046,7 +25044,7 @@
   },
   "KXLOWTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-29T08:00:54+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -25193,16 +25191,6 @@
    "new_category": false,
    "series": "KXMYEPFDIV",
    "title": "Malaysia EPF conventional dividend rate"
-  },
-  "KXMYGDPYOY": {
-   "category": "Economics",
-   "checked": "2026-12-28T16:30:34+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-28T16:30:34+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
-   "series": "KXMYGDPYOY",
-   "title": "Malaysia real GDP growth YoY"
   },
   "KXNASHCOUNCILSIZE": {
    "category": "Elections",
@@ -26186,7 +26174,7 @@
   },
   "KXWAVE41025": {
    "category": "Climate and Weather",
-   "checked": "2026-12-29T08:00:54+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26196,7 +26184,7 @@
   },
   "KXWAVE41115": {
    "category": "Climate and Weather",
-   "checked": "2026-12-29T08:00:54+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26206,7 +26194,7 @@
   },
   "KXWAVE41117": {
    "category": "Climate and Weather",
-   "checked": "2026-12-29T08:00:54+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26216,7 +26204,7 @@
   },
   "KXWAVE42099": {
    "category": "Climate and Weather",
-   "checked": "2026-12-29T08:00:54+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26226,7 +26214,7 @@
   },
   "KXWAVE44065": {
    "category": "Climate and Weather",
-   "checked": "2026-12-29T08:00:54+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26236,7 +26224,7 @@
   },
   "KXWAVE44091": {
    "category": "Climate and Weather",
-   "checked": "2026-12-29T08:00:54+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26246,7 +26234,7 @@
   },
   "KXWAVE44097": {
    "category": "Climate and Weather",
-   "checked": "2026-12-29T08:00:54+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26256,7 +26244,7 @@
   },
   "KXWAVE46029": {
    "category": "Climate and Weather",
-   "checked": "2026-12-29T08:00:54+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26266,7 +26254,7 @@
   },
   "KXWAVE46237": {
    "category": "Climate and Weather",
-   "checked": "2026-12-29T08:00:54+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26276,7 +26264,7 @@
   },
   "KXWAVE46254": {
    "category": "Climate and Weather",
-   "checked": "2026-12-29T08:00:54+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26286,7 +26274,7 @@
   },
   "KXWAVE51201": {
    "category": "Climate and Weather",
-   "checked": "2026-12-29T08:00:54+00:00",
+   "checked": "2026-12-29T08:30:32+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
