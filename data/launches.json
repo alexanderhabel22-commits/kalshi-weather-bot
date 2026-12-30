@@ -28,17 +28,6 @@
    "checked": "2026-11-12T17:00:30+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-12T17:00:30+00:00",
-   "frequency": "daily",
-   "new_category": false,
-   "series": "KXTRUMPGAGGLED",
-   "status": "no markets",
-   "title": "Will Trump hold a press gaggle?"
-  },
-  {
-   "category": "Politics",
-   "checked": "2026-11-12T17:00:30+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-12T17:00:30+00:00",
    "frequency": "one_off",
    "new_category": false,
    "series": "KXTRUMPGOLFM",
@@ -5262,6 +5251,24 @@
    "status": "live",
    "title": "NVIDIA earnings release date",
    "volume": 105.43
+  },
+  {
+   "alert_worthy": false,
+   "category": "Companies",
+   "checked": "2026-12-30T16:30:42+00:00",
+   "example": "KXSNAPEARN-Q42026-29JAN27",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-28T19:30:34+00:00",
+   "frequency": "quarterly",
+   "markets_seen": "2026-12-30T16:30:42+00:00",
+   "median_spread": 0.06,
+   "n_open": 5,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads are wide (6c), so makers haven't arrived yet.",
+   "series": "KXSNAPEARN",
+   "status": "live",
+   "title": "Snap earnings release date",
+   "volume": 0.0
   }
  ],
  "known": [
@@ -12508,6 +12515,7 @@
   "KXILPRIMARY",
   "KXILSTATEHOME",
   "KXILSTATELEG",
+  "KXILTOURIST",
   "KXILUNEMP",
   "KXIMAGEAI",
   "KXIMALITTLECRAZY",
@@ -23790,7 +23798,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-30T16:00:58+00:00",
+ "last_check": "2026-12-30T16:30:42+00:00",
  "pending": {
   "KX00066M": {
    "category": "Financials",
@@ -24264,7 +24272,7 @@
   },
   "KXDROUGHTCOV": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-28T23:00:41+00:00",
    "frequency": "monthly",
@@ -24504,7 +24512,7 @@
   },
   "KXHIGHTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -24514,7 +24522,7 @@
   },
   "KXHIGHTTPA": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-29T19:00:40+00:00",
    "frequency": "daily",
@@ -24524,7 +24532,7 @@
   },
   "KXHIGHTWPB": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-29T19:00:40+00:00",
    "frequency": "daily",
@@ -24624,7 +24632,7 @@
   },
   "KXHURRLANDFL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-29T21:00:59+00:00",
    "frequency": "custom",
@@ -24634,7 +24642,7 @@
   },
   "KXHURRLANDFL3": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-29T20:30:34+00:00",
    "frequency": "custom",
@@ -24644,7 +24652,7 @@
   },
   "KXHURRLANDNC": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-29T21:30:36+00:00",
    "frequency": "custom",
@@ -24654,7 +24662,7 @@
   },
   "KXHURRLANDSC": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-29T21:30:36+00:00",
    "frequency": "custom",
@@ -24721,6 +24729,16 @@
    "new_category": false,
    "series": "KXILNHSALES",
    "title": "Israel new home sales"
+  },
+  "KXILTOURIST": {
+   "category": "Economics",
+   "checked": "2026-12-30T16:30:42+00:00",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-30T16:30:42+00:00",
+   "frequency": "monthly",
+   "new_category": false,
+   "series": "KXILTOURIST",
+   "title": "Israel tourist arrivals"
   },
   "KXILUNEMP": {
    "category": "Economics",
@@ -25324,7 +25342,7 @@
   },
   "KXLOWTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -25334,7 +25352,7 @@
   },
   "KXLOWTTPA": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-29T19:00:40+00:00",
    "frequency": "daily",
@@ -25344,7 +25362,7 @@
   },
   "KXLOWTWPB": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-29T19:00:40+00:00",
    "frequency": "daily",
@@ -25864,7 +25882,7 @@
   },
   "KXSCLOUDRANK": {
    "category": "Entertainment",
-   "checked": "2026-12-29T13:00:36+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-28T19:30:34+00:00",
    "frequency": "one_off",
@@ -25901,16 +25919,6 @@
    "new_category": false,
    "series": "KXSMCI10QK",
    "title": "Super Micro Computer 10-Q/10-K filing date"
-  },
-  "KXSNAPEARN": {
-   "category": "Companies",
-   "checked": "2026-12-29T13:00:36+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-28T19:30:34+00:00",
-   "frequency": "quarterly",
-   "new_category": false,
-   "series": "KXSNAPEARN",
-   "title": "Snap earnings release date"
   },
   "KXSOL55VS60": {
    "category": "Crypto",
@@ -26144,7 +26152,7 @@
   },
   "KXWAVE41025": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26154,7 +26162,7 @@
   },
   "KXWAVE41115": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26164,7 +26172,7 @@
   },
   "KXWAVE41117": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26174,7 +26182,7 @@
   },
   "KXWAVE42099": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26184,7 +26192,7 @@
   },
   "KXWAVE44065": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26194,7 +26202,7 @@
   },
   "KXWAVE44091": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26204,7 +26212,7 @@
   },
   "KXWAVE44097": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26214,7 +26222,7 @@
   },
   "KXWAVE46029": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26224,7 +26232,7 @@
   },
   "KXWAVE46237": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26234,7 +26242,7 @@
   },
   "KXWAVE46254": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -26244,7 +26252,7 @@
   },
   "KXWAVE51201": {
    "category": "Climate and Weather",
-   "checked": "2026-12-30T16:00:58+00:00",
+   "checked": "2026-12-30T16:30:42+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
