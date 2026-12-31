@@ -25,39 +25,6 @@
  "found": [
   {
    "category": "Financials",
-   "checked": "2026-11-17T05:00:31+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-16T16:00:28+00:00",
-   "frequency": "daily",
-   "new_category": false,
-   "series": "KXEURUSDUD",
-   "status": "no markets",
-   "title": "EUR/USD daily up/down"
-  },
-  {
-   "category": "Financials",
-   "checked": "2026-11-17T05:30:33+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-16T16:30:29+00:00",
-   "frequency": "daily",
-   "new_category": false,
-   "series": "KXAUDUSDUD",
-   "status": "no markets",
-   "title": "AUD/USD daily up/down"
-  },
-  {
-   "category": "Financials",
-   "checked": "2026-11-17T06:00:31+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-11-16T16:30:29+00:00",
-   "frequency": "daily",
-   "new_category": false,
-   "series": "KXGBPUSDUD",
-   "status": "no markets",
-   "title": "GBP/USD daily up/down"
-  },
-  {
-   "category": "Financials",
    "checked": "2026-11-17T06:30:28+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-11-16T16:30:29+00:00",
@@ -5591,6 +5558,60 @@
    "status": "live",
    "title": "Cutzamala System storage",
    "volume": 1.0
+  },
+  {
+   "alert_worthy": false,
+   "category": "Sports",
+   "checked": "2026-12-31T18:30:34+00:00",
+   "example": "KXHKPLBTTS-27JAN01NOREAS-BTTS",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-16T21:00:35+00:00",
+   "frequency": "custom",
+   "markets_seen": "2026-12-31T18:30:34+00:00",
+   "median_spread": 0.01,
+   "n_open": 1,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads already tight (1c): probably already efficient.",
+   "series": "KXHKPLBTTS",
+   "status": "live",
+   "title": "Both Teams to Score",
+   "volume": 50.01
+  },
+  {
+   "alert_worthy": false,
+   "category": "Sports",
+   "checked": "2026-12-31T18:30:34+00:00",
+   "example": "KXHKPLSPREAD-27JAN01NOREAS-NOR3",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-16T21:00:35+00:00",
+   "frequency": "custom",
+   "markets_seen": "2026-12-31T18:30:34+00:00",
+   "median_spread": 0.02,
+   "n_open": 4,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads already tight (2c): probably already efficient.",
+   "series": "KXHKPLSPREAD",
+   "status": "live",
+   "title": "Spread",
+   "volume": 89.43
+  },
+  {
+   "alert_worthy": false,
+   "category": "Sports",
+   "checked": "2026-12-31T18:30:34+00:00",
+   "example": "KXHKPLTOTAL-27JAN01NOREAS-6",
+   "fee_multiplier": 1,
+   "first_seen": "2026-12-16T21:00:35+00:00",
+   "frequency": "custom",
+   "markets_seen": "2026-12-31T18:30:34+00:00",
+   "median_spread": 0.02,
+   "n_open": 6,
+   "new_category": false,
+   "recommendation": "New category: check who sets the price and what it settles on before any test; launches are usually already efficient (Nov 5 backtest). Spreads already tight (2c): probably already efficient.",
+   "series": "KXHKPLTOTAL",
+   "status": "live",
+   "title": "Total",
+   "volume": 16.84
   }
  ],
  "known": [
@@ -24137,7 +24158,7 @@
   "YINVERT",
   "ZYNBAN"
  ],
- "last_check": "2026-12-31T18:00:54+00:00",
+ "last_check": "2026-12-31T18:30:34+00:00",
  "pending": {
   "KX00066M": {
    "category": "Financials",
@@ -24431,7 +24452,7 @@
   },
   "KXDROUGHTCOV": {
    "category": "Climate and Weather",
-   "checked": "2026-12-31T18:00:54+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-28T23:00:41+00:00",
    "frequency": "monthly",
@@ -24601,7 +24622,7 @@
   },
   "KXHIGHTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-31T18:00:54+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -24621,7 +24642,7 @@
   },
   "KXHKFACUPBTTS": {
    "category": "Sports",
-   "checked": "2026-12-31T04:00:36+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-16T21:00:35+00:00",
    "frequency": "custom",
@@ -24631,7 +24652,7 @@
   },
   "KXHKFACUPGAME": {
    "category": "Sports",
-   "checked": "2026-12-31T04:00:36+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-16T21:00:35+00:00",
    "frequency": "custom",
@@ -24641,7 +24662,7 @@
   },
   "KXHKFACUPSPREAD": {
    "category": "Sports",
-   "checked": "2026-12-31T04:30:36+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-16T21:00:35+00:00",
    "frequency": "custom",
@@ -24651,7 +24672,7 @@
   },
   "KXHKFACUPTOTAL": {
    "category": "Sports",
-   "checked": "2026-12-31T04:30:36+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-16T21:00:35+00:00",
    "frequency": "custom",
@@ -24659,39 +24680,9 @@
    "series": "KXHKFACUPTOTAL",
    "title": "Total"
   },
-  "KXHKPLBTTS": {
-   "category": "Sports",
-   "checked": "2026-12-31T04:30:36+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-16T21:00:35+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXHKPLBTTS",
-   "title": "Both Teams to Score"
-  },
-  "KXHKPLSPREAD": {
-   "category": "Sports",
-   "checked": "2026-12-31T04:30:36+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-16T21:00:35+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXHKPLSPREAD",
-   "title": "Spread"
-  },
-  "KXHKPLTOTAL": {
-   "category": "Sports",
-   "checked": "2026-12-31T04:30:36+00:00",
-   "fee_multiplier": 1,
-   "first_seen": "2026-12-16T21:00:35+00:00",
-   "frequency": "custom",
-   "new_category": false,
-   "series": "KXHKPLTOTAL",
-   "title": "Total"
-  },
   "KXHURRLANDFL": {
    "category": "Climate and Weather",
-   "checked": "2026-12-31T18:00:54+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-29T21:00:59+00:00",
    "frequency": "custom",
@@ -24701,7 +24692,7 @@
   },
   "KXHURRLANDFL3": {
    "category": "Climate and Weather",
-   "checked": "2026-12-31T18:00:54+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-29T20:30:34+00:00",
    "frequency": "custom",
@@ -24711,7 +24702,7 @@
   },
   "KXHURRLANDNC": {
    "category": "Climate and Weather",
-   "checked": "2026-12-31T18:00:54+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-29T21:30:36+00:00",
    "frequency": "custom",
@@ -24721,7 +24712,7 @@
   },
   "KXHURRLANDSC": {
    "category": "Climate and Weather",
-   "checked": "2026-12-31T18:00:54+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-29T21:30:36+00:00",
    "frequency": "custom",
@@ -24801,7 +24792,7 @@
   },
   "KXLOWTMEM": {
    "category": "Climate and Weather",
-   "checked": "2026-12-31T18:00:54+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-17T23:30:27+00:00",
    "frequency": "daily",
@@ -25351,7 +25342,7 @@
   },
   "KXWAVE41025": {
    "category": "Climate and Weather",
-   "checked": "2026-12-31T18:00:54+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25361,7 +25352,7 @@
   },
   "KXWAVE41115": {
    "category": "Climate and Weather",
-   "checked": "2026-12-31T18:00:54+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25371,7 +25362,7 @@
   },
   "KXWAVE41117": {
    "category": "Climate and Weather",
-   "checked": "2026-12-31T18:00:54+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25381,7 +25372,7 @@
   },
   "KXWAVE42099": {
    "category": "Climate and Weather",
-   "checked": "2026-12-31T18:00:54+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25391,7 +25382,7 @@
   },
   "KXWAVE44065": {
    "category": "Climate and Weather",
-   "checked": "2026-12-31T18:00:54+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25401,7 +25392,7 @@
   },
   "KXWAVE44091": {
    "category": "Climate and Weather",
-   "checked": "2026-12-31T18:00:54+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25411,7 +25402,7 @@
   },
   "KXWAVE44097": {
    "category": "Climate and Weather",
-   "checked": "2026-12-31T18:00:54+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25421,7 +25412,7 @@
   },
   "KXWAVE46029": {
    "category": "Climate and Weather",
-   "checked": "2026-12-31T18:00:54+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25431,7 +25422,7 @@
   },
   "KXWAVE46237": {
    "category": "Climate and Weather",
-   "checked": "2026-12-31T18:00:54+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25441,7 +25432,7 @@
   },
   "KXWAVE46254": {
    "category": "Climate and Weather",
-   "checked": "2026-12-31T18:00:54+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
@@ -25451,7 +25442,7 @@
   },
   "KXWAVE51201": {
    "category": "Climate and Weather",
-   "checked": "2026-12-31T18:00:54+00:00",
+   "checked": "2026-12-31T18:30:34+00:00",
    "fee_multiplier": 1,
    "first_seen": "2026-12-15T00:00:34+00:00",
    "frequency": "custom",
