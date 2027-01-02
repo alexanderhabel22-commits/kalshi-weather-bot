@@ -1,6 +1,6 @@
 # Weather bot report
 
-Updated Thu Dec 31, 09:00 PM · bankroll $49.71 · risk level normal · EDGE alerts off
+Updated Fri Jan 01, 09:00 PM · bankroll $49.71 · risk level normal · EDGE alerts off
 
 ## Alerts sent to your phone
 
@@ -26,13 +26,13 @@ By type: LOCK 1-2 (-$3.67).
 
 | Day | Locks seen | Cheap enough to alert | Priced ≥98¢ when first seen |
 |---|---|---|---|
-| 2026-12-25 | 116 | 0 | 116 |
 | 2026-12-26 | 146 | 0 | 146 |
 | 2026-12-27 | 140 | 0 | 140 |
 | 2026-12-28 | 132 | 0 | 132 |
 | 2026-12-29 | 117 | 0 | 117 |
 | 2026-12-30 | 119 | 0 | 119 |
 | 2026-12-31 | 119 | 2 | 116 |
+| 2027-01-01 | 106 | 0 | 106 |
 
 Over these days, 0% of decided brackets were ever cheap enough to be worth buying. The rest were already priced in by other traders.
 
@@ -42,7 +42,7 @@ None logged. Add a line per trade you place: `ticker,side,contracts,price,note` 
 
 ## Silent near-lock test (late-day calls the model rates 95%+, not yet certain)
 
-**Record: 224-30**, -$12.32 if you had taken them (-2.4%). Pending: 0.
+**Record: 224-30**, -$12.32 if you had taken them (-2.4%). Pending: 2.
 Accuracy (Brier, lower is better): model 0.111 vs market 0.101 → **market ahead**.
 
 | Model said | Calls | Market said (avg) | Actually won |
@@ -55,14 +55,14 @@ Verdict: keep near-lock alerts silent. Needs 50+ settled calls, a profit, and th
 
 | Lead time | City-days | Model bias | Model avg miss | 80% range held | NWS avg miss |
 |---|---|---|---|---|---|
-| More than 24h out | 7368 | +0.2°F | 2.2°F | 93% (target 80%) | 2.3°F |
-| 12–24h out | 4036 | +0.4°F | 1.6°F | 90% (target 80%) | 2.2°F |
-| 6–12h out | 2018 | +0.1°F | 0.8°F | 92% (target 80%) | 1.9°F |
-| Last 6h | 1314 | +0.1°F | 0.5°F | 92% (target 80%) | 1.8°F |
+| More than 24h out | 7376 | +0.2°F | 2.2°F | 93% (target 80%) | 2.3°F |
+| 12–24h out | 4040 | +0.4°F | 1.6°F | 90% (target 80%) | 2.2°F |
+| 6–12h out | 2020 | +0.1°F | 0.8°F | 92% (target 80%) | 1.9°F |
+| Last 6h | 1316 | +0.1°F | 0.5°F | 92% (target 80%) | 1.8°F |
 
 Bias is actual minus model median (positive = model too cold). If the 80% range holds far more than 80% of the time, the model is too unsure; far less, too sure.
 
-Biggest city biases (12h+ out): Austin low -4.4°F (n=264); Denver low -3.3°F (n=264); Oklahoma City low -2.9°F (n=264); Dallas high +2.5°F (n=264); San Antonio low -2.2°F (n=264).
+Biggest city biases (12h+ out): Austin low -4.3°F (n=264); Denver low -3.3°F (n=264); Oklahoma City low -2.9°F (n=264); Dallas high +2.5°F (n=264); Newark high +2.1°F (n=220).
 
 ## Rain census (silent test): monthly rain thresholds already passed
 
@@ -91,14 +91,13 @@ Provisional = NWS report plus hourly station rain since; official = NWS climate 
 
 Orders the bot would rest 1¢ inside the spread about 36 hours before close (no money). Filled = a real trade printed at our price or better.
 
-Placed 2182 · open 59 · graded 2123 · filled 1723 (81%)
+Placed 2213 · open 62 · graded 2151 · filled 1740 (80%)
 
-- All fills (1 contract each): 1723 contracts, 757 won, P&L $-11.27 on $768.27 (-1.5%)
-- Certain fills only (traded through our price): 1686 contracts, 720 won, P&L $-24.62 on $744.62 (-3.3%)
+- All fills (1 contract each): 1740 contracts, 760 won, P&L $-15.88 on $775.88 (-2.0%)
+- Certain fills only (traded through our price): 1703 contracts, 723 won, P&L $-29.23 on $752.23 (-3.9%)
 
 | Day | Fills | Won | P&L |
 |---|---|---|---|
-| 2026-12-21 | 34 | 19 | $+3.11 |
 | 2026-12-22 | 42 | 21 | $+1.25 |
 | 2026-12-23 | 40 | 19 | $+2.91 |
 | 2026-12-24 | 57 | 29 | $+3.04 |
@@ -108,19 +107,20 @@ Placed 2182 · open 59 · graded 2123 · filled 1723 (81%)
 | 2026-12-28 | 23 | 13 | $+1.88 |
 | 2026-12-29 | 16 | 6 | $-0.60 |
 | 2026-12-30 | 23 | 10 | $-0.18 |
+| 2026-12-31 | 17 | 3 | $-4.61 |
 
 ## Paper test: late-day weather orders
 
 No money. From midday on, the rule sells the brackets that still need the temperature to pass today's low/high so far (kind need, buys NO) and buys the bracket that holds it (kind holds). Filled = a real trade printed at our price or better. Backtest for lows, need: +3.7c per contract in Sep-Nov 2026. The lows, need orders also trade real money (strategy weather_late).
 
-Written 3909 · open 60 · graded 3849 · filled 3306
+Written 3985 · open 78 · graded 3907 · filled 3354
 
 | Group | Fills | Won | P&L | Per contract (± 1 se) |
 |---|---|---|---|---|
-| lows, need | 702 | 465 | $-4.81 on $469.81 | -0.7c ±0.9 |
-| lows, holds | 341 | 171 | $-4.99 on $175.99 | -1.5c ±2.0 |
-| highs, need | 1688 | 885 | $-16.36 on $901.37 | -1.0c ±0.4 |
-| highs, holds | 575 | 293 | $+6.48 on $286.52 | +1.1c ±1.6 |
+| lows, need | 704 | 466 | $-4.95 on $470.95 | -0.7c ±0.9 |
+| lows, holds | 343 | 172 | $-4.95 on $176.95 | -1.4c ±2.0 |
+| highs, need | 1724 | 902 | $-18.19 on $920.20 | -1.1c ±0.4 |
+| highs, holds | 583 | 294 | $+3.87 on $290.13 | +0.7c ±1.6 |
 
 ## Automatic trading
 
@@ -139,12 +139,12 @@ Scale-up kit: **OFF** (switches on after the 500-contract reviews + Nov 17 check
 | favorites_mid | live | 1 | 0 | 0 | 0 | $+0.00 |
 | favorites_mid | paper | 1 | 0 | 1 | 1 | $+0.19 |
 | favorites_wide | paper | 5 | 4 | 5 | 1 | $+0.02 |
-| fx_paper | paper | 173 | 36 | 173 | 137 | $+24.50 |
+| fx_paper | paper | 173 | 10 | 173 | 163 | $+27.51 |
 | gas_fav_paper | paper | 9 | 0 | 9 | 9 | $-2.30 |
 | macro_fade | live | 10 | 0 | 6 | 6 | $-0.19 |
-| macro_fade | paper | 6 | 2 | 4 | 4 | $-0.60 |
+| macro_fade | paper | 7 | 3 | 5 | 4 | $-0.60 |
 | macro_wide | live | 16 | 0 | 7 | 7 | $+0.41 |
-| macro_wide | paper | 8 | 1 | 7 | 6 | $+1.17 |
+| macro_wide | paper | 9 | 1 | 8 | 7 | $+1.48 |
 | mentions | live | 11 | 0 | 11 | 11 | $+3.96 |
 | mentions | paper | 11 | 0 | 11 | 11 | $+0.90 |
 | mentions_wide | paper | 18 | 0 | 16 | 16 | $+1.11 |
@@ -152,7 +152,7 @@ Scale-up kit: **OFF** (switches on after the 500-contract reviews + Nov 17 check
 | ndx_range | paper | 4 | 0 | 0 | 0 | $+0.00 |
 | oneoff | live | 1 | 0 | 1 | 1 | $-0.14 |
 | quake_ladder | live | 9 | 0 | 9 | 9 | $-0.93 |
-| quake_ladder_paper | paper | 1 | 1 | 1 | 0 | $+0.00 |
+| quake_ladder_paper | paper | 1 | 0 | 1 | 1 | $+0.47 |
 | quake_no | live | 5 | 0 | 5 | 5 | $-0.24 |
 | quake_no_paper | paper | 4 | 0 | 4 | 4 | $-1.14 |
 | rain_evening | live | 8 | 0 | 8 | 8 | $-0.89 |
@@ -161,9 +161,9 @@ Scale-up kit: **OFF** (switches on after the 500-contract reviews + Nov 17 check
 | spx_range | live | 51 | 0 | 1 | 1 | $-1.50 |
 | spx_range | paper | 1 | 0 | 1 | 1 | $+0.23 |
 | weather | live | 80 | 0 | 61 | 61 | $-3.43 |
-| weather | paper | 121 | 6 | 107 | 105 | $-2.78 |
+| weather | paper | 128 | 12 | 110 | 106 | $-2.60 |
 | weather_late | live | 304 | 0 | 260 | 260 | $-8.62 |
-| weather_late | paper | 37 | 0 | 31 | 31 | $+1.46 |
+| weather_late | paper | 44 | 7 | 31 | 31 | $+1.46 |
 
 ## Strategy grades (allocator)
 
@@ -202,7 +202,7 @@ Trust = how much the grade follows the strategy's own record instead of the hurd
 
 ## New Kalshi markets (launch watcher)
 
-Watching 18557 series since 2026-11-05; 180 new series have opened markets, 121 waiting for their first market.
+Watching 18576 series since 2026-11-05; 199 new series have opened markets, 96 waiting for their first market.
 
 
 | Opened | Series | Category | Freq | Markets | Spread | Test |
@@ -225,7 +225,7 @@ Watching 18557 series since 2026-11-05; 180 new series have opened markets, 121 
 
 ## Bot health
 
-Scans per day: 12-25: 293, 12-26: 292, 12-27: 292, 12-28: 289, 12-29: 292, 12-30: 292, 12-31: 254
+Scans per day: 12-26: 292, 12-27: 292, 12-28: 289, 12-29: 292, 12-30: 292, 12-31: 290, 01-01: 255
 
 - 2026-12-18: could not reach Kalshi
 - 2026-12-21: could not reach Kalshi
